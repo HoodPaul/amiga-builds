@@ -51,7 +51,9 @@ Some boards belong to one machine. Others have more than one build on the bench.
 
 ## Keyboard cases
 
-**3D-printed A4000 keyboard case.** I had the housing professionally printed in black and bought a [Mitsumi A500/A500+ keyboard](https://www.ebay.co.uk/itm/800075330488) with a green LED for it. A separate flexible cable strain relief was prepared for printing in TPU. I use the same keyboard with the [A4000D](builds/a4000d.md) and [A2000 EATX](builds/a2000-eatx.md) via a [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) on the A2000. I chose [12 × 4 mm black rubber feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) for the case and a [ZonKEY 6570 controller](https://www.ebay.co.uk/itm/235736884759) for both this keyboard and the separate [A500](builds/a500.md) keyboard.
+**3D-printed A4000 keyboard case.** I had the case professionally printed in black and fitted a [Mitsumi A500/A500+ keyboard](https://www.ebay.co.uk/itm/800075330488) with a green LED and a [ZonKEY 6570 controller](https://www.ebay.co.uk/itm/235736884759). The assembled keyboard works on my [A4000D](builds/a4000d.md). I bought a [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) to share it with the [A2000 EATX](builds/a2000-eatx.md).
+
+I chose [12 × 4 mm black rubber feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) for the case and prepared the flexible cable strain relief for printing in TPU. I also chose the ZonKEY 6570 for my separate [A500](builds/a500.md) keyboard.
 
 [Enclosure design reference](https://www.cgtrader.com/3d-print-models/gadgets/pc-laptop/amiga-4000-keyboard-3d-printed-enclosure) · [Video I followed](https://www.youtube.com/watch?v=57I-TQW23pg)
 

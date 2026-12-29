@@ -101,8 +101,8 @@ On the website you can filter by machine, component, supplier or marketplace ite
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| Mitsumi A500/A500+ keyboard | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Keyboard with a green LED for the shared 3D-printed keyboard case. | [eBay listing](https://www.ebay.co.uk/itm/800075330488) |
-| ZonKEY 6570 | [A500](builds/a500.md) · [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Replacement controller for the A500 keyboard and the external keyboard shared by the A2000 EATX and A4000D. | [eBay listing](https://www.ebay.co.uk/itm/235736884759) |
+| Mitsumi A500/A500+ keyboard | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | I fitted the mechanism with its green LED in the black 3D-printed case. The keyboard works on the A4000D. | [eBay listing](https://www.ebay.co.uk/itm/800075330488) |
+| ZonKEY 6570 | [A500](builds/a500.md) · [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Fitted and working in the shared A4000D keyboard. I also bought this controller for the separate A500 keyboard. | [eBay listing](https://www.ebay.co.uk/itm/235736884759) |
 | Keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | 5-pin DIN male to 6-pin mini-DIN female. Lets the A2000 EATX use the A4000D keyboard. | [eBay listing](https://www.ebay.co.uk/itm/178306276619) |
 | Keyboard feet | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Black 3M self-adhesive rubber feet, 12 × 4 mm, for the printed keyboard case. | [eBay listing](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
 
