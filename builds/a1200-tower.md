@@ -14,10 +14,10 @@ The entries marked **Bought** still need checking against the installed hardware
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
 | Case | 1 × black Fractal Design Focus G mid-tower (FD-CA-FOCUS-BK-W) with a windowed side panel. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
-| Case conversion | Custom rear panel and motherboard baseplate for the Fractal Design Focus G. | Fitted | [Rear panel and baseplate](#rear-panel-and-baseplate) |
+| Case conversion | Satin black stainless steel rear panel and motherboard baseplate for the Fractal Design Focus G. | Fitted | [Rear panel and baseplate](#rear-panel-and-baseplate) |
 | Motherboard | PAL A1200 board. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. Revision still to check. | Bought | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | Motherboard insulation | Insulating sheet under the A1200 motherboard. | Fitted | [AmigaKit](https://www.amigakit.com/a1200-motherboard-insulation-layer-p-611.html) |
-| PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Bought | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
+| PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Power adaptor | Blue ATX/SFX adaptor board with cable loom and power loopback. | Fitted, unused | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Fan and floppy power | SimonGk power distribution boards from [arymanx on AmiBay](https://www.amibay.com/members/arymanx.15647/). | Fitted | [Board details](#fan-and-floppy-drive-power) |
 | Accelerator | Phase 5 Blizzard 1230-IV with a 50 MHz 68030 processor and a SCSI module. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
@@ -83,7 +83,12 @@ With the Blizzard 1230-IV fitted, I use four of the six slots on the Mediator 12
 
 [arymanx](https://www.amibay.com/members/arymanx.15647/) designed and supplied the [Focus G conversion kit](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) for the Amiga 600 and 1200. I painted the 0.8 mm stainless steel rear panel and baseplate satin black for this A1200 Tower.
 
-I fitted the rear panel, baseplate and PCI/Zorro bracket. The kit also came with a stiffener, a holder for a microSD extension and a printed bracket for an SD-to-IDE or CF-to-IDE adaptor. The blue ATX/SFX adaptor is mounted in the case but I don’t use it.
+<figure class="diary-photo">
+  <a href="../photos/diary/a1200-tower-rear-panel.jpg"><img src="../photos/diary/a1200-tower-rear-panel.jpg" alt="Satin black rear panel on the open Fractal Design Focus G, with the Corsair SF450 on the left, motherboard port cut-outs along the bottom and the PCI/Zorro bracket on the right" width="2000" height="1500" loading="lazy"></a>
+  <figcaption>The satin black rear panel from <a href="https://www.amibay.com/members/arymanx.15647/">arymanx</a> fitted to the Focus G. The Corsair SF450 on the left was in the case when I took this photo. I now use an EVGA SuperNOVA 550 GM. <a href="../photos/diary/a1200-tower-rear-panel.jpg">View full size</a></figcaption>
+</figure>
+
+I fitted the PCI/Zorro bracket on the right. The kit also came with a stiffener, a holder for a microSD extension and a printed bracket for an SD-to-IDE or CF-to-IDE adaptor. The blue ATX/SFX adaptor is mounted in the case but I don’t use it.
 
 ## Fan and floppy drive power
 
@@ -148,13 +153,14 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
 
 ### Blizzard 1230-IV configuration
 
-- **29 December 2026** · Recorded the PAL board, EVGA power supply and Blizzard 1230-IV, originally supplied with 64 MB of RAM and the SCSI module.
+- **29 December 2026** · Recorded the PAL motherboard and Blizzard 1230-IV, originally supplied with 64 MB of RAM and the SCSI module.
+  - I fitted the EVGA SuperNOVA 550 GM after the [rear panel photo](#rear-panel-and-baseplate) was taken.
   - The 68030 and 68882 FPU both run at 50 MHz.
   - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
   - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
   - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I bought the Spider II from AMIGAstore.eu. I use BlueSCSI Wi-Fi for my network connection.
   - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model.
-  - I fitted arymanx’s rear panel, baseplate and PCI/Zorro bracket. The blue ATX/SFX adaptor is fitted but unused.
+  - I painted arymanx’s rear panel and baseplate satin black and fitted them with the PCI/Zorro bracket. The blue ATX/SFX adaptor is fitted but unused.
   - Jon converted the Gotek connections to pin headers. The custom front panel and LCD1602 display are working with the case wiring.
   - I use a GL850G hub on the back of arymanx’s RISKYKVM board for both the keyboard and mouse.
   - I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
