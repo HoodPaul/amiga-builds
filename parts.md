@@ -52,7 +52,6 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | TEAC FD-235HG | [A4000D](builds/a4000d.md) | Earlier floppy drive, since replaced by the FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/318519649765) |
 | DriveRDY | [A4000D](builds/a4000d.md) | Temporary floppy drive adaptor. | [eBay listing](https://www.ebay.co.uk/itm/394844527396) |
 | USB keyboard adaptor | [A4000D](builds/a4000d.md) | Bought for the A4000D. The listing describes it as a CD32 USB keyboard adaptor. I use the [shared Mitsumi keyboard](builds/a4000d.md#shared-keyboard). | [eBay listing](https://www.ebay.co.uk/itm/116717056092) |
-| Paicreate wireless mouse | [A4000D](builds/a4000d.md) | Black dual-mode mouse with 2.4 GHz USB and Bluetooth 5.1, paired with the TruMouse adaptor. | [Amazon UK](https://www.amazon.co.uk/dp/B0FZJS7T6D) |
 
 ## A2000 EATX purchases
 
@@ -142,7 +141,6 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | EasyADF transfer kit | [A1200](builds/a1200.md) | PCMCIA CompactFlash transfer kit. I bought the card separately. | [AmigaKit ADAPCMCFL](https://www.amigakit.com/easyadf-pcmcia-compact-flash-transfer-p-440.html) |
 | CompactFlash transfer card | [A1200](builds/a1200.md) | 4 GB card with Professional File System (PFS) for transferring files between the A1200 and my PC. | [AmigaKit HDDCF4A12](https://www.amigakit.com/a1200-compact-flash-card-p-91283.html) |
 | Small external Gotek | [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) | The A600 and A1200 wedge share this black FlashFloppy drive and its Sordan cable. The A500 uses the larger PLUS model. | [eBay listing](https://www.ebay.co.uk/itm/133034967949) |
-| TruMouse V4 | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) · [A4000D](builds/a4000d.md) | I use a black TruMouse V4 with a Paicreate wireless mouse on each of these machines. | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
 
 ## A1200 Tower purchases
 
@@ -235,6 +233,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
+| Paicreate wireless mouse | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) · [A4000D](builds/a4000d.md) | I bought four black dual-mode mice from Amazon UK on 21 April, 3 May, 5 June and 19 June 2026. Each came with a USB-C adaptor and supports 2.4 GHz USB and Bluetooth 5.1. | [Amazon UK](https://www.amazon.co.uk/dp/B0FZJS7T6D) |
+| TruMouse V4 | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) · [A4000D](builds/a4000d.md) | I use a black TruMouse V4 with a Paicreate wireless mouse on each of these machines. | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
 | BitFunx OSSC v1.8 | Shared across Amiga builds | One Open Source Scan Converter with an ABS enclosure and HDMI output. | [AliExpress](https://www.aliexpress.com/item/32992317490.html) |
 | Motherboard speakers | Shared across Amiga builds | 15 plug-in buzzers, one pack of five and one of ten. | [AliExpress 1](https://www.aliexpress.com/item/1005005342735583.html) · [AliExpress 2](https://www.aliexpress.com/item/1005007550841623.html) |
 | Angitu floppy power leads | Shared across Amiga builds | 4-pin female to female. 9 × 30 cm and 6 × 50 cm. | [AliExpress](https://www.aliexpress.com/item/1005003251624675.html) |
@@ -370,7 +370,6 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Power distribution board | [A4000D](builds/a4000d.md) | I assembled and fitted the board with the 12 V fan output. | [12 V guide](https://github.com/HoodPaul/amiga-power-distribution/blob/main/12V-FAN/README.md) · [Optical drive mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) |
 | NorComp 179-025-413R691 | [A4000D](builds/a4000d.md) | Stacked DB25 serial and parallel connector. Fit confirmed in the RetroZen case. | [NorComp 179 series](https://www.norcomp.net/series/179-series-dual-port-900) |
 | Metal RJ45 bezel | Zorro LAN IDE CP | Ethernet bezel used when sizing the printed spacers. | [eBay](https://www.ebay.co.uk/itm/397937168243) · [Spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
-| Paicreate wireless mouse | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) | Dual-mode wireless mouse with Bluetooth 5.1 and a USB-C adaptor. | [A4000D mouse for comparison](https://www.amazon.co.uk/dp/B0FZJS7T6D) |
 | Immortal joystick | [A500](builds/a500.md) · [A1200 wedge](builds/a1200.md) | I share this joystick between machines. | [A500 peripherals](builds/a500.md#parts-list) |
 
 [Shared projects](projects.md) · [Keyboard cases](projects.md#keyboard-cases)
