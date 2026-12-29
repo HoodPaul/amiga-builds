@@ -14,6 +14,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Case | 1 × black Fractal Design Focus G mid-tower (FD-CA-FOCUS-BK-W) with a windowed side panel. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
 | Case conversion | Custom rear panel and motherboard baseplate for the Fractal Design Focus G. | Fitted | [Rear panel and baseplate](#rear-panel-and-baseplate) |
 | Motherboard | PAL A1200 board. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. Revision still to check. | Bought | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
+| Motherboard insulation | Insulating sheet under the A1200 motherboard. | Fitted | [AmigaKit](https://www.amigakit.com/a1200-motherboard-insulation-layer-p-611.html) |
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Bought | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Power adaptor | Blue ATX/SFX adaptor board with cable loom and power loopback. | Fitted, unused | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Fan and floppy power | Power distribution boards supplied by arymanx. | Fitted | [Board details](#rear-panel-and-baseplate) |
@@ -34,13 +35,15 @@ The entries marked **Bought** still need checking against the installed hardware
 | Networking | I use the external BlueSCSI v2 for Wi-Fi. | In use | [BlueSCSI Wi-Fi guide for Amiga](https://bluescsi.com/docs/WiFi-Amiga) |
 | Wired Ethernet | Realtek 10/100 Mbps Ethernet card. | Fitted and working | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | Main storage | External 25-pin (DB25) BlueSCSI v2 connected to the Blizzard SCSI module. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
+| SCSI cable | 40 cm Blizzard SCSI Kit cable for the external BlueSCSI v2. | In use | [AmigaKit](https://www.amigakit.com/blizzard-scsi-cable-p-498.html) |
 | BlueSCSI media | 128 GB SanDisk microSD card. | In use | Personal stock |
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
 | Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. | Removed | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
-| Storage configuration | Current IDE controller and boot settings. | To record | |
-| Optical drive | My original layout had a CD-RW drive in the top 5¼-inch bay. | Current drive to check | |
+| IDE controller | Elbox 4xEIDE’99 buffered interface for the DVD-RW drive. | In use | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
+| Boot settings | Boot priority and device settings. | To record |  |
+| Optical drive | DVD-RW drive connected to the Elbox 4xEIDE’99. | In use | [Controller details](../projects.md#networking-storage-and-drives) |
 | Optical drive audio cable | Internal lead from the CD-ROM drive to the sound card, supplied with four drive screws. | Bought | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Physical floppy drive | Drive model and fitment to check. | To record | |
 | Floppy emulator | Gotek with a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
@@ -100,7 +103,8 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - I bought the StarTech card for its rear bracket to mount the Ratte switch. The optical drive audio lead is for this Tower.
   - I use P96 for the Radeon 9250. One of my four iComp clock modules is for this Tower.
   - I bought a separate Gayle adaptor for the Tower.
-  - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I removed the FastATA MK-V because this setup was unstable.
+  - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive.
   - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
+  - I use the 40 cm Blizzard SCSI Kit cable for the external BlueSCSI v2. I also fitted the A1200 motherboard insulation in the Tower.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)

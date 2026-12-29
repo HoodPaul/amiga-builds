@@ -3,9 +3,9 @@
 
 # Parts and suppliers
 
-On the website you can filter by machine, component, supplier or marketplace item number. I’ve kept the original purchase links, even where a listing has ended. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
+On the website you can filter by machine, component, supplier, stock code or marketplace item number. I’ve kept original purchase links, even where a listing has ended. See each build page for the parts currently in use. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
 
-[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Unassigned parts](#unassigned-parts)
+[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Previous purchases and fallback parts](#previous-purchases-and-fallback-parts) · [Unassigned parts](#unassigned-parts)
 
 <a id="bought-or-supplied"></a>
 
@@ -59,7 +59,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Individual Computers Buddha | [A2000 EATX](builds/a2000-eatx.md) | Zorro IDE controller. I’m choosing between this card and the RIPPLE IDE for the A2000 EATX. | [eBay listing](https://www.ebay.co.uk/itm/920070933371) |
 | RIPPLE IDE | [A2000 EATX](builds/a2000-eatx.md) | Alternative to the Buddha. I ordered the RIPPLE IDE from RetroZen. | [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) |
 | Chenyang CY-SA-101 | [A2000 EATX](builds/a2000-eatx.md) | Bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
-| Dual floppy ribbon cable | [A2000 EATX](builds/a2000-eatx.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable for the EATX build. | [AmigaKit](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
+| Dual floppy ribbon cable | [A2000 EATX](builds/a2000-eatx.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable for the EATX build. | [AmigaKit CABFDD260](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
 | PS/2 keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) | Listed for the Amiga 1500. I expect to use the shared A4000D keyboard and DIN adaptor instead. | [eBay listing](https://www.ebay.co.uk/itm/146384808545) |
 
 ## A500 and A600 purchases
@@ -68,6 +68,8 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | --- | --- | --- | --- |
 | Bouncing Ball case badge | [A600](builds/a600.md) · [A1200](builds/a1200.md) | Colour logo sticker for the A600 and the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/386320274653) |
 | A500 insulation | [A500](builds/a500.md) | Insulating sheets for the A500 and A500+. | [AMIGAstore.eu](https://amigastore.eu/en/684-insulation-layers-for-amiga.html) |
+| A500 dust cover | [A500](builds/a500.md) | Paired with the matching A500 mouse mat. | [AmigaKit KEYCVRAM5](https://www.amigakit.com/a500-dust-cover-amiga-plus-p-939.html) |
+| A500 mouse mat | [A500](builds/a500.md) | A500 logo mouse mat to go with the dust cover. | [AmigaKit MSEMATA50](https://www.amigakit.com/a500-logo-branded-mouse-p-728.html) |
 | CA-PSUs | [A500](builds/a500.md) · [A600](builds/a600.md) | Two Individual Computers power supplies, one for the A500 and one for the A600. The A1200 wedge has a third unit from eBay. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/CA-PSU-for-Amiga-500-600-1200::1355.html) |
 | ACE2b | [A500](builds/a500.md) | Provides all 2 MB of Chip RAM in the A500. | [iComp](https://shop.icomp.de/index.php/en/shop/product/ace2.html) |
 | A512 | [A500](builds/a500.md) | Fitted in the trapdoor as the carrier for the iComp real-time clock module. The ACE2b supplies the 2 MB of Chip RAM. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Ram-storage-media/A512-KB-memory-expansion-for-A500::816.html) |
@@ -79,6 +81,8 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | External Gotek interface cables | [A500](builds/a500.md) · [A1200](builds/a1200.md) | Two cables, one for the A500’s FlashFloppy PLUS and one for the smaller Gotek on the A1200 wedge. | [Sordan](https://sordan.ie/product/622/interface-cable-adapter---gotek-external-fdd-amiga-500-600-1200/) |
 | Kickstart 3.2.3 ROMs | [A500](builds/a500.md) · [A600](builds/a600.md) | I bought one standard ROM for the A500 and one for the A600, both without the TF boot modification. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
 | Lower case and trapdoor | [A600](builds/a600.md) | Bought for the A600 shielding. | [eBay listing](https://www.ebay.co.uk/itm/236893897206) |
+| A600 dust cover | [A600](builds/a600.md) | I think the cover arrived, although the shop still lists it as awaiting stock. | [AmigaKit KEYCVRAM6](https://www.amigakit.com/a600-dust-cover-amiga-p-692.html) |
+| A600 mouse mat | [A600](builds/a600.md) | A600 logo mouse mat to go with the dust cover. | [AmigaKit MSEMATA60](https://www.amigakit.com/a600-logo-branded-mouse-p-727.html) |
 | PiStorm 600 | [A600](builds/a600.md) | Board with a downloadable guide. No Raspberry Pi or preconfigured SD card included. | [AMIGAstore.eu](https://amigastore.eu/951-pistorm-600.html) |
 | A604n | [A600](builds/a600.md) | Fitted in the A600 trapdoor. It adds 1 MB of Chip RAM and carries the RTC module. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a604n.html) |
 | FrameThrower 600 | [A600](builds/a600.md) | FT600 HDMI passthrough for PiStorm 600 or PiStorm16. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
@@ -93,12 +97,16 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | A1200 case and UK keycaps | [A1200](builds/a1200.md) | Black case with matching black UK-layout keycaps. | [eBay listing](https://www.ebay.co.uk/itm/277578486288) |
 | Rear panel | [A1200](builds/a1200.md) | Replacement aluminium rear connector panel with a black inner face. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Rear-panel-for-Amiga-1200::1416.html) |
 | CA-PSU | [A1200](builds/a1200.md) | External power supply for the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
+| Fan adaptor coupler | [A1200](builds/a1200.md) | Four-pin Berg coupler for the fan adaptor in the A1200 wedge. | [AmigaKit ADAPWRFLP](https://www.amigakit.com/floppy-power-berg-coupler-joiner-adapter-p-91296.html) |
 | Indivision AGA MK3 (wedge) | [A1200](builds/a1200.md) | A1200/A4000T version for the keyboard-style A1200. The Tower has a separate unit from eBay. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Indivision-AGA-MK3-flickerfixer-for-AGA-Amigas::1357.html) |
 | HDD LED adaptor | [A1200](builds/a1200.md) | Archi-Tech adaptor for displaying drive activity on the A1200 LEDs. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/HDD-LED-adapter-for-Amiga-1200::1301.html) |
+| CompactFlash reset button | [A1200](builds/a1200.md) | I repurposed the RGB2HDMI menu button cable as the CompactFlash reset switch. | [AmigaKit CABRGBHDM](https://www.amigakit.com/push-menu-cable-hdmi-adapter-rgb2hdmi-p-91330.html) |
 | Four-way clockport expander | [A1200](builds/a1200.md) | Alinea expander supplied with the Gayle adaptor. The kit did not include a ROM adaptor. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/4-way-clockport-expander-for-Amiga-1200::995.html) |
 | Clockport riser | [A1200](builds/a1200.md) | 21 mm riser for the A1200 clockport. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Clock-port-riser-card-for-Amiga-1200::1002.html) |
 | Clockport cables | [A1200](builds/a1200.md) | 2 × 12 cm, 22-pin ribbon cables. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/Clockport-cable-12cm::665.html) |
 | Raspberry Pi Zero 2 W | [A1200](builds/a1200.md) | Board with pre-soldered colour-coded headers for the A1200 wedge clockport Wi-Fi project. | [eBay listing](https://www.ebay.co.uk/itm/198053590828) |
+| EasyADF transfer kit | [A1200](builds/a1200.md) | PCMCIA CompactFlash transfer kit. I bought the card separately. | [AmigaKit ADAPCMCFL](https://www.amigakit.com/easyadf-pcmcia-compact-flash-transfer-p-440.html) |
+| CompactFlash transfer card | [A1200](builds/a1200.md) | 4 GB card with Professional File System (PFS) for transferring files between the A1200 and my PC. | [AmigaKit HDDCF4A12](https://www.amigakit.com/a1200-compact-flash-card-p-91283.html) |
 | Small external Gotek | [A1200](builds/a1200.md) | Plain black FlashFloppy drive for the keyboard-style A1200. The A500 has the larger PLUS model. | [eBay listing](https://www.ebay.co.uk/itm/133034967949) |
 | TruMouse V4 | [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A4000D](builds/a4000d.md) | I chose the same black adaptor for the A600, keyboard-style A1200 and A4000D. Another is likely for the [A500](builds/a500.md). | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
 
@@ -109,6 +117,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Fractal Design Focus G | [A1200 Tower](builds/a1200-tower.md) | 1 × black FD-CA-FOCUS-BK-W mid-tower case with a windowed side panel. | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
 | Rear panel and baseplate | [A1200 Tower](builds/a1200-tower.md) | I painted the 0.8 mm stainless steel Focus G panels satin black and fitted both. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | PAL A1200 motherboard | [A1200 Tower](builds/a1200-tower.md) | The seller described a board with polymer capacitors, timing fixes and ultrasonic cleaning. | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
+| A1200 motherboard insulation | [A1200 Tower](builds/a1200-tower.md) | Insulating sheet fitted under the A1200 motherboard in the Tower. | [AmigaKit AMIMTBINS](https://www.amigakit.com/a1200-motherboard-insulation-layer-p-611.html) |
 | Separate Gayle adaptor | [A1200 Tower](builds/a1200-tower.md) | Bought for the Tower. The A1200 wedge uses the Gayle adaptor supplied with its four-way clockport expander. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
 | EVGA SuperNOVA 550 GM | [A1200 Tower](builds/a1200-tower.md) | 550 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | ATX/SFX power adaptor | [A1200 Tower](builds/a1200-tower.md) | Blue board supplied with the cable loom and power loopback. Fitted but unused. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
@@ -124,8 +133,9 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
 | Elbox Spider II | [A1200 Tower](builds/a1200-tower.md) | USB 2.0 PCI controller for the Mediator. Fitted and working in the Tower. | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) |
 | BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230-IV’s SCSI module. I use it for storage and Wi-Fi. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
+| Blizzard SCSI Kit cable | [A1200 Tower](builds/a1200-tower.md) | 40 cm cable in use with the Blizzard 1230-IV SCSI module and external BlueSCSI v2. | [AmigaKit CABSCSKIT](https://www.amigakit.com/blizzard-scsi-cable-p-498.html) |
 | SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
-| Elbox FastATA 1200 MK-V CF/SATA | [A1200 Tower](builds/a1200-tower.md) | I removed this IDE controller after stability problems in my Tower. | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
+| Elbox FastATA 1200 MK-V CF/SATA | [A1200 Tower](builds/a1200-tower.md) | I removed this controller after stability problems in my Tower. The Elbox 4xEIDE’99 now runs the DVD-RW drive. | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
@@ -152,7 +162,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | A2048 | A500+ | I bought this expansion for an A500+ and later donated it to Jon. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a2048.html) |
-| Dual floppy power leads | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | One two-way power lead for each build. I bought one from Amiga-Shop.net and one from AmigaKit (CABPWRFSP). I haven’t checked which machine has the AmigaKit lead. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/2-fold-disk-drive-power-cable::1206.html) · [AmigaKit](https://www.amigakit.com/floppy-splitter-power-cable-p-1030.html) |
+| Dual floppy power leads | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | One two-way power lead for each build. I bought one from Amiga-Shop.net and one from AmigaKit (CABPWRFSP). I haven’t checked which machine has the AmigaKit lead. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/2-fold-disk-drive-power-cable::1206.html) · [AmigaKit CABPWRFSP](https://www.amigakit.com/floppy-splitter-power-cable-p-1030.html) |
 | Real-time clock modules | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Four iComp RTC modules, one for each machine. The A500 clock is on the A512 and the A600 clock is on the A604n. | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 | Xilinx XC95144XL-10TQG144C | N2630 and A4092 | Parts bought for the two board projects. | [AliExpress listing](https://www.aliexpress.com/item/1005004587390118.html) |
 | Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | Parts sourced in separate batches. | [AliExpress listing 1](https://www.aliexpress.com/item/1005012853690643.html) · [Listing 2](https://www.aliexpress.com/item/1005013212844422.html) |
@@ -209,7 +219,26 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | FDD and Molex power cable | Spare | Three female floppy power connectors and one female Molex connector. | [Sordan](https://sordan.ie/product/595/power-cable-3x-female-fdd--1x-female-molex-amiga-600-1200/) |
 | A600 LED board | Spare | Replacement board with three LEDs and a power cable connector for the A600. | [Sordan](https://sordan.ie/product/588/amiga-600-3x-led-replacement-with-power-cable-connector/) |
 | Fan power adaptors | Spare, unused | 2 × Alinea fan power adaptors with a 5 V or 12 V jumper setting. I ordered them without the optional splitter leads. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/Fan-power-adapter::1315.html) |
+| A1200 gel badges | Spare | Two black and silver case badges. Unused. | [AmigaKit A12GELBLK](https://www.amigakit.com/a1200-logo-filled-case-badge-blacksilver-p-91272.html) |
+| Black Boing Ball badge | Spare | Self-adhesive case badge with a black background. Unused. | [AmigaKit STKBDGBBB](https://www.amigakit.com/boing-ball-sticker-badge-black-p-1084.html) |
+| White Boing Ball badge | Spare | Self-adhesive case badge with a white background. Unused. | [AmigaKit STKBDGBBW](https://www.amigakit.com/boing-ball-sticker-badge-white-p-1083.html) |
 | CompactFlash-to-IDE adaptor | Spare | 40-pin male IDE connector with a PCI slot bracket. | [eBay listing](https://www.ebay.co.uk/itm/364016036247) |
+
+## Previous purchases and fallback parts
+
+| Component | Status | Notes | Public link |
+| --- | --- | --- | --- |
+| Buffered 4xIDE interface | Previous purchase | A1200/A600 buffered interface with a 12 cm lead for 2½-inch IDE devices. The Tower uses the Elbox 4xEIDE’99 for its DVD-RW drive. | [AmigaKit 4XBUFFIDE](https://www.amigakit.com/a1200a600-4xide-buffered-interface-p-465.html) |
+| FastIDE adaptor | Previous purchase | A1200 adaptor for the AmigaKit 4xIDE interface. | [AmigaKit 4XFASTIDE](https://www.amigakit.com/fastide-a1200-adapter-4xide-interface-p-12692.html) |
+| Clockport extension | Not in use | I don’t use this extension in the A1200 Tower. The wedge has two separate 12 cm cables from Amiga-Shop.net. | [AmigaKit CABCLKEXT](https://www.amigakit.com/clockport-extension-cable-p-662.html) |
+| Angled Kickstart riser | Retired | I no longer need this angled Kickstart ROM riser after removing the FastATA from the [A1200 Tower](builds/a1200-tower.md). | [AmigaKit ADAANGKCK](https://www.amigakit.com/angled-kickstart-riser-socket-adapter-p-1295.html) |
+| Kickstart ROM sockets | Previous purchase | Four 40-pin sockets, bought as two packs of two. | [AmigaKit SOCKCKRM2](https://www.amigakit.com/amiga-kickstart-sockets-a1200-a3000-a4000-p-91348.html) |
+| Red RCA socket | Previous purchase | Red phono socket for the A600, A1200 or A4000. | [AmigaKit SOCAUDRED](https://www.amigakit.com/phono-audio-socket-amiga-60012004000-p-12678.html) |
+| White RCA socket | Previous purchase | White phono socket for the A600, A1200 or A4000. | [AmigaKit SOCAUDWHT](https://www.amigakit.com/phono-audio-socket-white-amiga-60012004000-p-12680.html) |
+| Yellow RCA socket | Previous purchase | Yellow phono socket for the A600, A1200 or CD32. | [AmigaKit SOCAUDYEL](https://www.amigakit.com/phono-audio-socket-yellow-amiga-6001200cd32-p-12681.html) |
+| CompactFlash case | Previous purchase | Storage case for a CompactFlash card. | [AmigaKit MEDCFLCSE](https://www.amigakit.com/compact-flash-card-case-p-1103.html) |
+| A1200 mouse mat | Previous purchase | Amiga 1200 logo. | [AmigaKit MSEMATA12](https://www.amigakit.com/a1200-logo-branded-mouse-p-726.html) |
+| A4000 mouse mat | Previous purchase | Amiga 4000 design. | [AmigaKit MSEMATA4K](https://www.amigakit.com/a4000-mouse-p-379.html) |
 
 ## Unassigned parts
 
@@ -226,6 +255,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Part | Machine | Notes | Link |
 | --- | --- | --- | --- |
 | Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| Elbox 4xEIDE’99 | [A1200 Tower](builds/a1200-tower.md) | This buffered IDE interface runs the Tower’s DVD-RW drive. It replaced the FastATA MK-V. | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
 | Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use a Spider II in each Mediator build. Each card has four external USB ports and one internal port. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | Realtek Ethernet | [A1200 Tower](builds/a1200-tower.md) | 10/100 Mbps network card fitted and working in the Tower. | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | A7 SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB SIMMs provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB SIMM. | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
