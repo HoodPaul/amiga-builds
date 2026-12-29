@@ -22,7 +22,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
-| USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
+| USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) · [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | Networking | I use the external BlueSCSI v2 for Wi-Fi. | In use | [BlueSCSI Wi-Fi guide for Amiga](https://bluescsi.com/docs/WiFi-Amiga) |
 | Wired Ethernet | Realtek 10/100 Mbps Ethernet card. | Fitted and working | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | Main storage | External 25-pin (DB25) BlueSCSI v2 connected to the Blizzard SCSI module. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
@@ -56,11 +56,12 @@ I chose separate controls and white indicator LEDs for the custom front panel on
   - The 68030 and 68882 FPU both run at 50 MHz.
   - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
   - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
-  - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I use BlueSCSI Wi-Fi for my network connection.
+  - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I bought the Spider II from AMIGAstore.eu. I use BlueSCSI Wi-Fi for my network connection.
   - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model and the Mediator revision.
   - Added the controls and LEDs for the Gotek panel. I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
   - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
   - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
+  - I’ve kept the modified Kickstart ROM set, 32 GB CompactFlash card and two buffered adaptors in the [parts list for both A1200s](../parts.md#a1200-parts-to-match) until I check which items went into each machine.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)

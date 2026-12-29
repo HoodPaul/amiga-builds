@@ -5,7 +5,7 @@
 
 On the website you can filter by machine, component, supplier or marketplace item number. I’ve kept the original purchase links, even where a listing has ended. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
 
-[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [Project components](#project-components) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups)
+[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Unassigned parts](#unassigned-parts)
 
 <a id="bought-or-supplied"></a>
 
@@ -14,7 +14,8 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and PSU bought together. RetroZen specifies 250 W. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
-| Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | JLCPCB manufactured the board using the updated Gerbers from Acill’s project. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
+| Amiga 4000 Replica Project Board Rev 2B | [A4000D](builds/a4000d.md) | I bought two boards. I have yet to confirm whether the A4000D uses one of these or one of Jon’s JLCPCB boards. | [AMIGAstore.eu](https://amigastore.eu/en/903-amiga-4000-replica-proyect-board-rev-2b.html) |
+| Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | Jon had boards made by JLCPCB from the updated Acill Gerbers. These are the other possible source of the fitted motherboard. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
 | BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay made the bare board. The assembled accelerator has 128 MB of Fast RAM. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
 | Motorola MC68060RC50 | [A4000D](builds/a4000d.md) | Revision 6 CPU for the BFG9060, mask 71E41J, rated at 50 MHz. | [Amiga68k](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) |
 | 68060 heatsink | [A4000D](builds/a4000d.md) | Black passive aluminium heatsink, 50 × 50 × 15 mm. A separate fan sits on my 3D-printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
@@ -54,9 +55,14 @@ On the website you can filter by machine, component, supplier or marketplace ite
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
+| A500 insulation | [A500](builds/a500.md) | Insulating sheets for the A500 and A500+. | [AMIGAstore.eu](https://amigastore.eu/en/684-insulation-layers-for-amiga.html) |
+| PiStorm | [A500](builds/a500.md) | Raspberry Pi 3 Model A+, A500/A500+ relocator, printed guide and 64 GB SD card with AmigaOS 3.2.3, applications and games. | [AMIGAstore.eu](https://amigastore.eu/853-pistorm.html) |
+| RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | Supplied with a Pi Zero W, configured SD card and Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
 | Gary and Paula | [A500](builds/a500.md) | Pair of custom chips bought together for the A500. | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
+| Kickstart 3.2.3 ROMs | [A500](builds/a500.md) · [A600](builds/a600.md) | I bought one standard ROM for the A500 and one for the A600, both without the TF boot modification. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
 | Lower case and trapdoor | [A600](builds/a600.md) | Bought for the A600 shielding. | [eBay listing](https://www.ebay.co.uk/itm/236893897206) |
+| PiStorm 600 | [A600](builds/a600.md) | Board with a downloadable guide. No Raspberry Pi or preconfigured SD card included. | [AMIGAstore.eu](https://amigastore.eu/951-pistorm-600.html) |
 | FrameThrower 600 | [A600](builds/a600.md) | FT600 HDMI passthrough for PiStorm 600 or PiStorm16. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Mitsumi keyboard | [A600](builds/a600.md) | A600 keyboard. | [eBay listing](https://www.ebay.co.uk/itm/800323963653) |
 | Keyboard membrane | [A600](builds/a600.md) | Rigid replacement membrane for the green Mitsumi type. | [eBay listing](https://www.ebay.co.uk/itm/298384558174) |
@@ -82,6 +88,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
+| Elbox Spider II | [A1200 Tower](builds/a1200-tower.md) | USB 2.0 PCI controller for the Mediator. Fitted and working in the Tower. | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) |
 | BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230-IV’s SCSI module. I use it for storage and Wi-Fi. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
 | SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
@@ -91,6 +98,14 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Gotek push-button | [A1200 Tower](builds/a1200-tower.md) | Black 8 mm momentary switch for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
 | Gotek indicator LEDs | [A1200 Tower](builds/a1200-tower.md) | Pack of ten 3 mm diffused white LEDs for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
 | Perixx PERIBOARD-106 | [A1200 Tower](builds/a1200-tower.md) | Black 105-key UK-layout keyboard with a wired USB-A connection. | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
+
+## A1200 parts to match
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| Kickstart 3.2.3 for A1200 | [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | One A1200 ROM set with the TF1230/TF1260 boot modification. I still need to check which build it went into. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
+| AmigaOS 3.2.3 CompactFlash | [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | One 32 GB A1200 CF card. I bought the adaptors separately. | [AMIGAstore.eu](https://amigastore.eu/908-amigaos-321-cf-card.html) |
+| Buffered CF-to-IDE adaptors | [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Two A1200/A600 adaptors. One came with a 55 cm IDE cable with three 44-pin IDC connectors. The other came without a cable. | [AMIGAstore.eu](https://amigastore.eu/en/891-a1200600-cf-ide-adapter-buffered.html) |
 
 ## Project components
 
@@ -127,12 +142,22 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | 9130TX | Spare | 10/100 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/187419793309) |
 | PCMCIA Wi-Fi card | Spare | Originally bought for the [A1200 Tower](builds/a1200-tower.md). My purchase record identifies it as a Fujitsu card. | [eBay listing](https://www.ebay.co.uk/itm/165579814502) |
 
+## Unassigned parts
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| PiStorm32 Lite | A1200 model | I bought the accelerator without a Raspberry Pi or preconfigured SD card. | [AMIGAstore.eu](https://amigastore.eu/937-pistorm32-lite-amiga-1200.html) |
+| A1200 LED board | A1200 model | Black Rev 1.1 board, Type 2 (16 mm), for Rev E and A1200.NET cases. | [AMIGAstore.eu](https://amigastore.eu/en/705-amiga-1200-led-board.html) |
+| 40-pin IDE terminators | Unassigned | 3 × 40-pin IDE terminators. | [AMIGAstore.eu](https://amigastore.eu/en/716-amiga-ide-terminator-40-pins.html) |
+| 44-pin IDE terminator | Unassigned | 1 × 44-pin IDE terminator. | [AMIGAstore.eu](https://amigastore.eu/en/752-amiga-ide-terminator-44-pin.html) |
+| 34-pin floppy drive terminators | Unassigned | 2 × 34-pin floppy drive terminators. | [AMIGAstore.eu](https://amigastore.eu/en/719-amiga-floppy-drive-terminator-34-pins.html) |
+
 ## Product and fit references
 
 | Part | Machine | Notes | Link |
 | --- | --- | --- | --- |
 | Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
-| Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use a Spider II on the Mediator in each machine. The card has four external USB ports and one internal port. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
+| Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use a Spider II in each Mediator build. Each card has four external USB ports and one internal port. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | Realtek Ethernet | [A1200 Tower](builds/a1200-tower.md) | 10/100 Mbps network card fitted and working in the Tower. | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | A7 SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB SIMMs provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB SIMM. | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
 | Power distribution board | [A4000D](builds/a4000d.md) | I assembled and fitted the board with the 12 V fan output. | [12 V guide](https://github.com/HoodPaul/amiga-power-distribution/blob/main/12V-FAN/README.md) · [Optical drive mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) |

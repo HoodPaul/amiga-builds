@@ -14,7 +14,7 @@
     "key": "A4000D",
     "style": "desktop",
     "kind": "Mediator desktop",
-    "summary": "A black RetroZen desktop with an Acill Rev B motherboard, Elbox Mediator and BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM.",
+    "summary": "A black RetroZen desktop with a replica A4000 motherboard, Elbox Mediator and BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM.",
     "detail": true
   },
   {
@@ -23,7 +23,7 @@
     "key": "A500",
     "style": "wide",
     "kind": "Keyboard computer",
-    "summary": "Parts for my A500 include an 8373R4PD Enhanced Denise, Gary, Paula and a ZonKEY keyboard controller."
+    "summary": "I bought a PiStorm with a Raspberry Pi 3 Model A+ and an angled RGB2HDMI with a separate Pi Zero W for the A500."
   },
   {
     "slug": "a600",
@@ -31,7 +31,7 @@
     "key": "A600",
     "style": "compact",
     "kind": "Keyboard computer",
-    "summary": "A Mitsumi keyboard, replacement membrane, FrameThrower 600 and black TruMouse V4 are on the parts list."
+    "summary": "My A600 parts include a PiStorm 600, a FrameThrower 600, a Mitsumi keyboard with a new membrane and a black TruMouse V4."
   },
   {
     "slug": "a1200",
