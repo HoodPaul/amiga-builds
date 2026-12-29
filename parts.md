@@ -77,11 +77,11 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Fractal Design Focus G | [A1200 Tower](builds/a1200-tower.md) | 1 × black FD-CA-FOCUS-BK-W mid-tower case with a windowed side panel. | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
 | PAL A1200 motherboard | [A1200 Tower](builds/a1200-tower.md) | The seller described a board with polymer capacitors, timing fixes and ultrasonic cleaning. | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | EVGA SuperNOVA 550 GM | [A1200 Tower](builds/a1200-tower.md) | 550 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
-| Phase 5 Blizzard 1230 | [A1200 Tower](builds/a1200-tower.md) | Accelerator supplied with 64 MB of RAM and a SCSI controller. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
+| Phase 5 Blizzard 1230-IV | [A1200 Tower](builds/a1200-tower.md) | I bought the 50 MHz 68030 accelerator with 64 MB of RAM and the SCSI module. It now has a 50 MHz 68882 FPU and 256 MB of Fast RAM across the two boards. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
-| BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230’s SCSI controller. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
+| BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230-IV’s SCSI module. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
 | SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
