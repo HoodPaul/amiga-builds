@@ -23,7 +23,7 @@
     "key": "A500",
     "style": "wide",
     "kind": "Keyboard computer",
-    "summary": "I fitted a black A1200.NET case and UK keycaps. The ACE2b supplies 2 MB of Chip RAM, the A512 carries the clock and the PiStorm uses a Raspberry Pi and SD card from my own stock."
+    "summary": "My Revision 6 A500 has a black A1200.NET case, 2 MB of Chip RAM from the ACE2b and a PiStorm with FrameThrower for HDMI."
   },
   {
     "slug": "a600",
@@ -31,7 +31,7 @@
     "key": "A600",
     "style": "compact",
     "kind": "Keyboard computer",
-    "summary": "The A604n gives my A600 a total of 2 MB of Chip RAM and carries its real-time clock. I also bought a PiStorm 600, a FrameThrower 600 and a Mitsumi keyboard with a new membrane."
+    "summary": "My A600 boots from a PiStorm 600 and uses a FrameThrower 600 for HDMI. The A604n brings Chip RAM to 2 MB and carries the clock."
   },
   {
     "slug": "a1200",
@@ -39,7 +39,7 @@
     "key": "A1200",
     "style": "slim",
     "kind": "Keyboard computer",
-    "summary": "I fitted a PiStorm32 Lite in this black, keyboard-style A1200. The 8 GB Raspberry Pi 4B and SD card came from my own stock."
+    "summary": "The black A1200 wedge has a PiStorm32 Lite with an 8 GB Pi 4B, a Pi Zero 2 W for clockport Wi-Fi and an Indivision AGA MK3 for native video."
   },
   {
     "slug": "a1200-tower",

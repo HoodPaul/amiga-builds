@@ -23,7 +23,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
 | Real-time clock | One Individual Computers RTC module for the A1200 Tower. | Allocated | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
-| Gayle adaptor | Alinea adaptor bought separately for the Tower. The [A1200 wedge](a1200.md) has its own adaptor with the clockport expander. | Bought | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
+| Gayle adaptor | Alinea adaptor bought separately for the Tower. The [A1200 wedge](a1200.md) uses the adaptor supplied with its clockport expander for reset. | Bought | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
 | Expansion | Elbox Mediator PCI 1200, sold as the six-slot TX Black. I still need to check the board revision and PCI slot order. | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | PCMCIA adaptor | KA37 right-angle adaptor for the PCMCIA slot. | Fitted | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
@@ -107,7 +107,7 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - The [Tower parts register](../parts.md#a1200-tower-purchases) lists the additional Ultra ATA cables, USB leads and both grey LCD1602 displays. I use one display on the Gotek.
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
   - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
-  - The AMIGAstore.eu modified ROMs are probably in the [wedge](a1200.md). I still need to check which A1200 uses the [32 GB CompactFlash card and two buffered adaptors](../parts.md#a1200-parts-to-match).
+  - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare and the [two buffered adaptors](../parts.md#previous-purchases-and-fallback-parts) went to Jon with the TF1260.
   - I bought the StarTech card for its rear bracket to mount the Ratte switch. The optical drive audio lead is for this Tower.
   - I use P96 for the Radeon 9250. One of my four iComp clock modules is for this Tower.
   - I bought a separate Gayle adaptor for the Tower.
