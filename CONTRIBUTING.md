@@ -31,3 +31,11 @@ To add a caption, put a filename and plain text in [_data/captions.json](_data/c
 GitHub Pages builds the website from the root of `main` using Jekyll. The Markdown tables are the source for both GitHub and the website. Edit the source files and review the [Pages deployment](https://github.com/HoodPaul/amiga-builds/actions) after committing. No generated HTML needs committing. Check the affected machine and its links on the published site.
 
 For a local build with the GitHub Pages dependencies installed, run `bundle exec jekyll serve` in a checkout after `bundle install`. The site is under `/amiga-builds/`.
+
+## Bills of materials
+
+Keep one UTF-8 CSV in `boms/` per board revision and configuration. Use the existing column order. Add a matching entry to `_data/boms.json` with a unique ID equal to the CSV filename without its extension. The website reads the CSV directly. The file covers one assembly and the quantity column counts pieces, including individual pins where indicated. Use zero for deliberately omitted positions.
+
+Only use `Listed` and `Yes` together for parts with a checked manufacturer number, supplier and exact order code. A supplier file groups these rows by stock code, then multiplies by the selected board count. Keep unconfirmed substitutions, alternative footprints, donor parts, optional extras and unresolved discrepancies out of these files. Add the reason to the notes. A manufactured board or placed order does not establish successful testing.
+
+Record the unit price in GBP excluding VAT with the date or review date and quantity break where known. Leave unpriced fields blank. Remove personal details, order references and tracking links. Check both direct CSV downloads and supplier quantities after publishing.

@@ -3,6 +3,8 @@
 
 # Parts and suppliers
 
+Building a board? Use the [UK bills of materials](https://hoodpaul.github.io/amiga-builds/boms.html) for quantities per PCB, fitting notes and downloadable supplier lists. This page records purchases, including spares.
+
 On the website you can filter by machine, component, supplier, stock code or marketplace item number. I’ve kept original purchase links, even where a listing has ended. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
 
 I’ve combined repeat purchases of the same part for each project. For example, I bought five heatsinks for the A4000D and fitted one to the 68060. The build pages show what’s installed.

@@ -1,0 +1,52 @@
+/* Per-board reference and parts lists */
+#main [hidden] { display: none }
+.bom-lead, #bom-summary p:first-child { font-size: 1.14rem; color: var(--dim) }
+#bom-index h2 { margin: 2.2rem 0 1rem }
+.bom-list, .bom-downloads { background: var(--panel); border: 1px solid var(--line); border-radius: 12px }
+.bom-entry { display: grid; grid-template-columns: 1fr minmax(14rem, 28%) auto; align-items: center; gap: 1rem; padding: 1rem 1.3rem }
+.bom-entry + .bom-entry { border-top: 1px solid var(--line) }
+.bom-name { color: var(--ink); font-size: 1.13rem; font-weight: 660; letter-spacing: -.02em; text-decoration: none }
+.bom-name:hover { color: var(--gold); text-decoration: underline }
+.bom-stage { color: var(--gold); font: .86rem/1.5 var(--mono) }
+.bom-rev, .bom-note, #bom-detail small { color: var(--dim); font-size: .91rem }
+.bom-rev, #bom-detail small { display: block; margin-top: .24rem }
+.bom-file { white-space: nowrap }
+.bom-warning { border-left: 3px solid var(--gold); padding-left: 1rem; margin: 1.1rem 0 }
+#bom-summary a { margin-right: 1.5rem }
+.bom-downloads { padding: 1.2rem; margin: 1.45rem 0 .8rem }
+.bom-downloads p { font-size: .96rem; max-width: 85ch }
+.bom-main-file { font-weight: 700 }
+.bom-actions { display:flex; flex-wrap:wrap; gap:.8rem; align-items:center; margin-top:1rem }
+#bom-detail :is(input,select,button) { font: inherit; font-size: .96rem; background:var(--paper); color:var(--ink); border:1px solid #505862; border-radius:5px; padding:.55rem .7rem; max-width:100% }
+#bom-detail button { cursor:pointer; border-color:var(--gold); color:var(--gold) }
+#bom-detail button:hover { color:var(--paper); background:var(--gold) }
+#bom-detail button:disabled { opacity:.55; cursor:default }
+#bom-detail input[type=number] { width:5rem; margin-left:.5rem }
+#bom-detail table { margin-top: 1rem; font-size:.94rem }
+#bom-detail th:nth-child(1) { width:17% }
+#bom-detail th:nth-child(2) { width:30% }
+#bom-detail th:nth-child(3) { width:23% }
+#bom-detail th:nth-child(4) { width:30% }
+#bom-detail :is(th,td) { padding: .9rem }
+#bom-detail td:first-child small { font-weight:450 }
+#bom-detail code { font: .9rem/1.5 var(--mono); color:var(--ink); overflow-wrap:anywhere }
+#bom-detail .hold { color:var(--gold) }
+#bom-detail .ready { color:#94d8b2 }
+#bom-title:focus { outline:none }
+.bom-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(100%) }
+@media(max-width:720px) {
+  .bom-entry { grid-template-columns: 1fr auto; gap:.5rem; padding:.95rem }
+  .bom-entry>div:first-child { grid-column:1/-1 }
+  .bom-stage { font-size:.8rem }
+  #bom-detail td { padding:.3rem .85rem }
+  #bom-detail td:first-child::before { content:'Qty '; font: .76rem var(--mono); color:var(--dim); text-transform:uppercase }
+  #bom-detail .search input { min-width:0 }
+  #bom-detail select { flex:1 }
+}
+@media print {
+  :root { color-scheme: light; --paper:white; --panel:white; --line:#aaa; --dim:#333; --ink:#111; --gold:#222 }
+  header,footer,.crumb,.search,.bom-downloads,#bom-detail>p:last-child { display:none }
+  #bom-detail :is(td,th,small,strong,a) { color:black }
+  #bom-detail tr { break-inside:avoid; background:white }
+  #bom-detail table { font-size:10pt }
+}

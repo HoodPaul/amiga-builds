@@ -1,0 +1,167 @@
+[
+  {
+    "id": "simm-a7-4mb",
+    "title": "72-pin FPM SIMM · 4 MB",
+    "rev": "Rev A7 · 1M×16 · 70 ns",
+    "stage": "Memory detected",
+    "status": "Four 4 MB boards detected as 16 MB Fast RAM on 7 Nov 2026. No final memory test recorded.",
+    "advice": "Fit two chips on the front. This is the 70 ns build. Match the Hyundai markings, refresh and package. A 60 ns assembly uses a different PD link pattern.",
+    "source": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/35c69cd375fba46bb8c1434f72df5f94a899a821/README.md",
+    "extra": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/35c69cd375fba46bb8c1434f72df5f94a899a821/variants/4MB-70ns/BOM.csv",
+    "group": "Our PCBs"
+  },
+  {
+    "id": "simm-a7-8mb",
+    "title": "72-pin FPM SIMM · 8 MB",
+    "rev": "Rev A7 · 1M×16 · 70 ns",
+    "stage": "Memory detected",
+    "status": "One 8 MB board detected as 2 MB Chip RAM in A4000D on 7 Nov 2026. No final memory test recorded.",
+    "advice": "Fit four chips across both sides. This is the 70 ns build. Match the Hyundai markings, refresh and package. A 60 ns assembly uses a different PD link pattern.",
+    "source": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/35c69cd375fba46bb8c1434f72df5f94a899a821/README.md",
+    "extra": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/35c69cd375fba46bb8c1434f72df5f94a899a821/variants/8MB-70ns/BOM.csv",
+    "group": "Our PCBs"
+  },
+  {
+    "id": "power-12v",
+    "title": "Power distribution · 12 V fan",
+    "rev": "Rev 1.0",
+    "stage": "Fitted",
+    "status": "A4000D diary confirms the 12 V version assembled and fitted. No maximum load test documented. The 5 V front fans use a Berg supply, not J6.",
+    "advice": "The PCB fixes the fan voltage. Check the version and plug orientation before connecting a fan. J6 pin 3 is isolated. The connector codes below match a UK order but physical fit of that batch remains unconfirmed.",
+    "source": "https://github.com/HoodPaul/amiga-power-distribution/blob/0b8f23dca05d5751c436aad36ac743eb1601cf3e/12V-FAN/README.md",
+    "extra": "https://github.com/HoodPaul/amiga-power-distribution/blob/0b8f23dca05d5751c436aad36ac743eb1601cf3e/12V-FAN/docs/BOM.csv",
+    "group": "Our PCBs"
+  },
+  {
+    "id": "power-5v",
+    "title": "Power distribution · 5 V fan",
+    "rev": "Rev 1.0b",
+    "stage": "Variant only",
+    "status": "No installation or maximum load test documented. This is a different PCB from v1.0.",
+    "advice": "The PCB fixes the fan voltage. Check the version and plug orientation before connecting a fan. J6 pin 3 is isolated. The connector codes below match a UK order but physical fit of that batch remains unconfirmed.",
+    "source": "https://github.com/HoodPaul/amiga-power-distribution/blob/0b8f23dca05d5751c436aad36ac743eb1601cf3e/5V-FAN/README.md",
+    "extra": "https://github.com/HoodPaul/amiga-power-distribution/blob/0b8f23dca05d5751c436aad36ac743eb1601cf3e/5V-FAN/docs/BOM.csv",
+    "group": "Our PCBs"
+  },
+  {
+    "id": "a4000d-ide-01",
+    "title": "A4000D IDE expansion",
+    "rev": "Rev 0.1",
+    "stage": "Submitted for manufacture",
+    "status": "Submitted for fabrication on 26 Oct 2026. Headers bought from AliExpress. Connector MPNs, alignment, physical fit and operation remain unverified. UK options are estimates, not the original purchases.",
+    "advice": "Check the 40-way and 34-way sockets together for seating height and clearance. The UK connector choices are candidates only. Only the axial diodes have a supplier list.",
+    "source": "https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/93ed04cec5e87616178a9241a25757dfbfc4f92a/docs/ASSEMBLY.md",
+    "extra": "https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/93ed04cec5e87616178a9241a25757dfbfc4f92a/BOM.csv",
+    "group": "Our PCBs"
+  },
+  {
+    "id": "a4000d-2b",
+    "title": "Amiga 4000D replica",
+    "rev": "AMIGAstore Rev 2B · PAL",
+    "stage": "Running",
+    "status": "Assembled and running in the RetroZen case. The list combines the Rev B parts record with corrections from the fitted machine.",
+    "advice": "Use the NorComp stacked connector for this case. The RCA sockets needed their feet trimming on the uncut edge. Check the actual channels. The RTC carrier diode remains unidentified. The accelerator and SIMMs have separate lists.",
+    "source": "https://hoodpaul.github.io/amiga-builds/builds/a4000d.html#rear-panel-fit",
+    "extra": "https://hoodpaul.github.io/amiga-builds/builds/a4000d.html#rca-socket-height",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "acill-a4000-b",
+    "title": "Acill A4000",
+    "rev": "Rev B · updated Gerbers",
+    "stage": "Partial assembly list",
+    "status": "PCB made by JLCPCB. The upstream assembly file covers 753 placements in 97 groups. Manual parts and the bare board are excluded.",
+    "advice": "Use this only with the updated Gerbers. The placement file also lists parts outside this BOM. Check U700 and U714 socket clearance, locating posts and the extra hand-fitted parts. Do not use the AMIGAstore list as a drop-in equivalent.",
+    "source": "https://github.com/Acill/A4000RevB/tree/29e62e22161f21df3298584f144a6b01f467d6ce/Gerbers-JLCPCB",
+    "extra": "https://hoodpaul.github.io/amiga-builds/builds/a4000d.html",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "bfg9060-03",
+    "title": "BFG9060",
+    "rev": "v0.3 parts record · 68060",
+    "stage": "Running",
+    "status": "The fitted BFG9060 has 128 MB and a revision 6 68060. Check the PCB revision against this v0.3 record.",
+    "advice": "C10 appears in both capacitor groups in the original list. Both are excluded from supplier files until checked. X1 is the card-side KEL connector. The 12 V fan uses the distribution board.",
+    "source": "https://gitlab.com/MHeinrichs/a4000-tk",
+    "extra": "https://hoodpaul.github.io/amiga-builds/builds/a4000d.html",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "a2000-eatx-31",
+    "title": "Amiga 2000 EATX",
+    "rev": "Rev 3.1 · PAL with ISA",
+    "stage": "PCB ordered",
+    "status": "Parts ordered for the PAL motherboard with the ISA section populated. Assembly and functional tests are pending.",
+    "advice": "Check the ISA slots before ordering. The rows measure 4.8624 mm on this revision against a nominal 5.08 mm. A bridgeboard is needed to use standard ISA cards. U800 takes one Bluster module, listed separately.",
+    "source": "https://github.com/jasonsbeer/Amiga-2000-EATX",
+    "extra": "https://github.com/jasonsbeer/Amiga-2000-EATX/issues/45",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "n2630-410b",
+    "title": "Amiga N2630",
+    "rev": "4.1.0b · PGA68 · 256 MB",
+    "stage": "PCB ordered",
+    "status": "Parts ordered for the 50 MHz 68030 and PGA68 FPU configuration. Assembly and tests are pending.",
+    "advice": "Check the FPU footprint before ordering. The PLCC version takes different parts. This build shares X1 with the FPU, leaves X2 empty and needs programmed EPROMs and CPLDs. The socket strips include cutting allowance.",
+    "source": "https://github.com/jasonsbeer/Amiga-N2630",
+    "extra": "https://github.com/jasonsbeer/Amiga-N2630/blob/main/BOM/N2630%20REV%20410b%20MC68882%20PGA.html",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "bluster-c",
+    "title": "Bluster",
+    "rev": "Rev C",
+    "stage": "Parts ready",
+    "status": "Buster replacement for U800 on the A2000 EATX. Parts ready for assembly.",
+    "advice": "Use the Rev C programming file and align both rows of 24 pins in a spare DIP-48 socket. Check underside clearance before soldering.",
+    "source": "https://github.com/LIV2/Bluster",
+    "extra": "https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "zorro-lan-ide-cp-v2f",
+    "title": "Zorro LAN IDE CP",
+    "rev": "V2F",
+    "stage": "Fitted",
+    "status": "Fitted to the A4000D, where the IDE port runs the Pioneer DVD writer. A second card is planned for the A2000 EATX.",
+    "advice": "The list covers 73 parts plus the optional IC8 socket and three shunts. Fit Q1 only and leave Q2 empty. Check RN1, SV2 and F1. CN1 and the solder links are PCB features. The distributor order was in US dollars. The £ figure is a separate UK price for the same resistor.",
+    "source": "https://gitlab.com/MHeinrichs/Zorro-LAN-IDE",
+    "extra": "https://hoodpaul.github.io/amiga-builds/builds/a4000d.html",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "a4092-c",
+    "title": "A4092 SCSI controller",
+    "rev": "Rev C",
+    "stage": "Parts ready",
+    "status": "All components purchased for the A4000D. Assembly and testing are pending.",
+    "advice": "The 25 purchase lines cover 83 components. Leave R2, C46, RN8, J7, RN1 and J2 unpopulated for the standard build. The J2 programming header is optional. Check the oscillator pinout and the programmable devices before fitting. U14 was the subject of an obsolescence notice. No substitute has been confirmed.",
+    "source": "https://github.com/A4091/A4092",
+    "extra": "https://github.com/A4091/A4092/blob/ca155ca7759fe5ea699ca2867f82be06b607c8a7/Gerbers/REV-C/bom.csv",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "hddlw-1",
+    "title": "Amiga HDDLW",
+    "rev": "Rev 1",
+    "stage": "Parts ready",
+    "status": "Parts ready. The A4000D adaptor awaits assembly and the Samsung drive in the A2000 EATX still needs a compatibility check.",
+    "advice": "Fit one power socket only. Check the drive revision and follow the designer’s modification and PAL programming instructions. The socket and INDEX resistor are listed separately. C1 differs between the schematic and parts list. Check it before buying.",
+    "source": "https://github.com/schlae/amiga-hddlw",
+    "extra": "https://github.com/schlae/amiga-hddlw/blob/bd615cf700557898a912501eae4981cdb56d0b8b/amiga-hddlw.csv",
+    "group": "Third-party designs"
+  },
+  {
+    "id": "zorro-terminator-01",
+    "title": "Active Zorro bus terminator",
+    "rev": "V0.1 · 220 Ω",
+    "stage": "Parts ordered",
+    "status": "Matze’s Zorro design. The surface-mount parts were ordered. Assembly and fit on the Mediator are unconfirmed.",
+    "advice": "Use isolated 220 Ω arrays. The 120 Ω SCSI version differs. The header choice and regulator circuit still need checking. This is a reference list only.",
+    "source": "",
+    "extra": "",
+    "group": "Third-party designs"
+  }
+]

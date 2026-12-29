@@ -5,6 +5,8 @@
 
 Some boards belong to one machine. Others have more than one build on the bench. These are the designs, test reports and printed parts I use to keep track of them.
 
+[UK bills of materials and CSV downloads](https://hoodpaul.github.io/amiga-builds/boms.html) include the board revisions, build status and parts that need checking.
+
 ## Processors and expansion
 
 | Project | Machine | What it does | Source |

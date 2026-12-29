@@ -1,0 +1,73 @@
+---
+layout: default
+title: UK bills of materials
+boms: true
+---
+<div class="crumb">
+  <a id="back-boms" href="{{ '/' | relative_url }}">← All machines</a>
+  <a href="{{ '/parts.html' | relative_url }}">Parts and suppliers →</a>
+</div>
+<section id="bom-index" aria-labelledby="catalogue">
+  <span class="eyebrow">Amiga &nbsp; / &nbsp; Reference</span>
+  <h1 id="catalogue">UK bills of materials</h1>
+  <p class="bom-lead">Choose the exact PCB revision to see what goes on one board, which parts need checking and what we paid or were quoted in pounds.</p>
+  <p>Each full CSV includes the board references, quantities, part numbers and fitting notes. Supplier downloads cover a smaller set of parts. A working machine can still have unconfirmed items in its list.</p>
+  <p class="bom-note">Reviewed 29 December 2026 · Historical UK unit prices exclude VAT and delivery. Blank prices mean we have no matching UK figure.</p>
+  {% assign groups = site.data.boms | group_by: 'group' %}
+  {% for group in groups %}
+  <h2 class="rule">{{ group.name | escape }}</h2>
+  <div class="bom-list">
+    {% for b in group.items %}
+    {% assign file = '/boms/' | append: b.id | append: '.csv' %}
+    <div class="bom-entry" data-board="{{ b.id }}">
+      <div><a class="bom-name" href="#{{ b.id }}">{{ b.title | escape }}</a><span class="bom-rev">{{ b.rev | escape }}</span></div>
+      <span class="bom-stage">{{ b.stage | escape }}</span>
+      <a class="bom-file" href="{{ file | relative_url }}" download>Full CSV <span aria-hidden="true">↓</span><span class="bom-sr"> for {{ b.title | escape }} {{ b.rev | escape }}</span></a>
+      <div class="bom-meta" hidden>
+        <p>{{ b.status | escape }}</p>
+        <p class="bom-warning">{{ b.advice | escape }}</p>
+        {% if b.source %}<a href="{{ b.source | escape }}">Source ↗</a>{% endif %}
+        {% if b.extra %}<a href="{{ b.extra | escape }}">Further notes ↗</a>{% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  <h2 class="rule">Before placing an order</h2>
+  <p>Match the board revision and any options first. Compare the manufacturer’s full part number, package, pin spacing and orientation with your board. Read the highlighted checks, particularly for connectors, batteries and programmable devices.</p>
+  <p>These lists cover our builds and parts orders. The <a href="{{ '/projects.html' | relative_url }}">projects page</a> also includes designs still awaiting manufacture, such as the 1M×4 SIMM and Rev 8 video board.</p>
+  <noscript><p>Use the full CSV links above. Interactive lists and supplier files require JavaScript.</p></noscript>
+</section>
+<section id="bom-detail" hidden aria-labelledby="bom-title">
+  <span id="bom-stage" class="eyebrow"></span>
+  <h1 id="bom-title" tabindex="-1"></h1>
+  <div id="bom-summary"></div>
+  <div class="bom-downloads">
+    <div><a class="bom-main-file" id="bom-csv" download>Full CSV · one board ↓</a></div>
+    <div id="bom-export"></div>
+  </div>
+  <p class="bom-note">UK prices are historical, per piece and exclude VAT and delivery. The price break is the quantity priced at the time. Stock, minimum order quantities and current prices can differ. A blank price is unknown.</p>
+  <p id="bom-loading" role="status">Loading the parts list…</p>
+  <div id="bom-ready" hidden>
+    <div class="search">
+      <label for="bom-filter">Filter list</label>
+      <input id="bom-filter" type="search" placeholder="Reference, part number, supplier or note" autocomplete="off">
+      <select id="bom-view" aria-label="Show rows">
+        <option value="all">All rows</option>
+        <option value="check">Check before buying</option>
+        <option value="yes">In supplier files</option>
+        <option value="no">Outside supplier files</option>
+        <option value="priced">With UK prices</option>
+      </select>
+      <output id="bom-count" for="bom-filter bom-view" aria-live="polite"></output>
+    </div>
+    <table>
+      <caption class="bom-sr">Quantities per board and UK unit prices</caption>
+      <thead><tr><th scope="col">Qty / reference</th><th scope="col">Component</th><th scope="col">Source / £ each</th><th scope="col">Ordering and fitting</th></tr></thead>
+      <tbody id="bom-lines"></tbody>
+    </table>
+    <p id="bom-empty" hidden>No matching parts. Clear the search or choose All rows.</p>
+  </div>
+  <p><a href="#all">← All bills of materials</a></p>
+</section>
+<script src="{{ '/assets/boms.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

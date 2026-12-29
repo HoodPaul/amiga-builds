@@ -7,6 +7,8 @@ I wanted an A2000 with room for full-size expansion cards, a real floppy drive a
 
 ## Parts list
 
+**UK bills of materials** · [EATX Rev 3.1](https://hoodpaul.github.io/amiga-builds/boms.html#a2000-eatx-31) · [N2630](https://hoodpaul.github.io/amiga-builds/boms.html#n2630-410b) · [Bluster Rev C](https://hoodpaul.github.io/amiga-builds/boms.html#bluster-c)
+
 The board and expansion cards are at different stages. **Parts ready** means the parts list is covered. **Planned** specifications still need checking on the finished machine.
 
 | Part | Specification | Status | Source |
