@@ -19,11 +19,12 @@ The entries marked **Bought** still need checking against the installed hardware
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
 | Expansion | Elbox Mediator PCI 1200 TX+ in the build notes. Verify the exact board marking and list each fitted card by slot. | Mediator fitted | [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
-| Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Bought | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
-| RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Bought | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
-| Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Bought | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
-| USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
-| Networking | I originally bought a PCMCIA Wi-Fi card for the Tower. I now keep it as a spare. | Current interface to check | [Spare cards](../parts.md#spares-and-backups) |
+| Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
+| RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
+| Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
+| USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
+| Networking | I use the external BlueSCSI v2 for Wi-Fi. | In use | [BlueSCSI Wi-Fi guide for Amiga](https://bluescsi.com/docs/WiFi-Amiga) |
+| Wired Ethernet | Realtek 10/100 Mbps Ethernet card. | Fitted and working | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | Main storage | External 25-pin (DB25) BlueSCSI v2 connected to the Blizzard SCSI module. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
 | BlueSCSI media | 128 GB SanDisk microSD card. | In use | Personal stock |
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
@@ -54,8 +55,10 @@ I chose separate controls and white indicator LEDs for the custom front panel on
 - **29 December 2026** · Recorded the PAL board, EVGA power supply and Blizzard 1230-IV, originally supplied with 64 MB of RAM and the SCSI module.
   - The 68030 and 68882 FPU both run at 50 MHz.
   - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
-  - Matched the Indivision, Radeon and TerraTec cards to their original listings.
-  - Added the controls and LEDs for the Gotek panel. The PCMCIA Wi-Fi card is now a spare.
+  - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
+  - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I use BlueSCSI Wi-Fi for my network connection.
+  - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model and the Mediator revision.
+  - Added the controls and LEDs for the Gotek panel. I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
   - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
   - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.

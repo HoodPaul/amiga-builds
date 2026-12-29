@@ -82,7 +82,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
-| BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230-IV’s SCSI module. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
+| BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230-IV’s SCSI module. I use it for storage and Wi-Fi. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
 | SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
@@ -133,6 +133,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | --- | --- | --- | --- |
 | Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use a Spider II on the Mediator in each machine. The card has four external USB ports and one internal port. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
+| Realtek Ethernet | [A1200 Tower](builds/a1200-tower.md) | 10/100 Mbps network card fitted and working in the Tower. | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | A7 SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB SIMMs provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB SIMM. | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
 | Power distribution board | [A4000D](builds/a4000d.md) | I assembled and fitted the board with the 12 V fan output. | [12 V guide](https://github.com/HoodPaul/amiga-power-distribution/blob/main/12V-FAN/README.md) · [Optical drive mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) |
 | NorComp 179-025-413R691 | [A4000D](builds/a4000d.md) | Stacked DB25 serial and parallel connector. Fit confirmed in the RetroZen case. | [NorComp 179 series](https://www.norcomp.net/series/179-series-dual-port-900) |
