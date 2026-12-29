@@ -33,8 +33,9 @@ The entries marked **Bought** still need checking against the installed hardware
 | Cooling | Fans, heatsinks and mounting hardware if fitted. | To record | |
 | Keyboard | Black Perixx PERIBOARD-106, full-size UK layout with 105 keys and a wired USB-A connection. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 | Other peripherals | Mouse, joystick and adaptors. | To record | |
+| Kickstart ROM | Kickstart 3.2.3 (47.115). | In use | |
 | Software | Amiga Game Station 3.0 (AGS), customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
-| ROM and system details | Kickstart and Workbench versions, patches and PCI drivers. | To record | |
+| System details | Workbench version, patches and PCI drivers. | To record | |
 
 ## Gotek front panel
 
@@ -53,6 +54,6 @@ I chose separate controls and white indicator LEDs for the custom front panel on
   - Added the controls and LEDs for the Gotek panel. The PCMCIA Wi-Fi card is now a spare.
   - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
-  - Like my [A4000D](a4000d.md), the Tower runs my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
+  - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)
