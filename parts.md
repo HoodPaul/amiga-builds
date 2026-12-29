@@ -81,7 +81,10 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
+| BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230’s SCSI controller. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
+| SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
+| SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
 | Gotek rotary encoder | [A1200 Tower](builds/a1200-tower.md) | KY-040 module with knob for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
 | Gotek push-button | [A1200 Tower](builds/a1200-tower.md) | Black 8 mm momentary switch for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |

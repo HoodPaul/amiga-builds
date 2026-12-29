@@ -13,7 +13,7 @@ I’m Paul. This is my record of six Amigas, the parts I’ve collected for them
 | [Amiga 500](builds/a500.md) | Parts for my A500 include an 8373R4PD Enhanced Denise, Gary, Paula and a ZonKEY keyboard controller. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
 | [Amiga 600](builds/a600.md) | A Mitsumi keyboard, replacement membrane, FrameThrower 600 and black TruMouse V4 are on the parts list. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
 | [Amiga 1200](builds/a1200.md) | I chose a black case, UK keycaps, a CA-PSU and a black TruMouse V4 for this keyboard-style A1200. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
-| [Amiga 1200 Tower](builds/a1200-tower.md) | A black Fractal Design Focus G with an Elbox Mediator, Spider II USB and two StarTech CompactFlash readers. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
+| [Amiga 1200 Tower](builds/a1200-tower.md) | A black Fractal Design Focus G with an Elbox Mediator and Spider II USB. I use an external BlueSCSI v2 for main storage and CompactFlash as needed. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
 
 ## How I record a build
 

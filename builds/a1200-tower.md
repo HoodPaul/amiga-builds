@@ -3,7 +3,7 @@
 
 # Amiga 1200 Tower
 
-I built this A1200 into a black Fractal Design Focus G with an Elbox Mediator PCI busboard. I use two StarTech CompactFlash readers for storage and a full-size Perixx USB keyboard. My [keyboard-style A1200](a1200.md) has a separate build diary.
+I built this A1200 into a black Fractal Design Focus G with an Elbox Mediator PCI busboard. The Blizzard 1230’s SCSI controller connects to an external BlueSCSI v2 with a 128 GB SanDisk microSD card. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
 ## Parts list
 
@@ -14,7 +14,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Case | 1 × black Fractal Design Focus G mid-tower (FD-CA-FOCUS-BK-W) with a windowed side panel. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
 | Motherboard | PAL A1200 board. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. Revision still to check. | Bought | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Bought | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
-| Accelerator | Phase 5 Blizzard 1230 with 64 MB of RAM and a SCSI controller. | Bought as a set | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
+| Accelerator | Phase 5 Blizzard 1230 with 64 MB of RAM and a SCSI controller. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Memory | The Blizzard came with 64 MB. Chip RAM and any additional Fast RAM still to check. | 64 MB supplied | |
 | Expansion | Elbox Mediator PCI 1200 TX+ in the build notes. Verify the exact board marking and list each fitted card by slot. | Mediator fitted | [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Bought | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
@@ -22,9 +22,12 @@ The entries marked **Bought** still need checking against the installed hardware
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Bought | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
 | USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | Networking | I originally bought a PCMCIA Wi-Fi card for the Tower. I now keep it as a spare. | Current interface to check | [Spare cards](../parts.md#spares-and-backups) |
+| Main storage | External 25-pin (DB25) BlueSCSI v2 connected to the Blizzard 1230’s SCSI controller. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
+| BlueSCSI media | 128 GB SanDisk microSD card. | In use | Personal stock |
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
+| CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
-| Boot media | Card capacities, IDE controller and boot configuration. | To record | |
+| Storage configuration | IDE controller and boot settings. | To record | |
 | Drives | Floppy and optical drive models still to check. | To record | |
 | Floppy emulator | Gotek with a custom front panel. | Panel parts bought | [Panel parts](#gotek-front-panel) |
 | Cooling | Fans, heatsinks and mounting hardware if fitted. | To record | |
@@ -47,6 +50,7 @@ I chose separate controls and white indicator LEDs for the custom front panel on
 - **29 December 2026** · Recorded the PAL board, EVGA power supply and Blizzard 1230 package with 64 MB and SCSI.
   - Matched the Indivision, Radeon and TerraTec cards to their original listings.
   - Added the controls and LEDs for the Gotek panel. The PCMCIA Wi-Fi card is now a spare.
-  - Confirmed that both StarTech readers, both 45 cm IDE cables and the Perixx keyboard are in use with the Focus G build.
+  - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
+  - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)
