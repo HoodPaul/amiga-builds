@@ -57,7 +57,7 @@ The Tower uses arymanx’s original fan and floppy drive power boards. They form
 
 ## Gotek front panel
 
-[arymanx](https://www.amibay.com/members/arymanx.15647/) also supplied the 3D-printable design for the 5¼-inch Gotek front panel. I originally fitted the Gotek in the second bay using a 5¼-inch to 3½-inch adaptor from an HP desktop. The custom panel is now fitted and working.
+I originally mounted the Gotek in the second drive bay using a 5¼-inch to 3½-inch adaptor from an HP desktop. [arymanx](https://www.amibay.com/members/arymanx.15647/) designed the custom 5¼-inch front panel and sent me the 3D print files in a ZIP archive. The printed panel is now fitted and working.
 
 [Jon at JMC Electronics](https://www.jmc-electronics.co.uk/) converted the Gotek connections to pin headers so I could use the case’s existing wiring, including its USB leads. The Gotek drives the grey LCD1602 display over I²C.
 

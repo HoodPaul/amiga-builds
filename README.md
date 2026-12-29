@@ -25,7 +25,7 @@ The [project index](projects.md) connects the N2630, BFG9060, A4092, Zorro LAN I
 
 I work with Jon at [JMC Electronics](https://www.jmc-electronics.co.uk/) on Amiga hardware and printed parts.
 
-Thanks to [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay for the A1200 Tower’s [rear panel and baseplate](builds/a1200-tower.md#rear-panel-and-baseplate) and the [5¼-inch Gotek panel design](builds/a1200-tower.md#gotek-front-panel). His fan and floppy drive power board was the basis for our [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) project. Jon fitted the Gotek pin headers so I could use the case wiring.
+Thanks to [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay for the A1200 Tower’s [rear panel and baseplate](builds/a1200-tower.md#rear-panel-and-baseplate) and for sending me the 3D print files for his [5¼-inch Gotek front panel](builds/a1200-tower.md#gotek-front-panel). His fan and floppy drive power board was the basis for our [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) project. Jon fitted the Gotek pin headers so I could use the case wiring.
 
 The linked authors and maintainers deserve credit for their own designs. I used Codex to help organise these records and build the website.
 
