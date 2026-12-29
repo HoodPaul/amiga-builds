@@ -57,10 +57,15 @@ Three points along the overhanging edge need extra support. I made printed feet 
 
 The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) uses outer frame V0.10 and inner carrier V0.9d. The slim optical drive sits above two 3½-inch bays. The removable carrier lets me change the lower drive without remaking the front of the case.
 
+<figure class="diary-photo" style="max-width: 714px">
+  <a href="../photos/diary/a2000-eatx-drive-carrier-draft.png"><img src="../photos/diary/a2000-eatx-drive-carrier-draft.png" alt="Draft 3D-printed carrier in the Focus G front panel with a slim DVD drive at the top, a floppy drive in the middle and a Gotek fascia below" width="714" height="476" loading="lazy"></a>
+  <figcaption>I used this draft print to check how the DVD drive, floppy drive and Gotek fascia lined up with the Focus G front panel. <a href="../photos/diary/a2000-eatx-drive-carrier-draft.png">View full size</a></figcaption>
+</figure>
+
 ## Build diary
 
 - **November 2026** · Ordered the EATX PCB and started collecting parts for the N2630 and Bluster boards.
-- **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive drive carriers to check the hole positions.
+- **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive [drive carriers](#case-and-drive-fit) to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
 - **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
   - I bought a CY-SA-101 converter for the slimline SATA optical drive in the top bay.
