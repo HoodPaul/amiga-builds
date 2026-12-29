@@ -30,8 +30,13 @@ The entries marked **Bought** still need checking against the installed hardware
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | Monitor switch bracket | Rear bracket from a StarTech two-port RS-232 PCI card for the Ratte Auto Monitor Switch. | Bought | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
+| VGA extensions | Three 30 cm male-to-female leads. | Bought | [Pair](https://www.aliexpress.com/item/1005007931265977.html) · [Single lead](https://www.aliexpress.com/item/1005008250149594.html) |
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
+| Audio adaptors | Two 3.5 mm stereo to twin RCA adaptors, option C. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
 | USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) · [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
+| USB panel extension | 20 cm AMUP-AF-BK USB 2.0 lead. | Bought | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) |
+| USB header adaptors | Two 15 cm USB 3.0 to USB 2.0 adaptors, 20-pin male to 9-pin female. | Bought | [AliExpress](https://www.aliexpress.com/item/1005008038691036.html) |
+| USB header leads | Two USB-A male to 9-pin male leads. | Bought | [AliExpress](https://www.aliexpress.com/item/1005007394991982.html) |
 | Networking | I use the external BlueSCSI v2 for Wi-Fi. | In use | [BlueSCSI Wi-Fi guide for Amiga](https://bluescsi.com/docs/WiFi-Amiga) |
 | Wired Ethernet | Realtek 10/100 Mbps Ethernet card. | Fitted and working | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | Main storage | External 25-pin (DB25) BlueSCSI v2 connected to the Blizzard SCSI module. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
@@ -40,6 +45,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
+| Additional IDE cables | Five 80-conductor Ultra ATA ribbon cables with three connectors per cable. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
 | Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. | Removed | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | IDE controller | Elbox 4xEIDE’99 buffered interface for the DVD-RW drive. | In use | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
 | Boot settings | Boot priority and device settings. | To record |  |
@@ -47,10 +53,11 @@ The entries marked **Bought** still need checking against the installed hardware
 | Optical drive audio cable | Internal lead from the CD-ROM drive to the sound card, supplied with four drive screws. | Bought | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Physical floppy drive | Drive model and fitment to check. | To record | |
 | Floppy emulator | Gotek with a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
-| Cooling | Fans, heatsinks and mounting hardware if fitted. | To record | |
+| Cooling | Pack of 20 black 10 × 10 × 10 mm aluminium heatsinks with pads. Fan details still to record. | Bought | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
 | Keyboard | Black Perixx PERIBOARD-106, full-size UK layout with 105 keys and a wired USB-A connection. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 | USB input adaptor | One RISKYKVM adaptor for the keyboard and mouse. | Fitted | [USB input](#keyboard-and-mouse) |
 | USB hub | Four-port GL850G USB 2.0 hub on the back of the RISKYKVM adaptor. | In use | [AliExpress](https://www.aliexpress.com/item/1005005391073913.html) |
+| Additional USB hub | Blue four-port GL850G hub. The sky-blue version is a spare. | Bought | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
 | Other peripherals | Mouse and joystick models. | To record | |
 | Kickstart ROM | Kickstart 3.2.3 (47.115). | In use | |
 | Software | Amiga Game Station 3.0 (AGS), customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
@@ -97,6 +104,7 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - I use a GL850G hub on the back of arymanx’s RISKYKVM board for both the keyboard and mouse.
   - I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
   - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
+  - The [Tower parts register](../parts.md#a1200-tower-purchases) lists the additional Ultra ATA cables, USB leads and both grey LCD1602 displays. I use one display on the Gotek.
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
   - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
   - I’ve kept the modified Kickstart ROM set, 32 GB CompactFlash card and two buffered adaptors in the [parts list for both A1200s](../parts.md#a1200-parts-to-match) until I check which items went into each machine.
@@ -107,4 +115,4 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
   - I use the 40 cm Blizzard SCSI Kit cable for the external BlueSCSI v2. I also fitted the A1200 motherboard insulation in the Tower.
 
-[Shared projects](../projects.md) · [Parts and suppliers](../parts.md)
+[Shared projects](../projects.md) · [Parts and suppliers](../parts.md#a1200-tower-purchases)

@@ -3,9 +3,11 @@
 
 # Parts and suppliers
 
-On the website you can filter by machine, component, supplier, stock code or marketplace item number. I’ve kept original purchase links, even where a listing has ended. See each build page for the parts currently in use. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
+On the website you can filter by machine, component, supplier, stock code or marketplace item number. I’ve kept original purchase links, even where a listing has ended. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
 
-[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Previous purchases and fallback parts](#previous-purchases-and-fallback-parts) · [Unassigned parts](#unassigned-parts)
+I’ve combined repeat purchases of the same part for each project. For example, I bought five heatsinks for the A4000D and fitted one to the 68060. The build pages show what’s installed.
+
+[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Board parts](#board-parts) · [Shared supplies](#shared-supplies) · [Workshop](#workshop) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Previous purchases and fallback parts](#previous-purchases-and-fallback-parts) · [Unassigned parts](#unassigned-parts)
 
 <a id="bought-or-supplied"></a>
 
@@ -18,10 +20,13 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | Jon had boards made by JLCPCB from the updated Acill Gerbers. These are the other possible source of the fitted motherboard. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
 | DB23 male connector | [A4000D](builds/a4000d.md) | One 23-pin male connector from Individual Computers. | [iComp male drawing](https://wiki.icomp.de/wiki/DB23_connector#DB23-male_connector) |
 | DB23 female connector | [A4000D](builds/a4000d.md) | One 23-pin female connector from Individual Computers. | [iComp female drawing](https://wiki.icomp.de/wiki/DB23_connector#DB23-female_connector) |
+| RP5C01 real-time clocks | [A4000D](builds/a4000d.md) | 4 × DIP-18 clock chips from two packs. | [AliExpress](https://www.aliexpress.com/item/1005007608073865.html) |
+| ADV7120KP30 video DACs | [A4000D](builds/a4000d.md) | 5 × digital-to-analogue converters. | [AliExpress](https://www.aliexpress.com/item/1005008420243531.html) |
+| 28.37516 MHz oscillators | [A4000D](builds/a4000d.md) | 4 × DIP-14 active oscillators from two packs. | [AliExpress](https://www.aliexpress.com/item/1005006334111876.html) |
 | BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay made the bare board. The assembled accelerator has 128 MB of Fast RAM. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
 | Motorola MC68060RC50 | [A4000D](builds/a4000d.md) | Revision 6 CPU for the BFG9060, mask 71E41J, rated at 50 MHz. | [Amiga68k](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) |
 | 68060 processor sockets | [A4000D](builds/a4000d.md) | 2 × open-centre PGA-206 sockets bought for the BFG9060 accelerator project. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-replacement-parts/Socket-for-68060-processor-PGA-206::1460.html) |
-| 68060 heatsink | [A4000D](builds/a4000d.md) | Black passive aluminium heatsink, 50 × 50 × 15 mm. A separate fan sits on my 3D-printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
+| 68060 heatsink | [A4000D](builds/a4000d.md) | 5 × black aluminium heatsinks, 50 × 50 × 15 mm. I fitted one to the 68060 with a separate fan on my printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
 | BFG9060 fan | [A4000D](builds/a4000d.md#cooling) | 1 × Noctua NF-A6x15 FLX, 60 × 60 × 15 mm, 12 V, 3-pin. Powered by the distribution board’s fan header. | [Amazon UK](https://www.amazon.co.uk/dp/B0DJMHV4RP) · [Noctua](https://www.noctua.at/en/products/nf-a6x15-flx/specifications) |
 | Front case fans | [A4000D](builds/a4000d.md#cooling) | 2 × Noctua NF-A4x10 5V, 40 × 40 × 10 mm each, 5 V, 3-pin. Both use the Berg connector’s 5 V supply. | [Amazon UK](https://www.amazon.co.uk/dp/B00NEMGCIA) · [Noctua](https://www.noctua.at/en/products/nf-a4x10-5v/specifications) |
 | Emerson PrPMC8005E-1259 | [A4000D](builds/a4000d.md) | 450 MHz MPC7410 PowerPC G4 module with 128 MB of RAM for the PMC-to-PCI carrier project. | [eBay listing](https://www.ebay.co.uk/itm/184255849620) |
@@ -29,13 +34,16 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | Elbox eFlash 4000 2 MB | [A4000D](builds/a4000d.md) | Bought from AMIGAstore.eu with the software download option. | [AMIGAstore.eu](https://amigastore.eu/953-eflash-4000-2mb.html) |
 | Indivision AGA MK3 | [A4000D](builds/a4000d.md) | I bought the A4000D/CD32 version directly from Individual Computers. It is fitted and working. | [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
 | Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Bought from highpuff on AmiBay. | [Seller’s listing](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
+| VGA extension cables | [A4000D](builds/a4000d.md) | 2 × 50 cm, male to female. | [AliExpress](https://www.aliexpress.com/item/1005007931265977.html) |
 | Sapphire Radeon 9250 PCI | [A4000D](builds/a4000d.md) | Bought the 128 MB card on eBay for the Mediator. | [eBay listing](https://www.ebay.co.uk/itm/188912040996) |
 | TerraTec SoundSystem 512i Digital | [A4000D](builds/a4000d.md) | Bought on eBay. The seller’s photo shows the board marking `TT801-QD Vers. 1.0`. | [eBay listing](https://www.ebay.co.uk/itm/376752905839) · [Model reference](https://www.dosdays.co.uk/topics/Manufacturers/terratec/512i_digital.php) |
+| AMST-AF-BK USB extensions | [A4000D](builds/a4000d.md) | 3 × 30 cm USB 2.0 panel-mount leads for the rear USB-A socket. | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) · [Mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount) |
 | Edimax EN-9130TXA | [A4000D](builds/a4000d.md) | Stand-in 10/100 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/264292733411) |
 | A4092 Rev C | [A4000D](builds/a4000d.md) | All components purchased for the SCSI-2 controller. | [A4092 project](https://github.com/A4091/A4092) |
 | BlueSCSI v2 | [A4000D](builds/a4000d.md) | Bought the internal 50-pin version with Wi-Fi from Amiga68k. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2/) · [Printed bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
-| SCSI ribbon cable | [A4000D](builds/a4000d.md) | 50-pin (2 × 25) IDC cable for the BlueSCSI, approximately 50 cm long. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
-| CompactFlash-to-IDE adaptor | [A4000D](builds/a4000d.md) | Double-sided adaptor with a 40-pin female IDE connector. I use it with a 64 GB SanDisk Extreme PRO CompactFlash card. | [AliExpress adaptor](https://www.aliexpress.com/item/1005004672188280.html) |
+| SCSI ribbon cables | [A4000D](builds/a4000d.md) | 2 × 50 cm, 50-pin (2 × 25) IDC leads for the BlueSCSI. The 30 cm pair is in [spares](#spares-and-backups). | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
+| SD35VC0 SD-to-IDE adaptor | [A4000D](builds/a4000d.md) | One 3½-inch, 40-pin adaptor fitted in my printed rear expansion bay bracket. I swap between SD and CompactFlash manually. | [AliExpress](https://www.aliexpress.com/item/1005012270492071.html) · [Bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
+| CompactFlash-to-IDE adaptors | [A4000D](builds/a4000d.md) | 2 × double-sided 3½-inch adaptors with 40-pin female IDE connectors. I use one with a 64 GB SanDisk Extreme PRO card. | [AliExpress](https://www.aliexpress.com/item/1005004672188280.html) |
 | Pioneer DVR-112D BK | [A4000D](builds/a4000d.md) | Black ATAPI DVD writer connected to the IDE port on the Zorro LAN IDE CP. | [eBay listing](https://www.ebay.co.uk/itm/358402770731) |
 | Dual floppy ribbon cable | [A4000D](builds/a4000d.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable. I bought this one on eBay. | [eBay listing](https://www.ebay.co.uk/itm/167023018821) |
 | TEAC FD-235HF | [A4000D](builds/a4000d.md) | Black 3½-inch floppy drive fitted in preparation for the HDDLW modification. The adaptor awaits assembly. | [eBay listing](https://www.ebay.co.uk/itm/227565170610) |
@@ -50,15 +58,20 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| RTC62423A real-time clocks | [A2000 EATX](builds/a2000-eatx.md) | 10 × SOP-24 clock chips. | [AliExpress](https://www.aliexpress.com/item/1005010646086840.html) |
+| 15-pin VGA sockets | [A2000 EATX](builds/a2000-eatx.md) | 10 packs of 5 right-angle female sockets, 50 in total. | [AliExpress](https://www.aliexpress.com/item/1005005950949521.html) |
 | Corsair SF450 | [A2000 EATX](builds/a2000-eatx.md) | 450 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |
 | Peripheral power cable | [A2000 EATX](builds/a2000-eatx.md) | Four-pin lead listed for the Corsair CX750M. Compatibility with the SF450 is unconfirmed. | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
+| ATX power extension | [A2000 EATX](builds/a2000-eatx.md) | One 50 cm extension, 24-pin to 20+4-pin. | [AliExpress](https://www.aliexpress.com/item/1005012037866509.html) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Individual Computers shipped the OCS/ECS version for my A2000 EATX. | [iComp listing](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | RGB2HDMI DX | [A2000 EATX](builds/a2000-eatx.md) | Backup video adaptor in case our Rev 8 RGBtoHDMI board is not ready for the build. | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
+| Stereo audio adaptor | [A2000 EATX](builds/a2000-eatx.md) | One 3.5 mm to twin RCA adaptor, option C. | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
 | Individual Computers Buddha | [A2000 EATX](builds/a2000-eatx.md) | Zorro IDE controller. I’m choosing between this card and the RIPPLE IDE for the A2000 EATX. | [eBay listing](https://www.ebay.co.uk/itm/920070933371) |
 | RIPPLE IDE | [A2000 EATX](builds/a2000-eatx.md) | Alternative to the Buddha. I ordered the RIPPLE IDE from RetroZen. | [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) |
 | Chenyang CY-SA-101 | [A2000 EATX](builds/a2000-eatx.md) | Bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
+| Slimline SATA lead | [A2000 EATX](builds/a2000-eatx.md) | One 50 cm lead with a 13-pin (7+6) connector, SATA data and Molex power for the optical drive. Ordered. | [AliExpress](https://www.aliexpress.com/item/1005006577742973.html) |
 | Dual floppy ribbon cable | [A2000 EATX](builds/a2000-eatx.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable for the EATX build. | [AmigaKit CABFDD260](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
 | PS/2 keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) | Listed for the Amiga 1500. I expect to use the shared A4000D keyboard and DIN adaptor instead. | [eBay listing](https://www.ebay.co.uk/itm/146384808545) |
 
@@ -99,6 +112,8 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | CA-PSU | [A1200](builds/a1200.md) | External power supply for the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
 | Fan adaptor coupler | [A1200](builds/a1200.md) | Four-pin Berg coupler for the fan adaptor in the A1200 wedge. | [AmigaKit ADAPWRFLP](https://www.amigakit.com/floppy-power-berg-coupler-joiner-adapter-p-91296.html) |
 | Indivision AGA MK3 (wedge) | [A1200](builds/a1200.md) | A1200/A4000T version for the keyboard-style A1200. The Tower has a separate unit from eBay. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Indivision-AGA-MK3-flickerfixer-for-AGA-Amigas::1357.html) |
+| Stereo audio cable | [A1200 wedge](builds/a1200.md) | One 1.5 m lead with 3.5 mm plugs at both ends. | [AliExpress](https://www.aliexpress.com/item/1005006445881194.html) |
+| Stereo audio adaptor | [A1200 wedge](builds/a1200.md) | One 3.5 mm to twin RCA adaptor, option C. | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
 | HDD LED adaptor | [A1200](builds/a1200.md) | Archi-Tech adaptor for displaying drive activity on the A1200 LEDs. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/HDD-LED-adapter-for-Amiga-1200::1301.html) |
 | CompactFlash reset button | [A1200](builds/a1200.md) | I repurposed the RGB2HDMI menu button cable as the CompactFlash reset switch. | [AmigaKit CABRGBHDM](https://www.amigakit.com/push-menu-cable-hdmi-adapter-rgb2hdmi-p-91330.html) |
 | Four-way clockport expander | [A1200](builds/a1200.md) | Alinea expander supplied with the Gayle adaptor. The kit did not include a ROM adaptor. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/4-way-clockport-expander-for-Amiga-1200::995.html) |
@@ -129,9 +144,14 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | PCI/Zorro bracket | [A1200 Tower](builds/a1200-tower.md) | Fitted to the custom rear panel. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Indivision AGA MK3 (Tower) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Ratte switch rear bracket | [A1200 Tower](builds/a1200-tower.md) | The rear bracket from a StarTech two-port RS-232 PCI card is for the Ratte Auto Monitor Switch. | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
+| VGA extension cables | [A1200 Tower](builds/a1200-tower.md) | 3 × 30 cm, male to female. Two from the first listing and one from the second. | [AliExpress 1](https://www.aliexpress.com/item/1005007931265977.html) · [AliExpress 2](https://www.aliexpress.com/item/1005008250149594.html) |
 | Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
+| Stereo audio adaptors | [A1200 Tower](builds/a1200-tower.md) | 2 × 3.5 mm to twin RCA, option C. | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
 | Elbox Spider II | [A1200 Tower](builds/a1200-tower.md) | USB 2.0 PCI controller for the Mediator. Fitted and working in the Tower. | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) |
+| AMUP-AF-BK USB extension | [A1200 Tower](builds/a1200-tower.md) | One 20 cm USB 2.0 panel-mount lead. | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) |
+| USB 3.0 to USB 2.0 header adaptors | [A1200 Tower](builds/a1200-tower.md) | 2 × 15 cm, 20-pin male to 9-pin female. | [AliExpress](https://www.aliexpress.com/item/1005008038691036.html) |
+| USB-A to internal header leads | [A1200 Tower](builds/a1200-tower.md) | 2 × USB-A male to 9-pin male. | [AliExpress](https://www.aliexpress.com/item/1005007394991982.html) |
 | BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230-IV’s SCSI module. I use it for storage and Wi-Fi. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
 | Blizzard SCSI Kit cable | [A1200 Tower](builds/a1200-tower.md) | 40 cm cable in use with the Blizzard 1230-IV SCSI module and external BlueSCSI v2. | [AmigaKit CABSCSKIT](https://www.amigakit.com/blizzard-scsi-cable-p-498.html) |
 | SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
@@ -139,14 +159,17 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
+| Ultra ATA ribbon cables | [A1200 Tower](builds/a1200-tower.md) | 5 × 80-conductor IDE cables with three connectors each (39/40-pin). The two 45 cm Aquarius leads are a separate pair. | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
 | Optical drive audio cable | [A1200 Tower](builds/a1200-tower.md) | CD-ROM to sound card lead supplied with four drive screws. I may need another for the [A4000D](builds/a4000d.md). | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Gotek front panel | [A1200 Tower](builds/a1200-tower.md) | Working 5¼-inch panel printed from files supplied by arymanx. Jon fitted pin headers to the Gotek. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [Panel details](builds/a1200-tower.md#gotek-front-panel) |
-| Gotek LCD1602 display | [A1200 Tower](builds/a1200-tower.md) | Grey Snvi 16 × 2 character display with a PCF8574 I²C interface. Working on the Gotek. | [AliExpress](https://www.aliexpress.com/item/1005007758009506.html) |
+| Gotek LCD1602 displays | [A1200 Tower](builds/a1200-tower.md) | 2 × grey Snvi 16 × 2 character displays with PCF8574 I²C interfaces. One is working on the Gotek front panel. | [AliExpress](https://www.aliexpress.com/item/1005007758009506.html) |
 | Gotek rotary encoder | [A1200 Tower](builds/a1200-tower.md) | KY-040 module with knob for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
 | Gotek push-button | [A1200 Tower](builds/a1200-tower.md) | Black 8 mm momentary switch for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
 | Gotek indicator LEDs | [A1200 Tower](builds/a1200-tower.md) | Pack of ten 3 mm diffused white LEDs for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
 | RISKYKVM USB adaptors | [A1200 Tower](builds/a1200-tower.md) | One fitted in the Tower and one spare for possible use in the A4000D. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) · [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM) |
-| GL850G USB 2.0 hub | [A1200 Tower](builds/a1200-tower.md) | Fitted to the back of arymanx’s RISKYKVM adaptor so the keyboard and mouse can share one board. | [AliExpress](https://www.aliexpress.com/item/1005005391073913.html) |
+| GL850G USB 2.0 hubs | [A1200 Tower](builds/a1200-tower.md) | 2 × four-port hubs with USB sockets. I fitted one to the back of arymanx’s RISKYKVM adaptor for the keyboard and mouse. | [AliExpress](https://www.aliexpress.com/item/1005005391073913.html) |
+| Blue GL850G USB 2.0 hub | [A1200 Tower](builds/a1200-tower.md) | One blue four-port hub for the Tower. The sky-blue version is in [spares](#spares-and-backups). | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
+| Aluminium heatsinks | [A1200 Tower](builds/a1200-tower.md) | 20 × black 10 × 10 × 10 mm heatsinks with pads. | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
 | Perixx PERIBOARD-106 | [A1200 Tower](builds/a1200-tower.md) | Black 105-key UK-layout keyboard with a wired USB-A connection. | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 
 ## A1200 parts to match
@@ -164,8 +187,54 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | A2048 | A500+ | I bought this expansion for an A500+ and later donated it to Jon. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a2048.html) |
 | Dual floppy power leads | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | One two-way power lead for each build. I bought one from Amiga-Shop.net and one from AmigaKit (CABPWRFSP). I haven’t checked which machine has the AmigaKit lead. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/2-fold-disk-drive-power-cable::1206.html) · [AmigaKit CABPWRFSP](https://www.amigakit.com/floppy-splitter-power-cable-p-1030.html) |
 | Real-time clock modules | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Four iComp RTC modules, one for each machine. The A500 clock is on the A512 and the A600 clock is on the A604n. | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
-| Xilinx XC95144XL-10TQG144C | N2630 and A4092 | Parts bought for the two board projects. | [AliExpress listing](https://www.aliexpress.com/item/1005004587390118.html) |
-| Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | Parts sourced in separate batches. | [AliExpress listing 1](https://www.aliexpress.com/item/1005012853690643.html) · [Listing 2](https://www.aliexpress.com/item/1005013212844422.html) |
+
+## Board parts
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| Motorola MC68030RC50C | N2630 | 2 × 50 MHz processors. | [AliExpress](https://www.aliexpress.com/item/1005009683727541.html) |
+| Motorola MC68882RC50A | N2630 | 2 × 50 MHz floating-point units in PGA68 packages. | [AliExpress](https://www.aliexpress.com/item/1005006842008830.html) |
+| Xilinx XC95144XL-10TQG144C | N2630 | 10 × 144-pin CPLDs for the processor cards. | [AliExpress](https://www.aliexpress.com/item/1005004587390118.html) |
+| Cirrus Logic CL-GD5434 | GBAPII++ | 2 × QFP-208 graphics chips, listed as J-QC-F. The complete card came from AmiBay. | [AliExpress](https://www.aliexpress.com/item/1005013149828818.html) |
+| LSI53C710 SCSI controllers | A4092 | 6 chips in total. I bought two single chips and two packs of two QFP-160 chips. | [AliExpress 1](https://www.aliexpress.com/item/1005009226242387.html) · [AliExpress 2](https://www.aliexpress.com/item/1005012750474546.html) |
+| Xilinx XC95144XL-10TQG144C | A4092 | 5 × 144-pin CPLDs for the SCSI controllers. | [AliExpress](https://www.aliexpress.com/item/1005004587390118.html) |
+| 50 MHz active oscillators | A4092 | 10 × 5 V oscillators in 5032 packages. | [AliExpress](https://www.aliexpress.com/item/1005006140200465.html) |
+| AMS1117-3.3 regulators | A4092 | 10 × 3.3 V regulators in SOT-223 packages. | [AliExpress](https://www.aliexpress.com/item/1005005885801552.html) |
+| Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | 2 × 144-pin CPLDs. A further three are in [spares](#spares-and-backups). | [AliExpress](https://www.aliexpress.com/item/1005013212844422.html) |
+| Xilinx XC95288XL | Zorro LAN IDE CP | 5 chips from a listing covering both 10TQ144I and 10TQG144C. Exact suffix to check. | [AliExpress](https://www.aliexpress.com/item/1005012853690643.html) |
+| RJ45 panel extensions | Zorro LAN IDE CP | One 30 cm and one 50 cm lead, male to female. | [AliExpress](https://www.aliexpress.com/item/1005005915910418.html) |
+| 14-pin IDC ribbon cables | Zorro LAN IDE CP | One each at 20, 30 and 50 cm. Two rows of seven pins on a 2.54 mm pitch. | [AliExpress](https://www.aliexpress.com/item/1005004762590129.html) |
+| LSI 9300-16i slot brackets | PPC carrier | Ordered two packs of three 12 cm brackets. Fit still to check. | [AliExpress](https://www.aliexpress.com/item/1005013048796393.html) |
+| LSI 9361-8i slot brackets | PPC carrier | Ordered one pack of five full-height 4U brackets. Fit still to check. | [AliExpress](https://www.aliexpress.com/item/1005009699800731.html) |
+| Double-row female headers | [A4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) | 2.54 mm pitch. 30 of each listing option, “20Pin” and “17Pin”. | [AliExpress](https://www.aliexpress.com/item/1005008966856219.html) |
+| 40-pin IDC box headers | [A4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) | 10 right-angle and 10 straight headers, each with two rows of 20 pins. | [AliExpress](https://www.aliexpress.com/item/1005006195593825.html) |
+| 34-pin IDC box headers | [A4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) | 10 straight headers with two rows of 17 pins for the floppy connection. | [AliExpress](https://www.aliexpress.com/item/1005006195593825.html) |
+| DB23 connectors | [DB23 connector project](https://github.com/HoodPaul/amiga-db23-alternative) | 7 male and 5 female connectors on hand. These are separate from the iComp pair for the A4000D. | [AliExpress](https://www.aliexpress.com/item/1005012138133288.html) |
+| Additional DB23 connectors | [DB23 connector project](https://github.com/HoodPaul/amiga-db23-alternative) | A further 2 male and 2 female connectors on order. | [AliExpress](https://www.aliexpress.com/item/1005012138133288.html) |
+
+## Shared supplies
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| BitFunx OSSC v1.8 | Shared across Amiga builds | One Open Source Scan Converter with an ABS enclosure and HDMI output. | [AliExpress](https://www.aliexpress.com/item/32992317490.html) |
+| Motherboard speakers | Shared across Amiga builds | 15 plug-in buzzers, one pack of five and one of ten. | [AliExpress 1](https://www.aliexpress.com/item/1005005342735583.html) · [AliExpress 2](https://www.aliexpress.com/item/1005007550841623.html) |
+| Angitu floppy power leads | Shared across Amiga builds | 4-pin female to female. 9 × 30 cm and 6 × 50 cm. | [AliExpress](https://www.aliexpress.com/item/1005003251624675.html) |
+| Floppy power leads | Shared across Amiga builds | 4 × 30 cm, 4-pin female to female, from a second supplier listing. | [AliExpress](https://www.aliexpress.com/item/1005002935483870.html) |
+| Eight-way jumper leads | Shared across Amiga builds | 30 cm leads in packs of ten. 20 male to male, 20 female to female and 10 male to female. | [AliExpress](https://www.aliexpress.com/item/1005005996835448.html) |
+| Breakaway pin headers | Shared across Amiga builds | 40 single-row strips of 40 pins each. Pin length 11.5 mm. | [AliExpress](https://www.aliexpress.com/item/1005008747214913.html) |
+| M3 low-profile screws | Shared across Amiga builds | 6 mm head diameter. 50 of each length (5, 6, 7, 8, 10 and 12 mm). | [AliExpress](https://www.aliexpress.com/item/1005009412452370.html) |
+| M3 × 12 mm low-profile screws | Shared across Amiga builds | 100 screws with 7 mm heads. | [AliExpress](https://www.aliexpress.com/item/1005009412452370.html) |
+| M3 hex nuts | Shared across Amiga builds | 100 in 304 stainless steel. | [AliExpress](https://www.aliexpress.com/item/4000152457370.html) |
+| M3 hex nuts | Shared across Amiga builds | 300 in carbon steel. | [AliExpress](https://www.aliexpress.com/item/4000152457370.html) |
+
+## Workshop
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| Four-pin floppy power terminals | Workshop | 100 contacts for miniature floppy drive power connectors. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
+| Four-pin floppy power housings | Workshop | 10 housings with 2.54 mm pitch. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
+| Four-pin floppy power connectors | Workshop | 10 flat right-angle connectors. The [high-profile pack](#spares-and-backups) is a spare. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
+| Four-pin floppy power connectors | Workshop | 10 straight connectors. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
 
 ## Software
 
@@ -193,6 +262,8 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | Keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | 5-pin DIN male to 6-pin mini-DIN female. Lets the A2000 EATX use the A4000D keyboard. | [eBay listing](https://www.ebay.co.uk/itm/178306276619) |
 | Keyboard feet | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Black 3M self-adhesive rubber feet, 12 × 4 mm, for the printed keyboard case. | [eBay listing](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
 | Keyrah V3 | [Checkmate keyboard](projects.md#keyboard-cases) | USB interface for the Amiga keyboard and joysticks in the black Checkmate case. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Keyrah-V3-USB-Keyboard-Joystick-Interface::1311.html) |
+| PS/2 cable | [Checkmate keyboard](projects.md#keyboard-cases) | One 1 m male-to-male lead. | [AliExpress](https://www.aliexpress.com/item/1005005860866697.html) |
+| PS/2 cable | [Shared A2000 EATX and A4000D keyboard](projects.md#keyboard-cases) | One 3 m male-to-male lead for the printed keyboard project. | [AliExpress](https://www.aliexpress.com/item/1005005860866697.html) |
 
 ## Spares and backups
 
@@ -223,6 +294,18 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | Black Boing Ball badge | Spare | Self-adhesive case badge with a black background. Unused. | [AmigaKit STKBDGBBB](https://www.amigakit.com/boing-ball-sticker-badge-black-p-1084.html) |
 | White Boing Ball badge | Spare | Self-adhesive case badge with a white background. Unused. | [AmigaKit STKBDGBBW](https://www.amigakit.com/boing-ball-sticker-badge-white-p-1083.html) |
 | CompactFlash-to-IDE adaptor | Spare | 40-pin male IDE connector with a PCI slot bracket. | [eBay listing](https://www.ebay.co.uk/itm/364016036247) |
+| CompactFlash-to-IDE adaptor | Spare | One 40-pin adaptor, large PCB with chip. | [AliExpress](https://www.aliexpress.com/item/1005010803352201.html) |
+| CompactFlash-to-IDE adaptors | Spare | 2 × 3½-inch adaptors with 39/40-pin connectors. | [AliExpress](https://www.aliexpress.com/item/1005005805447910.html) |
+| MicroSD-to-IDE adaptor | Spare | One 3½-inch adaptor with a 40-pin male connector. | [AliExpress](https://www.aliexpress.com/item/1005009009962199.html) |
+| SCSI ribbon cables | Spare | 2 × 30 cm, 50-pin (2 × 25) IDC cables. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
+| Slimline SATA lead | Spare | One 50 cm 13-pin (7+6) lead with SATA data and Molex power. Ordered as a spare. | [AliExpress](https://www.aliexpress.com/item/1005006577742973.html) |
+| Four-pin floppy power connectors | Spare | 10 high-profile right-angle connectors. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
+| VGA cables | Spare | 2 × 30 cm, male to male. | [AliExpress](https://www.aliexpress.com/item/1005007931265977.html) |
+| Right-angle USB 2.0 adaptors | Spare | One downward-facing and one left-facing adaptor. | [AliExpress](https://www.aliexpress.com/item/1005007273449529.html) |
+| GL850G USB 2.0 hub | Spare | One sky-blue four-port hub. | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
+| Xilinx XC95288XL-10TQG144C | Spare | 3 × 144-pin CPLDs. | [AliExpress](https://www.aliexpress.com/item/1005013212844422.html) |
+| ICS570A clock chips | Spare | 10 × SOP-8 clock chips. | [AliExpress](https://www.aliexpress.com/item/1005010113271810.html) |
+| M1.4 × 3 mm low-profile screws | Spare | 100 screws with 2.5 mm heads. | [AliExpress](https://www.aliexpress.com/item/1005009412452370.html) |
 
 ## Previous purchases and fallback parts
 
@@ -261,8 +344,6 @@ On the website you can filter by machine, component, supplier, stock code or mar
 | A7 SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB SIMMs provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB SIMM. | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
 | Power distribution board | [A4000D](builds/a4000d.md) | I assembled and fitted the board with the 12 V fan output. | [12 V guide](https://github.com/HoodPaul/amiga-power-distribution/blob/main/12V-FAN/README.md) · [Optical drive mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) |
 | NorComp 179-025-413R691 | [A4000D](builds/a4000d.md) | Stacked DB25 serial and parallel connector. Fit confirmed in the RetroZen case. | [NorComp 179 series](https://www.norcomp.net/series/179-series-dual-port-900) |
-| SD35VC0 | [A4000D](builds/a4000d.md) | SD-to-IDE adaptor fitted in my printed rear expansion bay bracket. I swap between SD and CompactFlash manually. | [AliExpress](https://www.aliexpress.com/item/1005012270492071.html) · [Bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
-| AMST-AF-BK | [A4000D](builds/a4000d.md) | USB-A extension tail for the rear mount. | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) · [Mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount) |
 | Metal RJ45 bezel | Zorro LAN IDE CP | Ethernet bezel used when sizing the printed spacers. | [eBay](https://www.ebay.co.uk/itm/397937168243) · [Spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
 
 [Shared projects](projects.md) · [Keyboard cases](projects.md#keyboard-cases)
