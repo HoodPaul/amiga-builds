@@ -26,7 +26,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | BlueSCSI v2 | [A4000D](builds/a4000d.md) | Bought the internal 50-pin version with Wi-Fi from Amiga68k. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2/) · [Printed bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
 | SCSI ribbon cable | [A4000D](builds/a4000d.md) | 50-pin (2 × 25) IDC cable for the BlueSCSI, approximately 50 cm long. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
 | CompactFlash-to-IDE adaptor | [A4000D](builds/a4000d.md) | Double-sided adaptor with a 40-pin female IDE connector. I use it with a 64 GB SanDisk Extreme PRO CompactFlash card. | [AliExpress adaptor](https://www.aliexpress.com/item/1005004672188280.html) |
-| TEAC FD-235HF | [A4000D](builds/a4000d.md) | Black 3½-inch floppy drive fitted for the HDDLW modification. | [eBay listing](https://www.ebay.co.uk/itm/227565170610) |
+| TEAC FD-235HF | [A4000D](builds/a4000d.md) | Black 3½-inch floppy drive fitted in preparation for the HDDLW modification. The adaptor awaits assembly. | [eBay listing](https://www.ebay.co.uk/itm/227565170610) |
 | Gotek FlashFloppy PLUS | [A4000D](builds/a4000d.md) | Black floppy emulator with an OLED display, rotary control and AT32F435 microcontroller. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
 | TEAC FD-235HG | [A4000D](builds/a4000d.md) | Earlier floppy drive, since replaced by the FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/318519649765) |
 | DriveRDY | [A4000D](builds/a4000d.md) | Temporary floppy drive adaptor. | [eBay listing](https://www.ebay.co.uk/itm/394844527396) |
