@@ -107,7 +107,7 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - The [Tower parts register](../parts.md#a1200-tower-purchases) lists the additional Ultra ATA cables, USB leads and both grey LCD1602 displays. I use one display on the Gotek.
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
   - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
-  - I’ve kept the modified Kickstart ROM set, 32 GB CompactFlash card and two buffered adaptors in the [parts list for both A1200s](../parts.md#a1200-parts-to-match) until I check which items went into each machine.
+  - The AMIGAstore.eu modified ROMs are probably in the [wedge](a1200.md). I still need to check which A1200 uses the [32 GB CompactFlash card and two buffered adaptors](../parts.md#a1200-parts-to-match).
   - I bought the StarTech card for its rear bracket to mount the Ratte switch. The optical drive audio lead is for this Tower.
   - I use P96 for the Radeon 9250. One of my four iComp clock modules is for this Tower.
   - I bought a separate Gayle adaptor for the Tower.

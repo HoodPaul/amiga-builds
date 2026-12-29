@@ -23,7 +23,7 @@
     "key": "A500",
     "style": "wide",
     "kind": "Keyboard computer",
-    "summary": "The ACE2b supplies 2 MB of Chip RAM and the A512 carries the clock. The Raspberry Pi and SD card for the PiStorm came from my own stock."
+    "summary": "I fitted a black A1200.NET case and UK keycaps. The ACE2b supplies 2 MB of Chip RAM, the A512 carries the clock and the PiStorm uses a Raspberry Pi and SD card from my own stock."
   },
   {
     "slug": "a600",
@@ -48,5 +48,14 @@
     "style": "tower",
     "kind": "Mediator tower",
     "summary": "A black Fractal Design Focus G with a 50 MHz Blizzard 1230-IV, 256 MB of Fast RAM and an Elbox Mediator with Spider II USB. I use an external BlueSCSI v2 for main storage and CompactFlash as needed."
+  },
+  {
+    "slug": "emulated-amiga",
+    "name": "Raspberry Pi 500+",
+    "key": "Pi 500+",
+    "style": "pi500",
+    "kind": "Amiga emulation",
+    "summary": "My UK Raspberry Pi 500+ runs Amiga Game Selector 3.1 beta. I paired it with a white and red 15.6-inch Raspberry Pi Monitor and a four-port USB 3 Hub.",
+    "detail": true
   }
 ]

@@ -7,7 +7,7 @@ On the website you can filter by machine, component, supplier, stock code or mar
 
 I’ve combined repeat purchases of the same part for each project. For example, I bought five heatsinks for the A4000D and fitted one to the 68060. The build pages show what’s installed.
 
-[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Board parts](#board-parts) · [Shared supplies](#shared-supplies) · [Workshop](#workshop) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Previous purchases and fallback parts](#previous-purchases-and-fallback-parts) · [Unassigned parts](#unassigned-parts)
+[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [Emulated Amiga](#emulated-amiga) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Board parts](#board-parts) · [Shared supplies](#shared-supplies) · [Workshop](#workshop) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Previous purchases and fallback parts](#previous-purchases-and-fallback-parts) · [Unassigned parts](#unassigned-parts)
 
 <a id="bought-or-supplied"></a>
 
@@ -18,6 +18,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and PSU bought together. RetroZen specifies 250 W. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
 | Amiga 4000 Replica Project Board Rev 2B | [A4000D](builds/a4000d.md) | I bought two boards. I have yet to confirm whether the A4000D uses one of these or one of Jon’s JLCPCB boards. | [AMIGAstore.eu](https://amigastore.eu/en/903-amiga-4000-replica-proyect-board-rev-2b.html) |
 | Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | Jon had boards made by JLCPCB from the updated Acill Gerbers. These are the other possible source of the fitted motherboard. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
+| A4000 chipset | [A4000D](builds/a4000d.md) and Jon’s A4000 | Two sets of nine chips (Amiga-a4000chipset). We fitted one complete set in each machine. Analogic listed Alice as used and working and the other eight chips as new. | [Analogic](https://www.analogic.co.uk/analogic-new-amiga-a4000-chipset-please-read-description-17228.html) · [Part numbers and quantities](builds/a4000d.md#a4000-chipset) |
 | DB23 male connector | [A4000D](builds/a4000d.md) | One 23-pin male connector from Individual Computers. | [iComp male drawing](https://wiki.icomp.de/wiki/DB23_connector#DB23-male_connector) |
 | DB23 female connector | [A4000D](builds/a4000d.md) | One 23-pin female connector from Individual Computers. | [iComp female drawing](https://wiki.icomp.de/wiki/DB23_connector#DB23-female_connector) |
 | RP5C01 real-time clocks | [A4000D](builds/a4000d.md) | 4 × DIP-18 clock chips from two packs. | [AliExpress](https://www.aliexpress.com/item/1005007608073865.html) |
@@ -80,6 +81,9 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | Bouncing Ball case badge | [A600](builds/a600.md) · [A1200](builds/a1200.md) | Colour logo sticker for the A600 and the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/386320274653) |
+| Black A500 case | [A500](builds/a500.md) | Replacement case fitted to my A500. | [A1200.NET](https://www.a1200.net/shop/new-amiga-500-cases/) |
+| A500 accessories kit | [A500](builds/a500.md) | Fitted to the black case. The kit includes HDMI, USB, Ethernet and microSD extensions. | [A1200.NET](https://www.a1200.net/shop/amiga-500-accessories-kit/) |
+| Black UK keycaps | [A500](builds/a500.md) | I fitted the April set to the A500’s Mitsumi keyboard. | [A1200.NET](https://www.a1200.net/shop/amiga-keycaps-black/) |
 | A500 insulation | [A500](builds/a500.md) | Insulating sheets for the A500 and A500+. | [AMIGAstore.eu](https://amigastore.eu/en/684-insulation-layers-for-amiga.html) |
 | A500 dust cover | [A500](builds/a500.md) | Paired with the matching A500 mouse mat. | [AmigaKit KEYCVRAM5](https://www.amigakit.com/a500-dust-cover-amiga-plus-p-939.html) |
 | A500 mouse mat | [A500](builds/a500.md) | A500 logo mouse mat to go with the dust cover. | [AmigaKit MSEMATA50](https://www.amigakit.com/a500-logo-branded-mouse-p-728.html) |
@@ -114,6 +118,10 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | CA-PSU | [A1200](builds/a1200.md) | External power supply for the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
 | PiStorm32 Lite | [A1200 wedge](builds/a1200.md) | Fitted in the keyboard-style A1200. I bought the accelerator board on its own. | [AMIGAstore.eu](https://amigastore.eu/937-pistorm32-lite-amiga-1200.html) |
 | Raspberry Pi 4 Model B and SD card | [A1200 wedge](builds/a1200.md) | 8 GB Pi 4B and SD card for the PiStorm32 Lite. Card capacity to confirm. | Personal stock |
+| 32 GB SD card with SD-to-IDE adaptor | [A1200 wedge](builds/a1200.md) | Preconfigured card, SD-to-IDE interface and ribbon cable from the AmigaOS 3.2 package. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
+| Second 32 GB SD card | [A1200 wedge](builds/a1200.md) | A second preconfigured SD card from the same package, without another interface. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
+| A1200 Kickstart LO/HI ROMs | [A1200 wedge](builds/a1200.md) | One physical pair supplied with the AmigaOS 3.2 CD-ROM package. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
+| AmigaOS 3.2.2 ehide.device ROMs | [A1200 wedge](builds/a1200.md) | Unused. I no longer use a TF1260 in this machine. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-3-2-2-rom-burning-service-for-amiga-a1200/) |
 | Fan adaptor coupler | [A1200](builds/a1200.md) | Four-pin Berg coupler for the fan adaptor in the A1200 wedge. | [AmigaKit ADAPWRFLP](https://www.amigakit.com/floppy-power-berg-coupler-joiner-adapter-p-91296.html) |
 | Indivision AGA MK3 (wedge) | [A1200](builds/a1200.md) | A1200/A4000T version for the keyboard-style A1200. The Tower has a separate unit from eBay. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Indivision-AGA-MK3-flickerfixer-for-AGA-Amigas::1357.html) |
 | Stereo audio cable | [A1200 wedge](builds/a1200.md) | One 1.5 m lead with 3.5 mm plugs at both ends. | [AliExpress](https://www.aliexpress.com/item/1005006445881194.html) |
@@ -176,11 +184,19 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Aluminium heatsinks | [A1200 Tower](builds/a1200-tower.md) | 20 × black 10 × 10 × 10 mm heatsinks with pads. | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
 | Perixx PERIBOARD-106 | [A1200 Tower](builds/a1200-tower.md) | Black 105-key UK-layout keyboard with a wired USB-A connection. | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 
+## Emulated Amiga
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| Raspberry Pi 500+ Desktop Kit | [Pi 500+](builds/emulated-amiga.md) | UK keyboard computer with 16 GB RAM and a 256 GB SSD. Includes a USB-C power supply, mouse, HDMI cable and guide. | [The Pi Hut](https://thepihut.com/products/raspberry-pi-500-plus-desktop-kit) |
+| Raspberry Pi Monitor | [Pi 500+](builds/emulated-amiga.md) | White and red 15.6-inch Full HD IPS display. | [The Pi Hut](https://thepihut.com/products/raspberry-pi-monitor) |
+| Raspberry Pi USB 3 Hub | [Pi 500+](builds/emulated-amiga.md) | Four USB-A ports. | [The Pi Hut](https://thepihut.com/products/raspberry-pi-usb-3-hub) |
+
 ## A1200 parts to match
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| Kickstart 3.2.3 for A1200 | [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | One A1200 ROM set with the TF1230/TF1260 boot modification. I still need to check which build it went into. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
+| Kickstart 3.2.3 for A1200 | [A1200 wedge](builds/a1200.md) | I believe the AMIGAstore.eu TF1230/TF1260 boot ROM set is in the wedge. I still need to check the fitted pair. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
 | AmigaOS 3.2.3 CompactFlash | [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | One 32 GB A1200 CF card. I bought the adaptors separately. | [AMIGAstore.eu](https://amigastore.eu/908-amigaos-321-cf-card.html) |
 | Buffered CF-to-IDE adaptors | [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Two A1200/A600 adaptors. One came with a 55 cm IDE cable with three 44-pin IDC connectors. The other came without a cable. | [AMIGAstore.eu](https://amigastore.eu/en/891-a1200600-cf-ide-adapter-buffered.html) |
 
@@ -244,6 +260,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Software | Machine | Use | Public links |
 | --- | --- | --- | --- |
+| Amiga Game Selector 3.1 beta | [Raspberry Pi 500+](builds/emulated-amiga.md) | I use this for my standalone Amiga emulation setup. | [Software notes](builds/emulated-amiga.md#amiga-software) |
+| AmigaOS 3.2 CD-ROM | [A1200 wedge](builds/a1200.md) | I bought the CD package with the A1200 LO/HI ROMs and two [32 GB SD cards](#a1200-purchases). | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
 | P96 RTG software | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use P96 with the Radeon 9250 on both Mediator systems. | [iComp shop](https://shop.icomp.de/index.php/en/shop/product/p96-rtg-software-not-logged-in.html) · [P96 documentation](https://wiki.icomp.de/wiki/P96) |
 | AmiTCP install disk (ADF) | Unassigned | Amiga disk image of the AmiTCP networking installer. | [iComp shop](https://shop.icomp.de/index.php/en/shop/product/amitcp-install-disk-adf-not-logged-in.html) · [AmiTCP documentation](https://wiki.icomp.de/wiki/AmiTCP) |
 
@@ -261,6 +279,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | --- | --- | --- | --- |
 | Mitsumi A500/A500+ keyboard | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | I fitted the mechanism with its green LED in the black 3D-printed case. The keyboard works on the A4000D. | [eBay listing](https://www.ebay.co.uk/itm/800075330488) |
 | Mitsumi A500/A500+ keyboard with green LED | [A500](builds/a500.md) | ZonKEY 6570 fitted. I’ve grouped the two green-LED Mitsumi purchases by build for reference. | [eBay listing](https://www.ebay.co.uk/itm/389581104271) |
+| Black UK keycaps | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | I fitted the February set to the [shared keyboard](projects.md#keyboard-cases) in the black printed case. | [A1200.NET](https://www.a1200.net/shop/amiga-keycaps-black/) |
 | Black CDTV keycaps | Project to confirm | Original Commodore keycaps sold individually. I haven’t matched these to a particular keyboard yet. | [eBay listing](https://www.ebay.co.uk/itm/166309190853) |
 | ZonKEY 6570 | [A500](builds/a500.md) · [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | I fitted one controller to the A500 keyboard and another to the keyboard shared by the A2000 EATX and A4000D. | [eBay listing](https://www.ebay.co.uk/itm/235736884759) |
 | Keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | 5-pin DIN male to 6-pin mini-DIN female. Lets the A2000 EATX use the A4000D keyboard. | [eBay listing](https://www.ebay.co.uk/itm/178306276619) |
@@ -275,8 +294,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | --- | --- | --- | --- |
 | A500 Rev 5 motherboard | Spare | 1989 board supplied without the custom chips. | [eBay listing](https://www.ebay.co.uk/itm/800405716772) |
 | 8520 CIA chips | Spare | Pair of Rev 1 chips sold for the A500, A500+, A1500 and A2000. | [eBay listing](https://www.ebay.co.uk/itm/800388459685) |
-| TF1260 | Spare | 68060 accelerator card for the Amiga 1200. | [eBay listing](https://www.ebay.co.uk/itm/298141031428) |
-| TF1260 active cooler | Spare | Bought for the TF1260 accelerator. Both are now spares. | [eBay listing](https://www.ebay.co.uk/itm/297775719159) |
+| TF1260 | Spare | I kept this eBay A1200 accelerator as a spare. The [RetroPassion card](#previous-purchases-and-fallback-parts) went to Jon. | [eBay listing](https://www.ebay.co.uk/itm/298141031428) |
+| TF1260 active cooler | Spare | Originally bought for the TF1260. | [eBay listing](https://www.ebay.co.uk/itm/297775719159) |
 | 3dfx Voodoo 4 4500 | Spare | PCI graphics card. | [eBay listing](https://www.ebay.co.uk/itm/117037217685) |
 | 3dfx Voodoo Banshee | Spare | Creative Labs CT6760 PCI graphics card with 16 MB of video memory. | [eBay listing](https://www.ebay.co.uk/itm/366124916913) |
 | Sound Blaster 128 | Spare | Creative CT4750 PCI sound card with a CT5880-DEQ chip. | [eBay listing](https://www.ebay.co.uk/itm/226376476719) |
@@ -315,6 +334,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Status | Notes | Public link |
 | --- | --- | --- | --- |
+| TerribleFire TF1260 | Sold to Jon | I bought this A1200 accelerator from RetroPassion without a CPU. The [eBay TF1260](#spares-and-backups) is a separate card. | [RetroPassion](https://www.retropassion.co.uk/product/tf1260-amiga-a1200/) |
 | Buffered 4xIDE interface | Previous purchase | A1200/A600 buffered interface with a 12 cm lead for 2½-inch IDE devices. The Tower uses the Elbox 4xEIDE’99 for its DVD-RW drive. | [AmigaKit 4XBUFFIDE](https://www.amigakit.com/a1200a600-4xide-buffered-interface-p-465.html) |
 | FastIDE adaptor | Previous purchase | A1200 adaptor for the AmigaKit 4xIDE interface. | [AmigaKit 4XFASTIDE](https://www.amigakit.com/fastide-a1200-adapter-4xide-interface-p-12692.html) |
 | Clockport extension | Not in use | I don’t use this extension in the A1200 Tower. The wedge has two separate 12 cm cables from Amiga-Shop.net. | [AmigaKit CABCLKEXT](https://www.amigakit.com/clockport-extension-cable-p-662.html) |

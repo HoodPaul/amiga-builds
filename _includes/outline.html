@@ -34,6 +34,33 @@
       {% endif %}
     </g>
   </g>
+  {% elsif shape == 'pi500' %}
+  <g>
+    <rect x="106" y="17" width="208" height="124" rx="6" fill="#313840"/>
+    <rect x="112" y="23" width="196" height="110" rx="2" fill="#101519" class="thin"/>
+    <path d="M122 141l-7 9h190l-6-9" fill="#262c32"/>
+    <path d="M125 44l7-10h14m-22 16h42" class="thin"/>
+    <g transform="translate(146 66) skewX(-26)" stroke="none">
+      <rect x="0" width="8" height="23" fill="#db6852"/>
+      <rect x="11" width="8" height="23" fill="#f3c36b"/>
+      <rect x="22" width="8" height="23" fill="#98cdb8"/>
+      <rect x="33" width="8" height="23" fill="#75a8d9"/>
+    </g>
+    <text x="192" y="86" font-family="monospace" font-weight="bold" font-size="23" fill="#f1f2eb" stroke="none">AGS 3.1β</text>
+    <path d="M138 137h36m71 0h36" stroke="#e56f62" stroke-width="2"/>
+    <path d="M92 158h215l17 37-4 6H74l-3-6z" fill="#242b31"/>
+    <path d="M71 195h253l-4 6H74z" fill="#11161a"/>
+    <g class="thin">
+      {% for row in (0..4) %}<g transform="translate({{ row | times: -3 | plus: 95 }} {{ row | times: 6 | plus: 162 }}) scale({{ row | times: 0.03 | plus: 1 }} 1)">
+        {% for key in (0..16) %}<rect x="{{ key | times: 12 }}" width="9" height="4" rx=".6"/>{% endfor %}
+      </g>{% endfor %}
+      <path d="M135 186h80v5h-80z" fill="#20262b" class="gold"/>
+      <path d="M353 162q-1-13-14-13h-20"/>
+    </g>
+    <rect x="340" y="162" width="26" height="34" rx="12" fill="#252c31"/>
+    <path d="M353 162v10m-12 3h24" class="thin"/>
+    <path d="M353 167v5" class="gold" stroke-width="3"/>
+  </g>
   {% elsif shape == 'desktop' %}
   <g transform="translate(41 17)">
     <path fill="#252c31" d="M8 78 108 23l218 24-93 62z"/>

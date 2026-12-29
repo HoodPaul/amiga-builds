@@ -20,6 +20,7 @@ Upload JPG, JPEG, PNG or WebP files into [photos](photos). Use a filename from t
 | Amiga 600 | `photos/a600-01.jpg` |
 | Amiga 1200 | `photos/a1200-01.jpg` |
 | Amiga 1200 Tower | `photos/a1200-tower-01.jpg` |
+| Raspberry Pi 500+ | `photos/emulated-amiga-01.jpg` |
 
 Use the exact lowercase prefix. The number is part of the name, so the two A1200 builds stay separate. Remove location metadata, personal labels and serial numbers from photographs before sharing.
 

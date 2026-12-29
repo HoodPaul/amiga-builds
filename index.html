@@ -7,7 +7,7 @@ home: true
   <div>
     <span class="eyebrow">Paul Hood &nbsp; / &nbsp; Hardware collection</span>
     <h1>My Amiga builds<span>.</span></h1>
-    <p>Six machines, from the A500 to the A4000D. These are my build notes, the parts I’ve used and the pieces I’ve made to get everything to fit.</p>
+    <p>My collection spans six Amigas, from the A500 to the A4000D. I also run <a href="{{ '/builds/emulated-amiga.html' | relative_url }}">Amiga Game Selector on a Raspberry Pi 500+</a>. These are my build notes, parts and custom fittings.</p>
   </div>
   <div class="quick">
     <a href="{{ '/projects.html' | relative_url }}">Shared hardware projects <span>↗</span></a>
@@ -17,6 +17,7 @@ home: true
 {% for m in site.data.machines %}
 {% if forloop.index == 1 %}<section aria-labelledby="work"><h2 class="rule" id="work">Build diaries</h2><div class="cards lead">{% endif %}
 {% if forloop.index == 3 %}</div></section><section aria-labelledby="more"><h2 class="rule" id="more">Also in the collection</h2><div class="cards small">{% endif %}
+{% if m.style == 'pi500' %}</div></section><section aria-labelledby="emulation"><h2 class="rule" id="emulation">Emulation</h2><div class="cards emulation">{% endif %}
   <a class="card" href="{{ '/builds/' | append: m.slug | append: '.html' | relative_url }}">
     {% include art.html machine=m %}
     <div class="caption">

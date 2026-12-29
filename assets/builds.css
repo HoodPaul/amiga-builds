@@ -91,6 +91,11 @@ tbody tr:hover { background: #20272e }
 .models { justify-content: start; margin-top: 44px; border-top: 1px solid var(--line); padding-top: 30px }
 footer { border-top: 1px solid var(--line); margin-top: 68px; padding: 25px 0 40px; font-size: .9rem; color: var(--dim) }
 footer .wrap { flex-wrap: wrap }
+.emulation { grid-template-columns: minmax(0,1fr) }
+@media (min-width:721px) {
+  .emulation .card { display: grid; grid-template-columns: 41% 1fr }
+  .emulation .art { height: 100%; aspect-ratio: auto; border: 0; border-right: 1px solid var(--line) }
+}
 @media (max-width:940px) {
   .intro { align-items: start; flex-direction: column; gap: 22px }
   .quick { width: 100%; display: flex; gap: 24px; border: 0 }

@@ -43,6 +43,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Floppy adaptor | HDDLW Rev 1 high-density adaptor. Drive compatibility still to check. | Parts ready | [HDDLW](https://github.com/schlae/amiga-hddlw) |
 | Cooling and power | Retain the front fans. A printed bar carries the distribution PCB across two unused mounting points 126 mm apart. | Mount designed | [PCB](https://github.com/HoodPaul/amiga-power-distribution) · [Bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) |
 | Keyboard | Shared black 3D-printed keyboard with a Mitsumi A500/A500+ mechanism, green LED and ZonKEY 6570 controller. | Working on the A4000D | [Mitsumi keyboard](https://www.ebay.co.uk/itm/800075330488) · [Keyboard cases](../projects.md#keyboard-cases) |
+| Keycaps | Black UK set for the shared A2000 EATX and A4000D keyboard. | Fitted | [A1200.NET](https://www.a1200.net/shop/amiga-keycaps-black/) |
 | Keyboard adaptor | 5-pin DIN male to 6-pin mini-DIN female adaptor for the A2000 EATX keyboard socket. | Bought | [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) |
 | Shared keyboard cable | 3 m male-to-male PS/2 lead for the A2000 EATX and A4000D keyboard. | Bought | [AliExpress](https://www.aliexpress.com/item/1005005860866697.html) · [Keyboard parts](../parts.md#keyboard-parts) |
 | PS/2 keyboard adaptor | PC keyboard adaptor sold for the Amiga 1500. I plan to use the shared keyboard instead. | Likely to remain unused | [eBay listing](https://www.ebay.co.uk/itm/146384808545) |
