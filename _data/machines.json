@@ -23,7 +23,7 @@
     "key": "A500",
     "style": "wide",
     "kind": "Keyboard computer",
-    "summary": "The ACE2b supplies 2 MB of Chip RAM and the A512 carries the clock. I bought a PiStorm with a Raspberry Pi 3 Model A+ and an angled RGB2HDMI with its own Pi Zero W."
+    "summary": "The ACE2b supplies 2 MB of Chip RAM and the A512 carries the clock. I bought a PiStorm with an A500 relocator and an angled RGB2HDMI for video."
   },
   {
     "slug": "a600",
@@ -39,7 +39,7 @@
     "key": "A1200",
     "style": "slim",
     "kind": "Keyboard computer",
-    "summary": "I chose a black case, UK keycaps, a CA-PSU and a black TruMouse V4 for this keyboard-style A1200."
+    "summary": "I chose a black case, UK keycaps, a CA-PSU and a black TruMouse V4 for this keyboard-style A1200. The 8 GB Raspberry Pi 4B and SD card came from my own stock."
   },
   {
     "slug": "a1200-tower",
