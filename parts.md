@@ -91,7 +91,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | ACE2b | [A500](builds/a500.md) | Provides all 2 MB of Chip RAM in the A500. | [iComp](https://shop.icomp.de/index.php/en/shop/product/ace2.html) |
 | A512 | [A500](builds/a500.md) | Fitted in the trapdoor as the carrier for the iComp real-time clock module. The ACE2b supplies the 2 MB of Chip RAM. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Ram-storage-media/A512-KB-memory-expansion-for-A500::816.html) |
 | PiStorm | [A500](builds/a500.md) | I fitted the accelerator and the A500/A500+ relocator. The original kit listing included a printed guide, a Pi 3 Model A+ and a 64 GB SD card with AmigaOS 3.2.3, applications and games. | [AMIGAstore.eu](https://amigastore.eu/853-pistorm.html) |
-| Raspberry Pi and SD card | [A500](builds/a500.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM. I boot from a 128 GB SD card with a 64 GB image. | Personal stock |
+| Raspberry Pi | [A500](builds/a500.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM for the PiStorm. | [thepihut.com](https://thepihut.com/products/raspberry-pi-3-model-a-plus) |
+| PiStorm SD card | [A500](builds/a500.md) | I boot from a 128 GB SD card with a 64 GB image. | Personal stock |
 | RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | I donated the kit to Jon. It came with a Pi Zero W, a configured SD card and a Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip fitted to the Revision 6 board. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
 | Large external Gotek | [A500](builds/a500.md) | Black FlashFloppy PLUS with OLED display and rotary control. It works with the Sordan cable. I bought the internal A4000D Gotek from the same listing. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
