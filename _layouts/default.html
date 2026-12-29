@@ -9,7 +9,7 @@
   <title>{{ page_title | escape }} · Paul Hood</title>
   <meta name="description" content="{{ unit.summary | default: site.description | escape }}">
   <meta name="theme-color" content="#101317">
-  <link rel="stylesheet" href="{{ '/assets/builds.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/builds.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/assets/mark.svg' | relative_url }}" type="image/svg+xml">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 </head>
