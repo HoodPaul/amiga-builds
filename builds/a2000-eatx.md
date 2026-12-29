@@ -24,7 +24,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | HDMI option | RGBtoHDMI with Raspberry Pi Zero. Our Rev 8 design adds a separate Paula audio output for AmiGUS. | Rev 8 untested | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) |
 | RTG graphics | GBAPII++ with Cirrus Logic CL-GD5434. | Bought on AmiBay | [Project](https://gitlab.com/MHeinrichs/A500-GraKa) |
 | Sound | AmiGUS sound card. | Planned | [AmiGUS](https://github.com/necronomfive/AmiGUS-pub) |
-| Networking and IDE | Zorro LAN IDE CP with Ethernet, IDE and clock port. The RJ45 position depends on cable reach. | Card allocation open | [Zorro LAN IDE CP](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) |
+| Networking and IDE | Zorro LAN IDE CP with Ethernet, IDE and a clock port. | Installation planned | [Zorro LAN IDE CP](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) |
 | Storage | IDE storage. A separate Buddha controller is an option if needed. | To confirm | [Controller notes](../projects.md) |
 | Optical drive | LG / HL-DT-ST GT80N, 12.7 mm slimline SATA CD/DVD drive, in the top bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
 | Floppy drive | Samsung SFD-321B 3½-inch drive in the middle bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
