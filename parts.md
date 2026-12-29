@@ -19,6 +19,7 @@ These are the public product pages and project references I kept while collectin
 | Indivision AGA MK3 | [A4000D](builds/a4000d.md) | Bought the A4000D/CD32 version directly from Individual Computers. | [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
 | Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Bought from highpuff on AmiBay. | [Seller’s listing](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
 | Sapphire Radeon 9250 PCI | [A4000D](builds/a4000d.md) | Bought the 128 MB card on eBay for the Mediator. | [eBay listing](https://www.ebay.co.uk/itm/188912040996) |
+| TerraTec SoundSystem 512i Digital | [A4000D](builds/a4000d.md) | Bought on eBay. The seller’s photo shows the board marking `TT801-QD Vers. 1.0`. | [eBay listing](https://www.ebay.co.uk/itm/376752905839) · [Model reference](https://www.dosdays.co.uk/topics/Manufacturers/terratec/512i_digital.php) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
