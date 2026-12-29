@@ -35,7 +35,8 @@ The entries marked **Bought** still need checking against the installed hardware
 | Monitor switch bracket | I mounted the Ratte switch on the rear bracket from a StarTech two-port RS-232 PCI card. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
 | VGA extensions | I use one of the three 30 cm male-to-female extensions as a loop cable for the Ratte switch. | One in use | [Pair](https://www.aliexpress.com/item/1005007931265977.html) · [Single lead](https://www.aliexpress.com/item/1005008250149594.html) |
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
-| Audio adaptors | Two 3.5 mm stereo to twin RCA adaptors, option C. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
+| Audio loop | 3.5 mm stereo to twin RCA adaptor, option C. | One of two in use | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
+| Monitor audio | I use the monitor’s hard-wired 3.5 mm lead if it has one. Otherwise I use a stereo cable with a 3.5 mm plug at each end. | In use |  |
 | USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) · [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | USB HID panel extensions | AMST-AFPCB-BK and AMUP-AF-BK USB 2.0 leads for the keyboard and mouse. I bought both types in 10 cm and 20 cm lengths. The fitted lengths and quantities are unconfirmed. | Bought | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) |
 | Gotek USB adaptor | A 15 cm USB 3.0 to USB 2.0 adaptor connects the Gotek to the case’s USB 3.0 header. It has a 20-pin male plug and a 9-pin female socket. | Fitted | [AliExpress](https://www.aliexpress.com/item/1005008038691036.html) |
@@ -47,13 +48,12 @@ The entries marked **Bought** still need checking against the installed hardware
 | BlueSCSI media | 128 GB SanDisk microSD card. | In use | Personal stock |
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
-| IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
-| Additional IDE cables | Five 80-conductor Ultra ATA ribbon cables. I think I damaged and discarded three of them while working on the FastATA. | Three likely discarded | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
+| Ultra ATA ribbon cables | Two 45 cm Aquarius 80-conductor IDE cables. One connects to the DVD-RW drive and the other serves both StarTech CompactFlash readers. | Two fitted | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) · [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
 | Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. The [four 40-pin Kickstart ROM sockets and angled riser](../parts.md#a1200-tower-purchases) I used as spacers are still attached. | Removed and unused | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | IDE controller | Elbox 4xEIDE’99 buffered interface for the DVD-RW drive. | In use | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
 | Boot settings | Numerical boot priority and individual device settings. | To record |  |
 | Optical drive | DVD-RW drive connected to the Elbox 4xEIDE’99. | In use | [Controller details](../projects.md#networking-storage-and-drives) |
-| Optical drive audio cable | Internal lead from the CD-ROM drive to the sound card, supplied with four drive screws. | Bought | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
+| Optical drive audio cable | Internal audio lead from the DVD-RW drive to the TerraTec Promedia TT801-QD sound card. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Floppy emulator | The Gotek is the only floppy device. It has a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
 | Cooling fans | Two case fans and one 40 × 40 × 20 mm Noctua fan over the Blizzard 1230-IV. | Fitted | [Fan power](#fan-and-floppy-drive-power) |
 | Mediator heatsinks | Black 10 × 10 × 10 mm aluminium heatsinks with thermal pads on the chips of the Elbox Mediator 1200TX+ Black F. | Fitted | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
@@ -174,8 +174,7 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - Jon converted the Gotek connections to pin headers. I fitted a mini speaker and connected the drive to the case’s USB 3.0 header. The custom front panel works with the case wiring and one of the two grey LCD1602 displays I bought.
   - I use the Perixx keyboard and Paicreate mouse through the sky-blue GL850G hub on arymanx’s RISKYKVM board. My Immortal Joystick V2 has the stick on the left and translucent red buttons on the right.
   - I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
-  - The two StarTech CompactFlash readers use separate 45 cm Aquarius IDE cables.
-  - I damaged some IDE cables while trying to get the FastATA working. I think I threw away all three from one [Ultra ATA order](../parts.md#a1200-tower-purchases).
+  - The two StarTech 35BAYCF2IDE readers share one 45 cm Aquarius ribbon cable. The DVD-RW drive has its own 45 cm cable. I think I damaged and discarded the [other three Ultra ATA cables](../parts.md#a1200-tower-purchases) while trying to get the FastATA working.
   - I boot from the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I use CompactFlash as needed.
   - I run Kickstart 3.2.3 (47.115) and Workbench 3.1 with Amiga Game Selector 3.0 / 3.1 beta. I adapted this setup for my [A4000D](a4000d.md), which also uses a Mediator.
   - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare.
@@ -184,7 +183,7 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - I use P96 for the Radeon 9250.
   - I fitted an iComp RTC module and a separate Alinea Gayle adaptor. Nothing is connected to the Gayle adaptor.
   - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I used 10 × 10 × 10 mm aluminium heatsinks with thermal pads on the Mediator chips.
-  - I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive. I bought a separate audio lead for it.
+  - I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive. I connected the drive’s audio output to the TerraTec sound card with a separate internal lead.
   - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
   - I use the 40 cm Blizzard SCSI Kit cable for the external BlueSCSI v2. I also fitted the A1200 motherboard insulation in the Tower.
 
