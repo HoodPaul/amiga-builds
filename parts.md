@@ -16,6 +16,8 @@ These are the public product pages and project references I kept while collectin
 | 68060 heatsink | [A4000D](builds/a4000d.md) | Black passive aluminium heatsink, 50 × 50 × 15 mm. A separate fan sits on my 3D-printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
 | Mediator PCI 4000Di 3V MK-IV Black | [A4000D](builds/a4000d.md) | Bought directly from Elbox. The kit includes the A4000Di 3V daughterboard and the MK-IV Core Logic card. | [Elbox store](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
 | Elbox eFlash 4000 2 MB | [A4000D](builds/a4000d.md) | Bought from AMIGAstore.eu with the software download option. | [AMIGAstore.eu](https://amigastore.eu/953-eflash-4000-2mb.html) |
+| Indivision AGA MK3 | [A4000D](builds/a4000d.md) | Bought the A4000D/CD32 version directly from Individual Computers. | [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
+| Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Bought from highpuff on AmiBay. | [Seller’s listing](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
