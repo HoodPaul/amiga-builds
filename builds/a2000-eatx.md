@@ -42,7 +42,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Floppy power cable | One two-way power lead for the drive bays. | Allocated | [Power leads](../parts.md#project-components) |
 | Floppy adaptor | HDDLW Rev 1 high-density adaptor. Drive compatibility still to check. | Parts ready | [HDDLW](https://github.com/schlae/amiga-hddlw) |
 | Cooling and power | Retain the front fans. A printed bar carries the distribution PCB across two unused mounting points 126 mm apart. | Mount designed | [PCB](https://github.com/HoodPaul/amiga-power-distribution) · [Bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) |
-| Keyboard | Shared black 3D-printed keyboard with a Mitsumi A500/A500+ mechanism, green LED and ZonKEY 6570 controller. | Working on the A4000D | [Mitsumi keyboard](https://www.ebay.co.uk/itm/800075330488) · [Keyboard cases](../projects.md#keyboard-cases) |
+| Keyboard | Shared black 3D-printed keyboard with a Mitsumi A500/A500+ mechanism, green LED and ZonKEY 6570 controller. | Working on the A4000D | [Mitsumi keyboard](https://www.ebay.co.uk/itm/800075330488) · [Shared keyboard](#shared-keyboard) |
 | Keycaps | Black UK set for the shared A2000 EATX and A4000D keyboard. | Fitted | [A1200.NET](https://www.a1200.net/shop/amiga-keycaps-black/) |
 | Keyboard adaptor | 5-pin DIN male to 6-pin mini-DIN female adaptor for the A2000 EATX keyboard socket. | Bought | [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) |
 | Shared keyboard cable | 3 m male-to-male PS/2 lead for the A2000 EATX and A4000D keyboard. | Bought | [AliExpress](https://www.aliexpress.com/item/1005005860866697.html) · [Keyboard parts](../parts.md#keyboard-parts) |
@@ -61,6 +61,23 @@ The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/mai
   <a href="../photos/diary/a2000-eatx-drive-carrier-draft.png"><img src="../photos/diary/a2000-eatx-drive-carrier-draft.png" alt="Draft 3D-printed carrier in the Focus G front panel with a slim DVD drive at the top, a floppy drive in the middle and a Gotek fascia below" width="714" height="476" loading="lazy"></a>
   <figcaption>I used this draft print to check how the DVD drive, floppy drive and Gotek fascia lined up with the Focus G front panel. <a href="../photos/diary/a2000-eatx-drive-carrier-draft.png">View full size</a></figcaption>
 </figure>
+
+## Shared keyboard
+
+I built one [external keyboard](a4000d.md#shared-keyboard) for the A2000 EATX and A4000D. It uses a Mitsumi A500/A500+ mechanism in a printed case. I gave the case a light coat of textured black spray paint to even out the finish.
+
+<div class="keyboard-photos">
+  <figure class="diary-photo">
+    <a href="../photos/diary/amiga-keyboard-textured-case.jpg"><img src="../photos/diary/amiga-keyboard-textured-case.jpg" alt="Empty black 3D-printed keyboard case with the textured finish visible across the ribbed top panel" width="1800" height="990" loading="lazy"></a>
+    <figcaption>The textured black finish on the printed case. <a href="../photos/diary/amiga-keyboard-textured-case.jpg">View full size</a></figcaption>
+  </figure>
+  <figure class="diary-photo">
+    <a href="../photos/diary/amiga-keyboard-assembled.jpg"><img src="../photos/diary/amiga-keyboard-assembled.jpg" alt="Assembled black Amiga keyboard with UK keycaps, separate cursor keys and numeric keypad" width="2000" height="1100" loading="lazy"></a>
+    <figcaption>The Mitsumi mechanism fitted with black UK keycaps. <a href="../photos/diary/amiga-keyboard-assembled.jpg">View full size</a></figcaption>
+  </figure>
+</div>
+
+The [conversion](../projects.md#keyboard-cases) involved lifting one transistor leg on the keyboard PCB and using the correct cable pinout. The keyboard and cable work on my A4000D. I bought a [5-pin DIN to 6-pin mini-DIN adaptor](https://www.ebay.co.uk/itm/178306276619) for the A2000 EATX.
 
 ## Build diary
 

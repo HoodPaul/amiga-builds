@@ -75,9 +75,26 @@ Some boards belong to one machine. Others have more than one build on the bench.
 
 ## Keyboard cases
 
-**3D-printed A4000 keyboard case.** I had the case professionally printed in black and fitted a [Mitsumi A500/A500+ keyboard](https://www.ebay.co.uk/itm/800075330488) with a green LED and a [ZonKEY 6570 controller](https://www.ebay.co.uk/itm/235736884759). I fitted the [black UK keycaps](https://www.a1200.net/shop/amiga-keycaps-black/) I bought in February. The assembled keyboard works on my [A4000D](builds/a4000d.md). I bought a [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) to share it with the [A2000 EATX](builds/a2000-eatx.md).
+**Shared A2000 EATX and A4000D keyboard.** I had the A4000 keyboard case professionally 3D printed in black. A light coat of textured black spray paint gave the surface an even, finely grained finish.
 
-I bought a [3 m PS/2 lead](https://www.aliexpress.com/item/1005005860866697.html) for the shared keyboard. I chose [12 × 4 mm black rubber feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) for the case and prepared the flexible cable strain relief for printing in TPU. My [A500](builds/a500.md) has a separate [Mitsumi keyboard](https://www.ebay.co.uk/itm/389581104271) with its own ZonKEY 6570 and the UK keycaps I bought with the black case in April. The [keyboard parts list](parts.md#keyboard-parts) records both green-LED mechanisms and the black CDTV keycaps.
+<div class="keyboard-photos">
+  <figure class="diary-photo">
+    <a href="photos/diary/amiga-keyboard-textured-case.jpg"><img src="photos/diary/amiga-keyboard-textured-case.jpg" alt="Empty black 3D-printed keyboard case with the textured finish visible across the ribbed top panel" width="1800" height="990" loading="lazy"></a>
+    <figcaption>The textured black finish on the printed case. <a href="photos/diary/amiga-keyboard-textured-case.jpg">View full size</a></figcaption>
+  </figure>
+  <figure class="diary-photo">
+    <a href="photos/diary/amiga-keyboard-assembled.jpg"><img src="photos/diary/amiga-keyboard-assembled.jpg" alt="Assembled black Amiga keyboard with UK keycaps, separate cursor keys and numeric keypad" width="2000" height="1100" loading="lazy"></a>
+    <figcaption>The Mitsumi mechanism fitted with black UK keycaps. <a href="photos/diary/amiga-keyboard-assembled.jpg">View full size</a></figcaption>
+  </figure>
+</div>
+
+I fitted a [Mitsumi A500/A500+ keyboard](https://www.ebay.co.uk/itm/800075330488) with a green LED and a [ZonKEY 6570 controller](https://www.ebay.co.uk/itm/235736884759). I used the [black UK keycaps](https://www.a1200.net/shop/amiga-keycaps-black/) I bought in February.
+
+To adapt the A500/A500+ mechanism for use as an external keyboard on the A2000, A3000 or A4000, I lifted one leg of a transistor on the keyboard PCB. The cable also needs the correct pinout for the machine. My keyboard and cable work on the [A4000D](builds/a4000d.md#shared-keyboard). I bought a [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) for the [A2000 EATX](builds/a2000-eatx.md#shared-keyboard).
+
+I bought a [3 m PS/2 lead](https://www.aliexpress.com/item/1005005860866697.html) for the shared keyboard. I chose [12 × 4 mm black rubber feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) for the case and prepared the flexible cable strain relief for printing in TPU.
+
+My [A500](builds/a500.md) has a separate [Mitsumi keyboard](https://www.ebay.co.uk/itm/389581104271) with its own ZonKEY 6570 and the UK keycaps I bought with the black case in April. The [keyboard parts list](parts.md#keyboard-parts) records both green-LED mechanisms and the black CDTV keycaps.
 
 [Enclosure design reference](https://www.cgtrader.com/3d-print-models/gadgets/pc-laptop/amiga-4000-keyboard-3d-printed-enclosure) · [Video I followed](https://www.youtube.com/watch?v=57I-TQW23pg)
 
