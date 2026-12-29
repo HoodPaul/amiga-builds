@@ -10,28 +10,32 @@ Some boards belong to one machine. Others have more than one build on the bench.
 | Project | Machine | What it does | Source |
 | --- | --- | --- | --- |
 | N2630 | [A2000 EATX](builds/a2000-eatx.md) | 68030 processor card. My version B plan uses a PGA 68882 and 256 MB of Fast RAM. | [N2630 design](https://github.com/jasonsbeer/Amiga-N2630) |
+| Blizzard 1230 | [A1200 Tower](builds/a1200-tower.md) | I bought the Phase 5 accelerator with 64 MB of RAM and a SCSI controller for the tower. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Bluster | [A2000 EATX](builds/a2000-eatx.md) | CPLD replacement for the A2000 Buster. My parts list is for Rev C. | [Bluster design](https://github.com/LIV2/Bluster) |
 | BFG9060 | [A4000D](builds/a4000d.md) | PCBWay made the accelerator PCB. It carries 128 MB of Fast RAM and a [Motorola MC68060RC50](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) revision 6, mask 71E41J. I use the 50 MHz and 100 MHz settings. | [Board design](https://gitlab.com/MHeinrichs/a4000-tk) · [Documentation](https://gitlab.com/tkurbad/amiga-hardware-info/-/tree/master/BFG9060) · [RetroBench32 results](builds/a4000d.md#retrobench32-benchmark) |
 | BFG9060 fan bracket | [A4000D](builds/a4000d.md) | I designed and 3D-printed a bracket to hold a separate cooling fan for the 68060’s passive heatsink. | [Cooling components](builds/a4000d.md#parts-list) |
+| PMC-to-PCI carrier | [A4000D](builds/a4000d.md) | I ordered an Emerson PrPMC8005E-1259 module for this project. It has a 450 MHz PowerPC G4 and 128 MB of RAM. | [PowerPC module](https://www.ebay.co.uk/itm/184255849620) |
 | Elbox Mediator | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | The A4000D uses the 4000Di 3V MK-IV Black with four PCI slots and three available Zorro slots. The A1200 Tower uses a separate TX-series busboard. | [A1200 TX](https://www.elbox.com/products/mediator_pci_1200_tx.html) · [4000Di 3V MK-IV](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
 | Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | Both Mediator builds use the Spider II. The A4000D has a separate 3D-printed mount for a rear USB-A socket. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) · [Mediator driver guide](https://www.elbox.com/mdg.html) · [USB mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount) |
 | Elbox eFlash 4000 | [A4000D](builds/a4000d.md) | This 2 MB Zorro III card can load libraries and ROM updates from flash memory at startup. | [Elbox specifications](https://www.elbox.com/products/eflash_4000.html) · [AMIGAstore.eu](https://amigastore.eu/953-eflash-4000-2mb.html) |
-| A7 SIMMs | [A4000D](builds/a4000d.md) | I built these 72-pin SIMMs with recovered Hyundai DRAMs. Four modules provide 16 MB of Fast RAM and a fifth provides 2 MB of usable Chip RAM. | [Board](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Test](https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) |
+| A7 SIMMs | [A4000D](builds/a4000d.md) | I built these 72-pin SIMMs using chips from [Hyundai donor SIMMs](https://www.ebay.co.uk/itm/287615083199). Four modules provide 16 MB of Fast RAM and a fifth provides 2 MB of usable Chip RAM. | [Board](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Test](https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) |
 
 ## Networking, storage and drives
 
 | Project | Machine | What it does | Source |
 | --- | --- | --- | --- |
-| Zorro LAN IDE CP | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | I plan to fit one card in each machine. One card is already built. I’ll check the ribbon cable length before choosing which machine gets the separate RJ45 socket and which uses the onboard socket. | [Card](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) · [LAN mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp-lan-mount) · [Bezel spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
+| Zorro LAN IDE CP | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | The card in the A4000D runs the CD-RW drive over IDE. I plan to fit a second card to the A2000 EATX. The Ethernet ribbon length will determine which machine gets the separate RJ45 socket. | [Card](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) · [LAN mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp-lan-mount) · [Bezel spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
 | Amiga A4092 | [A4000D](builds/a4000d.md) | I’ve bought all the parts for the Rev C SCSI-2 controller. I still need to assemble and fit it. | [Controller](https://github.com/A4091/A4092) · [Firmware](https://github.com/A4091/a4091-software) |
 | BlueSCSI v2 | [A4000D](builds/a4000d.md) | I mounted the internal 50-pin model with Wi-Fi flat under the PSU using a 3D-printed bracket, M3 nuts and screws. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2/) · [BlueSCSI](https://bluescsi.com/) · [Bracket files](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
-| HDDLW | [A2000](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | High-density floppy adaptor. I have the Rev 1 parts list and ordered the PCBs. Each drive and adaptor pairing needs a separate test. | [HDDLW design](https://github.com/schlae/amiga-hddlw) |
-| IDE expander | [A4000D](builds/a4000d.md) | Two IDE channels and a floppy pass-through on a compact prototype PCB. | [Board](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · [SD bay bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
+| HDDLW | [A2000](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | I ordered the Rev 1 PCBs and fitted a [TEAC FD-235HF](https://www.ebay.co.uk/itm/227565170610) in the A4000D for this modification. I’ll record the results for each drive separately. | [HDDLW design](https://github.com/schlae/amiga-hddlw) |
+| IDE expander | [A4000D](builds/a4000d.md) | Two IDE channels and a floppy pass-through on a compact prototype PCB. | [Board](https://github.com/HoodPaul/amiga-4000d-ide-expansion) |
+| Rear SD bay | [A4000D](builds/a4000d.md) | My printed bracket holds the SD35VC0 SD-to-IDE adaptor at the back of the case. I swap manually between SD and a 64 GB SanDisk Extreme PRO CompactFlash card. | [Rear bay bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) · [CompactFlash adaptor](https://www.aliexpress.com/item/1005004672188280.html) |
 
 ## Video, audio and power
 
 | Project | Machine | What it does | Source |
 | --- | --- | --- | --- |
+| FrameThrower 600 | [A600](builds/a600.md) | FT600 HDMI passthrough for PiStorm 600 or PiStorm16. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Indivision AGA MK3 | [A4000D](builds/a4000d.md) | Converts the Amiga’s native AGA video for a monitor with a VGA or digital input. | [iComp guide](https://wiki.icomp.de/wiki/Indivision_AGA_MK3) · [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
 | Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Lets the Indivision and an RTG graphics card share one monitor. The dual VGA bracket is for the RetroZen case. | [highpuff on AmiBay](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) · [Dual VGA bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/ratte-auto-monitor-switch-bracket) |
 | Sapphire Radeon 9250 PCI | [A4000D](builds/a4000d.md) | This 128 MB PCI card is fitted to the Mediator for RTG graphics. | [eBay listing](https://www.ebay.co.uk/itm/188912040996) |
@@ -42,7 +46,9 @@ Some boards belong to one machine. Others have more than one build on the bench.
 
 ## Keyboard cases
 
-**3D-printed A4000 keyboard case.** I had the housing professionally printed in black. A separate flexible cable strain relief was prepared for printing in TPU. I still need to record the keyboard mechanism, interface and cable fitted to this housing. [Enclosure design reference](https://www.cgtrader.com/3d-print-models/gadgets/pc-laptop/amiga-4000-keyboard-3d-printed-enclosure) · [Video I followed](https://www.youtube.com/watch?v=57I-TQW23pg)
+**3D-printed A4000 keyboard case.** I had the housing professionally printed in black. A separate flexible cable strain relief was prepared for printing in TPU. I use the same keyboard with the [A4000D](builds/a4000d.md) and [A2000 EATX](builds/a2000-eatx.md) via a [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) on the A2000. I chose [12 × 4 mm black rubber feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) for the case and a [ZonKEY 6570 controller](https://www.ebay.co.uk/itm/235736884759) for both this keyboard and the separate [A500](builds/a500.md) keyboard.
+
+[Enclosure design reference](https://www.cgtrader.com/3d-print-models/gadgets/pc-laptop/amiga-4000-keyboard-3d-printed-enclosure) · [Video I followed](https://www.youtube.com/watch?v=57I-TQW23pg)
 
 **Checkmate keyboard.** A separate black Checkmate case, an A500/+ keyboard, black keycaps and a Keyrah V3. I keep this assembly separate from the printed A4000 case. [Checkmate](https://www.checkmate1500plus.com/)
 

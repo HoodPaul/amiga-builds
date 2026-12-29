@@ -11,7 +11,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
-| Case | Fractal Design Focus G. Original 5¼-inch cage removed and one clearance cut made. | Modified | [Case](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| Case | Black Fractal Design Focus G (FD-CA-FOCUS-BK-W). Original 5¼-inch cage removed and one clearance cut made. | Modified | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Motherboard | Amiga 2000 EATX, Rev 3.1 build plan. Nine mounting holes line up with the tray. | PCB ordered | [Board project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
 | PSU | Corsair SF450 SFX, 450 W, with an SFX-to-ATX bracket. Allow for an ATX extension lead. | On hand | Reused |
 | Accelerator | Amiga N2630, version B, with a 50 MHz 68030 and a socketed MC68882RC50A FPU in PGA68. | Planned | [N2630](https://github.com/jasonsbeer/Amiga-N2630) |
@@ -31,7 +31,8 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Floppy emulator | Lower bay for a Gotek with FlashFloppy, display and rotary encoder, or a second floppy drive. | Planned | [FlashFloppy](https://github.com/keirf/flashfloppy) |
 | Floppy adaptor | HDDLW Rev 1 high-density adaptor. Drive compatibility still to check. | Parts ready | [HDDLW](https://github.com/schlae/amiga-hddlw) |
 | Cooling and power | Retain the front fans. A printed bar carries the distribution PCB across two unused mounting points 126 mm apart. | Mount designed | [PCB](https://github.com/HoodPaul/amiga-power-distribution) · [Bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) |
-| Keyboard | External A500-style keyboard. The final cable and adaptor are still to be decided. | Planned | [Keyboard cases](../projects.md#keyboard-cases) |
+| Keyboard | I chose a 5-pin DIN male to 6-pin mini-DIN female adaptor so I can use the A4000D keyboard with the A2000 EATX. | Adaptor bought | [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) · [Keyboard cases](../projects.md#keyboard-cases) |
+| Keyboard parts | ZonKEY 6570 replacement controller and black 3M rubber feet, 12 × 4 mm, for the shared keyboard. | Bought | [ZonKEY](https://www.ebay.co.uk/itm/235736884759) · [Feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
 | ROM and software | Kickstart 2.04 ordered. Installed ROM, Workbench and driver versions to follow. | ROM ordered | Build notes |
 
 ## Case and drive fit
@@ -45,6 +46,7 @@ The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/mai
 - **November 2026** · Ordered the EATX PCB and started collecting parts for the N2630 and Bluster boards.
 - **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive drive carriers to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
+- **29 December 2026** · Matched the Focus G case to its original listing and recorded the adaptor for sharing the [A4000D keyboard](a4000d.md#shared-keyboard).
 
 ## Still to check
 

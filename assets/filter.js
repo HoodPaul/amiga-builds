@@ -13,7 +13,10 @@
   }
   const normal = text => text.toLowerCase().replace(/[^a-z0-9]+/g, '');
   const index = rows.map(row => normal(row.innerText + ' ' +
-    Array.from(row.querySelectorAll('a'), a => a.hostname).join(' ')));
+    Array.from(row.querySelectorAll('a'), a => {
+      const ids = a.href.match(/\d{10,}/g) || [];
+      return [a.hostname, ...ids].join(' ');
+    }).join(' ')));
   const update = () => {
     const terms = input.value.trim().split(/\s+/).map(normal).filter(Boolean);
     let hits = 0;

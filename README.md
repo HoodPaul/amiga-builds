@@ -2,7 +2,7 @@
 
 [**Browse the website**](https://hoodpaul.github.io/amiga-builds/) · [Shared hardware projects](projects.md) · [Parts and suppliers](parts.md) · [My GitHub profile](https://github.com/HoodPaul)
 
-I’m Paul. This is my record of six Amigas, the parts I’ve collected for them and the things I’ve had to make to get everything to fit. I’ve started with the A2000 EATX and the A4000D.
+I’m Paul. This is my record of six Amigas, the parts I’ve collected for them and the things I’ve had to make to get everything to fit. The A2000 EATX and A4000D have the most detailed build diaries.
 
 ## The machines
 
@@ -10,10 +10,10 @@ I’m Paul. This is my record of six Amigas, the parts I’ve collected for them
 | --- | --- | --- |
 | [Amiga 2000 EATX](builds/a2000-eatx.md) | A Fractal Design Focus G with a custom three-drive caddy, an N2630 accelerator and parts from an A500+. | [View A2000](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html) |
 | [Amiga 4000D](builds/a4000d.md) | A black RetroZen desktop with an Acill Rev B motherboard, Elbox Mediator and BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM. | [View A4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) |
-| [Amiga 500](builds/a500.md) | Case, board revision and expansion details to follow. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
-| [Amiga 600](builds/a600.md) | The compact machine in the collection. Hardware survey to follow. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
+| [Amiga 500](builds/a500.md) | Parts for my A500 include an 8373R4PD Enhanced Denise, Gary, Paula and a ZonKEY keyboard controller. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
+| [Amiga 600](builds/a600.md) | A Mitsumi keyboard, replacement membrane, FrameThrower 600 and black TruMouse V4 are on the parts list. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
 | [Amiga 1200](builds/a1200.md) | The keyboard version, recorded separately from the tower conversion. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
-| [Amiga 1200 Tower](builds/a1200-tower.md) | My A1200 tower with an Elbox Mediator PCI expansion board. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
+| [Amiga 1200 Tower](builds/a1200-tower.md) | My Mediator tower with a Spider II USB card. I bought a Blizzard 1230 with 64 MB and SCSI for this build. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
 
 ## How I record a build
 

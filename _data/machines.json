@@ -23,7 +23,7 @@
     "key": "A500",
     "style": "wide",
     "kind": "Keyboard computer",
-    "summary": "Case, board revision and expansion details to follow."
+    "summary": "Parts for my A500 include an 8373R4PD Enhanced Denise, Gary, Paula and a ZonKEY keyboard controller."
   },
   {
     "slug": "a600",
@@ -31,7 +31,7 @@
     "key": "A600",
     "style": "compact",
     "kind": "Keyboard computer",
-    "summary": "The compact machine in the collection. Hardware survey to follow."
+    "summary": "A Mitsumi keyboard, replacement membrane, FrameThrower 600 and black TruMouse V4 are on the parts list."
   },
   {
     "slug": "a1200",
@@ -47,6 +47,6 @@
     "key": "A1200T",
     "style": "tower",
     "kind": "Mediator tower",
-    "summary": "My A1200 tower with an Elbox Mediator PCI expansion board."
+    "summary": "My Mediator tower with a Spider II USB card. I bought a Blizzard 1230 with 64 MB and SCSI for this build."
   }
 ]

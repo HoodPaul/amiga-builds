@@ -3,7 +3,7 @@
 
 # Parts and suppliers
 
-These are the public product pages and project references I kept while collecting parts. Some marketplace listings cover several variants or have ended. Check the exact part marking before using an old listing.
+On the website you can filter by machine, component, supplier or marketplace item number. I’ve kept the original purchase links, even where a listing has ended. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
 
 ## Bought or supplied
 
@@ -14,33 +14,63 @@ These are the public product pages and project references I kept while collectin
 | BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay made the bare board. The assembled accelerator has 128 MB of Fast RAM. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
 | Motorola MC68060RC50 | [A4000D](builds/a4000d.md) | Revision 6 CPU for the BFG9060, mask 71E41J, rated at 50 MHz. | [Amiga68k](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) |
 | 68060 heatsink | [A4000D](builds/a4000d.md) | Black passive aluminium heatsink, 50 × 50 × 15 mm. A separate fan sits on my 3D-printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
+| Emerson PrPMC8005E-1259 | [A4000D](builds/a4000d.md) | 450 MHz MPC7410 PowerPC G4 module with 128 MB of RAM for the PMC-to-PCI carrier project. | [eBay listing](https://www.ebay.co.uk/itm/184255849620) |
 | Mediator PCI 4000Di 3V MK-IV Black | [A4000D](builds/a4000d.md) | Bought directly from Elbox. The kit includes the A4000Di 3V daughterboard and the MK-IV Core Logic card. | [Elbox store](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
 | Elbox eFlash 4000 2 MB | [A4000D](builds/a4000d.md) | Bought from AMIGAstore.eu with the software download option. | [AMIGAstore.eu](https://amigastore.eu/953-eflash-4000-2mb.html) |
 | Indivision AGA MK3 | [A4000D](builds/a4000d.md) | Bought the A4000D/CD32 version directly from Individual Computers. | [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
 | Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Bought from highpuff on AmiBay. | [Seller’s listing](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
 | Sapphire Radeon 9250 PCI | [A4000D](builds/a4000d.md) | Bought the 128 MB card on eBay for the Mediator. | [eBay listing](https://www.ebay.co.uk/itm/188912040996) |
 | TerraTec SoundSystem 512i Digital | [A4000D](builds/a4000d.md) | Bought on eBay. The seller’s photo shows the board marking `TT801-QD Vers. 1.0`. | [eBay listing](https://www.ebay.co.uk/itm/376752905839) · [Model reference](https://www.dosdays.co.uk/topics/Manufacturers/terratec/512i_digital.php) |
+| Edimax EN-9130TXA | [A4000D](builds/a4000d.md) | Stand-in 10/100 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/264292733411) |
 | A4092 Rev C | [A4000D](builds/a4000d.md) | All components purchased for the SCSI-2 controller. | [A4092 project](https://github.com/A4091/A4092) |
 | BlueSCSI v2 | [A4000D](builds/a4000d.md) | Bought the internal 50-pin version with Wi-Fi from Amiga68k. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2/) · [Printed bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
 | SCSI ribbon cable | [A4000D](builds/a4000d.md) | 50-pin (2 × 25) IDC cable for the BlueSCSI, approximately 50 cm long. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
+| CompactFlash-to-IDE adaptor | [A4000D](builds/a4000d.md) | Double-sided adaptor with a 40-pin female IDE connector. I use it with a 64 GB SanDisk Extreme PRO CompactFlash card. | [AliExpress adaptor](https://www.aliexpress.com/item/1005004672188280.html) |
+| TEAC FD-235HF | [A4000D](builds/a4000d.md) | Black 3½-inch floppy drive fitted for the HDDLW modification. | [eBay listing](https://www.ebay.co.uk/itm/227565170610) |
+| Gotek FlashFloppy PLUS | [A4000D](builds/a4000d.md) | Black floppy emulator with an OLED display, rotary control and AT32F435 microcontroller. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
+| TEAC FD-235HG | [A4000D](builds/a4000d.md) | Earlier floppy drive, since replaced by the FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/318519649765) |
+| DriveRDY | [A4000D](builds/a4000d.md) | Temporary floppy drive adaptor. | [eBay listing](https://www.ebay.co.uk/itm/394844527396) |
+| Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
+| Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
+| Gary and Paula | [A500](builds/a500.md) | Pair of custom chips bought together for the A500. | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
+| Lower case and trapdoor | [A600](builds/a600.md) | Bought for the A600 shielding. | [eBay listing](https://www.ebay.co.uk/itm/236893897206) |
+| FrameThrower 600 | [A600](builds/a600.md) | FT600 HDMI passthrough for PiStorm 600 or PiStorm16. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
+| Mitsumi keyboard | [A600](builds/a600.md) | A600 keyboard. | [eBay listing](https://www.ebay.co.uk/itm/800323963653) |
+| Keyboard membrane | [A600](builds/a600.md) | Rigid replacement membrane for the green Mitsumi type. | [eBay listing](https://www.ebay.co.uk/itm/298384558174) |
+| TruMouse V4 | [A600](builds/a600.md) | Mouse adaptor with a black case. | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
+| EVGA SuperNOVA 550 GM | [A1200 Tower](builds/a1200-tower.md) | 550 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
+| Phase 5 Blizzard 1230 | [A1200 Tower](builds/a1200-tower.md) | Accelerator supplied with 64 MB of RAM and a SCSI controller. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Xilinx XC95144XL-10TQG144C | N2630 and A4092 | Parts bought for the two board projects. | [AliExpress listing](https://www.aliexpress.com/item/1005004587390118.html) |
 | Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | Parts sourced in separate batches. | [AliExpress listing 1](https://www.aliexpress.com/item/1005012853690643.html) · [Listing 2](https://www.aliexpress.com/item/1005013212844422.html) |
 
-## Product and fit references
+## Donor and test memory
 
-These links identify a product, a family of boards or the part used to size a bracket. A link here does not establish which seller supplied the part.
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| Hyundai HYM532220WG-70 | [A4000D](builds/a4000d.md) | 8 MB 72-pin FPM donor SIMM. I used its HY5118160JC-70 chips on my A7 SIMMs. | [eBay listing](https://www.ebay.co.uk/itm/287615083199) |
+| Toshiba 4 MB test SIMM | [A4000D](builds/a4000d.md) | Single-sided 72-pin FPM module with TC514400ASJ-70 chips for testing Fast RAM. | [eBay listing](https://www.ebay.co.uk/itm/276775366256) |
+| Toshiba 2 MB test SIMM | [A4000D](builds/a4000d.md) | 72-pin FPM module with TC514256BJ-60 chips for testing Chip RAM. | [eBay listing](https://www.ebay.co.uk/itm/277948644185) |
+
+## Keyboard parts
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| ZonKEY 6570 | [A500](builds/a500.md) · [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Replacement controller for the A500 keyboard and the external keyboard shared by the A2000 EATX and A4000D. | [eBay listing](https://www.ebay.co.uk/itm/235736884759) |
+| Keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | 5-pin DIN male to 6-pin mini-DIN female. Lets the A2000 EATX use the A4000D keyboard. | [eBay listing](https://www.ebay.co.uk/itm/178306276619) |
+| Keyboard feet | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Black 3M self-adhesive rubber feet, 12 × 4 mm, for the printed keyboard case. | [eBay listing](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
+
+## Product and fit references
 
 | Part | Machine | Notes | Link |
 | --- | --- | --- | --- |
-| Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Case reference for the drive caddy and power distribution bar. | [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use a Spider II on the Mediator in each machine. The card has four external USB ports and one internal port. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | A7 SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB SIMMs provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB SIMM. | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
 | NorComp 179-025-413R691 | [A4000D](builds/a4000d.md) | Stacked DB25 serial and parallel connector. Fit confirmed in the RetroZen case. | [NorComp 179 series](https://www.norcomp.net/series/179-series-dual-port-900) |
-| SD35VC0 | [A4000D](builds/a4000d.md) | SD-to-IDE adaptor for the expansion bay bracket. | [AliExpress](https://www.aliexpress.com/item/1005012270492071.html) · [Bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
+| SD35VC0 | [A4000D](builds/a4000d.md) | SD-to-IDE adaptor fitted in my printed rear expansion bay bracket. I swap between SD and CompactFlash manually. | [AliExpress](https://www.aliexpress.com/item/1005012270492071.html) · [Bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
 | AMST-AF-BK | [A4000D](builds/a4000d.md) | USB-A extension tail for the rear mount. | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) · [Mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount) |
 | Metal RJ45 bezel | Zorro LAN IDE CP | Ethernet bezel used when sizing the printed spacers. | [eBay](https://www.ebay.co.uk/itm/397937168243) · [Spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
 | USB keyboard adaptor | [A4000D](builds/a4000d.md) | One option considered for the external keyboard. | [eBay](https://www.ebay.co.uk/itm/116717056092) |
