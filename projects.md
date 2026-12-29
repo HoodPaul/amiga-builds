@@ -23,10 +23,10 @@ Some boards belong to one machine. Others have more than one build on the bench.
 | Project | Machine | What it does | Source |
 | --- | --- | --- | --- |
 | Zorro LAN IDE CP | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | I plan to fit one card in each machine. One card is already built. I’ll check the ribbon cable length before choosing which machine gets the separate RJ45 socket and which uses the onboard socket. | [Card](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) · [LAN mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp-lan-mount) · [Bezel spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
-| Amiga A4092 | [A4000D](builds/a4000d.md) | Rev C SCSI-2 controller for the internal BlueSCSI. Firmware and boot testing still to record. | [Controller](https://github.com/A4091/A4092) · [Firmware](https://github.com/A4091/a4091-software) |
+| Amiga A4092 | [A4000D](builds/a4000d.md) | I’ve bought all the parts for the Rev C SCSI-2 controller. I still need to assemble and fit it. | [Controller](https://github.com/A4091/A4092) · [Firmware](https://github.com/A4091/a4091-software) |
+| BlueSCSI v2 | [A4000D](builds/a4000d.md) | I mounted the internal 50-pin model with Wi-Fi flat under the PSU using a 3D-printed bracket, M3 nuts and screws. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2/) · [BlueSCSI](https://bluescsi.com/) · [Bracket files](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
 | HDDLW | [A2000](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | High-density floppy adaptor. I have the Rev 1 parts list and ordered the PCBs. Each drive and adaptor pairing needs a separate test. | [HDDLW design](https://github.com/schlae/amiga-hddlw) |
 | IDE expander | [A4000D](builds/a4000d.md) | Two IDE channels and a floppy pass-through on a compact prototype PCB. | [Board](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · [SD bay bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
-| BlueSCSI tray | [A4000D](builds/a4000d.md) | Positions a 50-pin BlueSCSI board so the SD card is accessible from the side. | [Tray files](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
 
 ## Video, audio and power
 

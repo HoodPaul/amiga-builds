@@ -20,6 +20,9 @@ These are the public product pages and project references I kept while collectin
 | Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Bought from highpuff on AmiBay. | [Seller’s listing](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
 | Sapphire Radeon 9250 PCI | [A4000D](builds/a4000d.md) | Bought the 128 MB card on eBay for the Mediator. | [eBay listing](https://www.ebay.co.uk/itm/188912040996) |
 | TerraTec SoundSystem 512i Digital | [A4000D](builds/a4000d.md) | Bought on eBay. The seller’s photo shows the board marking `TT801-QD Vers. 1.0`. | [eBay listing](https://www.ebay.co.uk/itm/376752905839) · [Model reference](https://www.dosdays.co.uk/topics/Manufacturers/terratec/512i_digital.php) |
+| A4092 Rev C | [A4000D](builds/a4000d.md) | All components purchased for the SCSI-2 controller. | [A4092 project](https://github.com/A4091/A4092) |
+| BlueSCSI v2 | [A4000D](builds/a4000d.md) | Bought the internal 50-pin version with Wi-Fi from Amiga68k. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2/) · [Printed bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
+| SCSI ribbon cable | [A4000D](builds/a4000d.md) | 50-pin (2 × 25) IDC cable for the BlueSCSI, approximately 50 cm long. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
