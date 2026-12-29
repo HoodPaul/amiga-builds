@@ -15,6 +15,8 @@
   const index = rows.map(row => normal(row.innerText + ' ' +
     Array.from(row.querySelectorAll('a'), a => {
       const ids = a.href.match(/\d{10,}/g) || [];
+      const asin = a.pathname.match(/\/dp\/([a-z0-9]{10})(?:\/|$)/i);
+      if (asin) ids.push(asin[1]);
       return [a.hostname, ...ids].join(' ');
     }).join(' ')));
   const update = () => {
