@@ -39,7 +39,7 @@
     "key": "A1200",
     "style": "slim",
     "kind": "Keyboard computer",
-    "summary": "The black A1200 wedge has a PiStorm32 Lite with an 8 GB Pi 4B, a Pi Zero 2 W for clockport Wi-Fi and an Indivision AGA MK3 for native video."
+    "summary": "My black A1200 wedge has a Rev 1B motherboard, a PiStorm32 Lite with an 8 GB Pi 4B and an Indivision AGA MK3 for native video. A Pi Zero 2 W provides Wi-Fi through an A314-CP clockport adaptor."
   },
   {
     "slug": "a1200-tower",

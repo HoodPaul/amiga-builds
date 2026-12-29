@@ -19,7 +19,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Motherboard insulation | Insulating sheet under the A1200 motherboard. | Fitted | [AmigaKit](https://www.amigakit.com/a1200-motherboard-insulation-layer-p-611.html) |
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Bought | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Power adaptor | Blue ATX/SFX adaptor board with cable loom and power loopback. | Fitted, unused | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
-| Fan and floppy power | Power distribution boards supplied by arymanx. | Fitted | [Board details](#rear-panel-and-baseplate) |
+| Fan and floppy power | SimonGk power distribution boards from [arymanx on AmiBay](https://www.amibay.com/members/arymanx.15647/). | Fitted | [Board details](#fan-and-floppy-drive-power) |
 | Accelerator | Phase 5 Blizzard 1230-IV with a 50 MHz 68030 processor and a SCSI module. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | FPU | 68882 floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
@@ -85,13 +85,25 @@ With the Blizzard 1230-IV fitted, I use four of the six slots on the Mediator 12
 
 I fitted the rear panel, baseplate and PCI/Zorro bracket. The kit also came with a stiffener, a holder for a microSD extension and a printed bracket for an SD-to-IDE or CF-to-IDE adaptor. The blue ATX/SFX adaptor is mounted in the case but I don’t use it.
 
-The Tower uses arymanx’s original fan and floppy drive power boards. They formed the basis for our [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) design.
+## Fan and floppy drive power
+
+SimonGk, known as [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay, supplied the boards I use to power the Tower’s fans and floppy drive. We based our [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) design on his boards.
+
+<figure class="diary-photo portrait">
+  <a href="../photos/diary/a1200-tower-simongk-power.webp"><img src="../photos/diary/a1200-tower-simongk-power.webp" alt="Three blue and purple power distribution boards, one showing the white connectors and two showing the solder joints" width="360" height="640" loading="lazy"></a>
+  <figcaption>The connector side is on the left. Both boards on the right carry the marking “SimonGk 11/2023”. <a href="../photos/diary/a1200-tower-simongk-power.webp">View full size</a></figcaption>
+</figure>
 
 ## Gotek front panel
 
 I originally mounted the Gotek in the second drive bay using a 5¼-inch to 3½-inch adaptor from an HP desktop. [arymanx](https://www.amibay.com/members/arymanx.15647/) designed the custom 5¼-inch front panel and sent me the 3D print files in a ZIP archive. The printed panel is now fitted and working.
 
-[Jon at JMC Electronics](https://www.jmc-electronics.co.uk/) converted the Gotek connections to pin headers so I could use the case’s existing wiring, including its USB leads. The Gotek drives the grey LCD1602 display over I²C.
+[Jon at JMC Electronics](https://www.jmc-electronics.co.uk/) modified the Gotek to use the case’s existing wiring. The Gotek drives the grey LCD1602 display over I²C.
+
+<figure class="diary-photo portrait">
+  <a href="../photos/diary/a1200-tower-gotek.webp"><img src="../photos/diary/a1200-tower-gotek.webp" alt="Green Gotek circuit board with pin headers along the lower edge and a wired buzzer at the top left" width="360" height="640" loading="lazy"></a>
+  <figcaption>The header at the bottom left replaces the USB socket. The headers on the right take the leads from the front-panel buttons. <a href="../photos/diary/a1200-tower-gotek.webp">View full size</a></figcaption>
+</figure>
 
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |

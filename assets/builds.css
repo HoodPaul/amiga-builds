@@ -66,6 +66,7 @@ p { margin: .8rem 0 0; max-width: 74ch }
 article h2 { margin: 2.5rem 0 1rem; font-size: clamp(1.5rem, 3vw, 2rem) }
 article h3 { margin: 2rem 0 .8rem; font-size: clamp(1.2rem, 2.4vw, 1.48rem) }
 .diary-photo { margin: 1.4rem 0; max-width: 960px }
+.diary-photo.portrait { max-width: 360px }
 .diary-photo > a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line) }
 .diary-photo img { display: block; width: 100%; height: auto }
 .diary-photo figcaption { margin-top: .6rem; color: var(--dim); font-size: .94rem; max-width: 80ch }
