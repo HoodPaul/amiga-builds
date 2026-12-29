@@ -11,8 +11,8 @@ boms: true
   <span class="eyebrow">Amiga &nbsp; / &nbsp; Reference</span>
   <h1 id="catalogue">UK bills of materials</h1>
   <p class="bom-lead">Choose the exact PCB revision to see what goes on one board, which parts need checking and what we paid or were quoted in pounds.</p>
-  <p>Each full CSV includes the board references, quantities, part numbers and fitting notes. Supplier downloads cover a smaller set of parts. A working machine can still have unconfirmed items in its list.</p>
-  <p class="bom-note">Reviewed 29 December 2026 · Historical UK unit prices exclude VAT and delivery. Blank prices mean we have no matching UK figure.</p>
+  <p>Each board CSV includes the references, quantities, part numbers and fitting notes. Supplier downloads cover a smaller set of parts. A working machine can still have unconfirmed items in its list.</p>
+  <p class="bom-note">Reviewed 29 December 2026 · Historical UK unit prices exclude VAT and delivery. Blank prices mean we have no matching UK figure. In Excel, import part numbers as text to preserve leading zeroes.</p>
   {% assign groups = site.data.boms | group_by: 'group' %}
   {% for group in groups %}
   <h2 class="rule">{{ group.name | escape }}</h2>
@@ -22,7 +22,7 @@ boms: true
     <div class="bom-entry" data-board="{{ b.id }}">
       <div><a class="bom-name" href="#{{ b.id }}">{{ b.title | escape }}</a><span class="bom-rev">{{ b.rev | escape }}</span></div>
       <span class="bom-stage">{{ b.stage | escape }}</span>
-      <a class="bom-file" href="{{ file | relative_url }}" download>Full CSV <span aria-hidden="true">↓</span><span class="bom-sr"> for {{ b.title | escape }} {{ b.rev | escape }}</span></a>
+      <a class="bom-file" href="{{ file | relative_url }}" download>{% if b.stage == "Partial assembly list" %}Assembly CSV{% else %}Full CSV{% endif %} <span aria-hidden="true">↓</span><span class="bom-sr"> for {{ b.title | escape }} {{ b.rev | escape }}</span></a>
       <div class="bom-meta" hidden>
         <p>{{ b.status | escape }}</p>
         <p class="bom-warning">{{ b.advice | escape }}</p>

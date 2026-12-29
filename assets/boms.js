@@ -86,7 +86,7 @@
     const pricedRows = rows.filter(r => r.include && r.gbp && !r.basis.startsWith('Other order'));
     if (pricedRows.length) {
       const amount = pricedRows.reduce((sum, r) => sum + r.qty * Number(r.gbp), 0);
-      exports.append(element('p', 'One board at recorded rates · £' + amount.toFixed(4).replace(/(\.\d\d)0{2}$/, '$1') +
+      exports.append(element('p', 'One board at recorded rates · £' + amount.toFixed(amount < 1 ? 4 : 2) +
         ' ex VAT for ' + pricedRows.length + ' of ' + included + ' supplier rows. Excludes all other items and delivery.'));
     }
     if (!files.size) {
@@ -187,6 +187,7 @@
     document.title = title + ' · ' + rev + ' · Amiga BOMs';
     id('bom-summary').replaceChildren(...Array.from(entry.querySelector('.bom-meta').children, el => el.cloneNode(true)));
     const link = id('bom-csv');
+    link.textContent = entry.querySelector('.bom-file').firstChild.textContent.trim() + ' · one board ↓';
     link.href = entry.querySelector('.bom-file').href;
     exports.replaceChildren();
     tbody.replaceChildren();
@@ -221,6 +222,16 @@
   }
   search.addEventListener('input', filter);
   select.addEventListener('change', filter);
+  // The fragment selects the board. In-page shortcuts must preserve it and the filters.
+  for (const link of document.querySelectorAll('a[href="#top"], a[href="#main"]')) {
+    link.addEventListener('click', event => {
+      if (detail.hidden || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      id('bom-title').focus({preventScroll:true});
+      if (link.hash === '#top') window.scrollTo(0,0);
+      else id('main').scrollIntoView();
+    });
+  }
   window.addEventListener('hashchange', openBoard);
   openBoard();
 })();
