@@ -16,8 +16,8 @@ The entries marked **Bought** still need checking against the installed hardware
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Bought | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Accelerator | Phase 5 Blizzard 1230-IV with a 50 MHz 68030 processor and a SCSI module. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | FPU | 68882 floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
-| Fast RAM | 256 MB in total, with 128 MB on the Blizzard 1230-IV and 128 MB on its SCSI module. | Fitted | |
-| Chip RAM | Capacity still to check. | To record | |
+| Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
+| Chip RAM | 2 MB. | Fitted | |
 | Expansion | Elbox Mediator PCI 1200 TX+ in the build notes. Verify the exact board marking and list each fitted card by slot. | Mediator fitted | [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Bought | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Bought | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
@@ -52,7 +52,8 @@ I chose separate controls and white indicator LEDs for the custom front panel on
 ## Build diary
 
 - **29 December 2026** · Recorded the PAL board, EVGA power supply and Blizzard 1230-IV, originally supplied with 64 MB of RAM and the SCSI module.
-  - The 68030 and 68882 FPU both run at 50 MHz. I now have 256 MB of Fast RAM split equally between the accelerator and its SCSI module.
+  - The 68030 and 68882 FPU both run at 50 MHz.
+  - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
   - Matched the Indivision, Radeon and TerraTec cards to their original listings.
   - Added the controls and LEDs for the Gotek panel. The PCMCIA Wi-Fi card is now a spare.
   - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
