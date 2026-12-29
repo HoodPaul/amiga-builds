@@ -12,34 +12,33 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
 | Case | Black Fractal Design Focus G (FD-CA-FOCUS-BK-W). Original 5¼-inch cage removed and one clearance cut made. | Modified | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
-| Rear I/O plates | 2 × stainless steel A2000 EATX backplates for the standard ATX I/O opening. | On hand | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
+| Rear I/O plates | I bought two stainless steel backplates. I fitted one to the Focus G and the connector cut-outs line up. | One fitted | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
 | Motherboard | Amiga 2000 EATX, Rev 3.1 build plan. Nine mounting holes line up with the tray. | PCB ordered | [Board project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
 | Real-time clock | RTC62423A in an SOP-24 package. | Bought | [AliExpress](https://www.aliexpress.com/item/1005010646086840.html) |
 | PSU | Corsair SF450, 450 W SFX, 80 PLUS Gold, with an SFX-to-ATX bracket. | On hand | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |
 | ATX extension | 50 cm, 24-pin to 20+4-pin. | Bought | [AliExpress](https://www.aliexpress.com/item/1005012037866509.html) |
-| Peripheral power cable | Four-pin peripheral lead advertised for the Corsair CX750M. I haven’t confirmed compatibility with the SF450. | Bought | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
+| Peripheral power cable | I confirmed that this four-pin lead, listed for the Corsair CX750M, is compatible with my SF450. | Bought | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
 | Accelerator | Amiga N2630, version B, with a 50 MHz 68030 and a socketed MC68882RC50A FPU in PGA68. | Planned | [N2630](https://github.com/jasonsbeer/Amiga-N2630) |
 | N2630 components | Motorola MC68030RC50C and MC68882RC50A, both rated at 50 MHz, plus XC95144XL CPLDs. | Bought | [Processor](https://www.aliexpress.com/item/1005009683727541.html) · [FPU](https://www.aliexpress.com/item/1005006842008830.html) · [Board parts](../parts.md#board-parts) |
 | Chip RAM | 2 MB target with an 8375 Agnus. | Agnus ordered | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | Fast RAM | 256 MB target on the N2630. | Planned | [CPU card](https://github.com/jasonsbeer/Amiga-N2630) |
-| Custom chips | A500+ donor parts and separately sourced chips including Gary, Paula, two CIAs and Denise. Final Denise revision to check. | Sourcing | Donor hardware |
+| Custom chips | A500+ donor parts and separately sourced chips including Gary, Paula and two CIAs. I’ll use the Indivision ECS V4 in place of the standard Denise. | Sourcing | Donor hardware |
 | Bus controller | Bluster Rev C replacement for the A2000 Buster. | Parts ready | [Bluster](https://github.com/LIV2/Bluster) |
 | Expansion | Zorro slots and ISA connectors. The ISA section is included in the parts list. | Planned | [EATX project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
-| Native video | Indivision ECS V4 for OCS/ECS computers. | Shipped | [iComp shop](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Manual](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
-| HDMI option | RGBtoHDMI with Raspberry Pi Zero. Our Rev 8 design adds a separate Paula audio output for AmiGUS. | Rev 8 untested | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) |
+| Native video | Indivision ECS V4 (OCS/ECS) for native Amiga video. | Shipped | [iComp shop](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Manual](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
+| HDMI option | Optional Rev 8 RGBtoHDMI with a Raspberry Pi Zero. It sends Paula stereo audio to AmiGUS separately from the HDMI video. | Rev 8 untested | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) |
 | Backup HDMI adaptor | RGB2HDMI DX for the A2000 in case our Rev 8 board isn’t ready in time. | Fallback | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
-| RTG graphics | GBAPII++ with Cirrus Logic CL-GD5434. | Bought on AmiBay | [Project](https://gitlab.com/MHeinrichs/A500-GraKa) |
-| Monitor switch | Ratte Monitor Switch with cables. I’m keeping it as a [spare](../parts.md#spares-and-backups) unless I use it in this build. | On hand | [shaman on AmiBay](https://www.amibay.com/threads/ratte-monitor-switch-with-cables.2461250/) |
+| RTG graphics | GBAPII++ with a Cirrus Logic CL-GD5434, black PCB, ENIG finish and mounting bracket. | Bought on AmiBay | [Project](https://gitlab.com/MHeinrichs/A500-GraKa) |
 | VGA sockets | Right-angle 15-pin female sockets. | Bought | [AliExpress](https://www.aliexpress.com/item/1005005950949521.html) |
 | Sound | AmiGUS sound card. | Planned | [AmiGUS](https://github.com/necronomfive/AmiGUS-pub) |
 | Audio adaptor | 3.5 mm stereo to twin RCA, option C. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
 | Networking and IDE | Zorro LAN IDE CP with Ethernet, IDE and a clock port. | Installation planned | [Zorro LAN IDE CP](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) |
-| IDE controller options | Individual Computers Buddha Zorro card or the RIPPLE IDE from my RetroZen order. I haven’t chosen which to use yet. | To decide | [Buddha](https://www.ebay.co.uk/itm/920070933371) · [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) · [Controller notes](../projects.md#networking-storage-and-drives) |
+| IDE controller | The Individual Computers Buddha Zorro card is my first choice. I ordered the RIPPLE IDE from RetroZen as an alternative. | Buddha preferred | [Buddha](https://www.ebay.co.uk/itm/920070933371) · [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) · [Controller notes](../projects.md#networking-storage-and-drives) |
 | Optical drive | LG / HL-DT-ST GT80N, 12.7 mm slimline SATA CD/DVD drive, in the top bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
 | Optical drive adaptor | Chenyang CY-SA-101 bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | Bought | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
 | Optical drive lead | 50 cm slimline SATA (7+6) to SATA data and Molex power. | Ordered | [AliExpress](https://www.aliexpress.com/item/1005006577742973.html) |
-| Floppy drive | Samsung SFD-321B 3½-inch drive in the middle bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
-| Floppy emulator | Lower bay for a Gotek with FlashFloppy, display and rotary encoder, or a second floppy drive. | Planned | [FlashFloppy](https://github.com/keirf/flashfloppy) |
+| Floppy drive | Samsung SFD-321B 3½-inch drive in the middle bay. | Planned | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
+| Floppy emulator | Gotek with FlashFloppy, display and rotary encoder in the lower bay. | Planned | [FlashFloppy](https://github.com/keirf/flashfloppy) |
 | Floppy ribbon cable | AmigaKit CABFDD260, 60 cm, for two drives. | Allocated | [AmigaKit](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
 | Floppy power cable | One two-way power lead for the drive bays. | Allocated | [Power leads](../parts.md#project-components) |
 | Floppy adaptor | HDDLW Rev 1 high-density adaptor. Drive compatibility still to check. | Parts ready | [HDDLW](https://github.com/schlae/amiga-hddlw) |
@@ -55,9 +54,11 @@ The board and expansion cards are at different stages. **Parts ready** means the
 
 ## Case and drive fit
 
+I fitted one of Ordyne’s stainless steel I/O plates in the Focus G. The rear connector cut-outs line up.
+
 Three points along the overhanging edge need extra support. I made printed feet for the gap and kept the standard mounting height so the rear connectors and expansion cards would still line up.
 
-The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) uses outer frame V0.10 and inner carrier V0.9d. The slim optical drive sits above two 3½-inch bays. The removable carrier lets me change the lower drive without remaking the front of the case.
+The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) uses outer frame V0.10 and inner carrier V0.9d. I’ll use the middle bay for the Samsung floppy drive and the lower bay for the Gotek, with the slim optical drive above both. The removable carrier lets me change the lower drive without remaking the front of the case.
 
 <figure class="diary-photo" style="max-width: 714px">
   <a href="../photos/diary/a2000-eatx-drive-carrier-draft.png"><img src="../photos/diary/a2000-eatx-drive-carrier-draft.png" alt="Draft 3D-printed carrier in the Focus G front panel with a slim DVD drive at the top, a floppy drive in the middle and a Gotek fascia below" width="714" height="476" loading="lazy"></a>
@@ -85,18 +86,19 @@ The [conversion](../projects.md#keyboard-cases) involved lifting one transistor 
 
 - **November 2026** · Ordered the EATX PCB and started collecting parts for the N2630 and Bluster boards.
 - **17 November 2026** · I asked Ordyne for two stainless steel I/O backplates on AmiBay. I confirmed receipt on 23 November. Ordyne pointed out that alternative connectors may not line up with the cut-outs, which match the parts specified in the A2000 EATX bill of materials.
-- **18 November 2026** · I bought a Ratte Monitor Switch with cables from shaman on AmiBay. The seller posted it on 19 November and it arrived on 26 November.
+- **18 November 2026** · I bought a Ratte Monitor Switch with cables from shaman on AmiBay. The seller posted it on 19 November and it arrived on 26 November. I’m keeping it as a [spare](../parts.md#spares-and-backups).
 - **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive [drive carriers](#case-and-drive-fit) to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
 - **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
   - I bought a CY-SA-101 converter for the slimline SATA optical drive in the top bay.
   - I ordered the 50 cm slimline SATA lead for the top bay and bought a 50 cm ATX extension. I’ve listed the N2630 components and the separate GBAPII++ chips under [board parts](../parts.md#board-parts).
-  - I have an RGB2HDMI DX as a fallback for our Rev 8 board. I’m still choosing between the Buddha and RIPPLE IDE controllers.
-  - iComp shipped the OCS/ECS version of the Indivision ECS V4.
-  - I set aside a 60 cm dual-drive ribbon cable and a separate two-way floppy power lead for this build.
+  - I confirmed the fit of the stainless steel backplate and checked that my four-pin peripheral lead is compatible with the SF450.
+  - The Buddha is my first choice for IDE. I also ordered a RIPPLE IDE from RetroZen.
+  - iComp shipped the Indivision ECS V4. I’ll use it in place of the standard Denise for native video, alongside the GBAPII++ for RTG graphics. Our Rev 8 RGBtoHDMI board with a separate Paula audio feed is optional. I have the RGB2HDMI DX as a fallback.
+  - I set aside a 60 cm dual-drive ribbon cable and a separate two-way floppy power lead for the Samsung floppy drive and Gotek.
 
 ## Still to check
 
-Check the motherboard supports with the cards installed, then measure the Ethernet ribbon route and record the final video arrangement. The Indivision and RGBtoHDMI entries describe two native video options.
+Check the motherboard supports with the cards installed, measure the Ethernet ribbon route and check the HDDLW adaptor with the Samsung floppy drive. Test native video and RTG graphics, plus the Rev 8 RGBtoHDMI board if I use it.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md#a2000-eatx-purchases) · [Amiga 4000D](a4000d.md)

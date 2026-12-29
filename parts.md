@@ -15,7 +15,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and PSU bought together. RetroZen specifies 250 W. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
+| RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and Chieftec 250 W power supply bought together. The 500 W marking is on the case. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
 | Rear I/O sticker | [A4000D](builds/a4000d.md#rear-io-sticker-and-audio-labels) | Listed separately at £12. I confirmed that the sticker fits the RetroZen case. The audio channel labels still need checking. | [Ordyne on AmiBay](https://www.amibay.com/threads/amiga-a4000-reproduction-case.2445280/) |
 | Amiga 4000 Replica Project Board Rev 2B | [A4000D](builds/a4000d.md) | I bought two boards from AMIGAstore.eu and used one in my A4000D. | [AMIGAstore.eu](https://amigastore.eu/en/903-amiga-4000-replica-proyect-board-rev-2b.html) |
 | Acill A4000 Rev B motherboard | Jon’s A4000 | JLCPCB made this board for Jon from the updated Acill Rev B Gerbers. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
@@ -59,22 +59,22 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
-| Stainless steel I/O backplates | [A2000 EATX](builds/a2000-eatx.md#build-diary) | Two plates for the standard ATX rear I/O opening. I confirmed receipt on 23 November 2026. | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
+| Stainless steel I/O backplates | [A2000 EATX](builds/a2000-eatx.md#build-diary) | Two plates for the standard ATX rear I/O opening. I confirmed receipt on 23 November 2026. I fitted one in the Focus G and the connector cut-outs line up. | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
 | RTC62423A real-time clocks | [A2000 EATX](builds/a2000-eatx.md) | 10 × SOP-24 clock chips. | [AliExpress](https://www.aliexpress.com/item/1005010646086840.html) |
 | 15-pin VGA sockets | [A2000 EATX](builds/a2000-eatx.md) | 10 packs of 5 right-angle female sockets, 50 in total. | [AliExpress](https://www.aliexpress.com/item/1005005950949521.html) |
 | Corsair SF450 | [A2000 EATX](builds/a2000-eatx.md) | 450 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |
-| Peripheral power cable | [A2000 EATX](builds/a2000-eatx.md) | Four-pin lead listed for the Corsair CX750M. Compatibility with the SF450 is unconfirmed. | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
+| Peripheral power cable | [A2000 EATX](builds/a2000-eatx.md) | Four-pin lead listed for the Corsair CX750M. I confirmed that this lead is compatible with my SF450. | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
 | ATX power extension | [A2000 EATX](builds/a2000-eatx.md) | One 50 cm extension, 24-pin to 20+4-pin. | [AliExpress](https://www.aliexpress.com/item/1005012037866509.html) |
-| Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Individual Computers shipped the OCS/ECS version for my A2000 EATX. | [iComp listing](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
-| RGB2HDMI DX | [A2000 EATX](builds/a2000-eatx.md) | Backup video adaptor in case our Rev 8 RGBtoHDMI board is not ready for the build. | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
+| Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Individual Computers shipped the OCS/ECS version for my A2000 EATX. I’ll use it in place of the standard Denise. | [iComp listing](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
+| RGB2HDMI DX | [A2000 EATX](builds/a2000-eatx.md) | Fallback for the optional Rev 8 RGBtoHDMI board. | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
-| GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
+| GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Cirrus Logic CL-GD5434 card with a black PCB, ENIG finish and mounting bracket. Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
 | Stereo audio adaptor | [A2000 EATX](builds/a2000-eatx.md) | One 3.5 mm to twin RCA adaptor, option C. | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
-| Individual Computers Buddha | [A2000 EATX](builds/a2000-eatx.md) | Zorro IDE controller. I’m choosing between this card and the RIPPLE IDE for the A2000 EATX. | [eBay listing](https://www.ebay.co.uk/itm/920070933371) |
-| RIPPLE IDE | [A2000 EATX](builds/a2000-eatx.md) | Alternative to the Buddha. I ordered the RIPPLE IDE from RetroZen. | [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) |
+| Individual Computers Buddha | [A2000 EATX](builds/a2000-eatx.md) | My first choice for the A2000 EATX Zorro IDE controller. | [eBay listing](https://www.ebay.co.uk/itm/920070933371) |
+| RIPPLE IDE | [A2000 EATX](builds/a2000-eatx.md) | Ordered from RetroZen as an alternative to the Buddha. | [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) |
 | Chenyang CY-SA-101 | [A2000 EATX](builds/a2000-eatx.md) | Bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
 | Slimline SATA lead | [A2000 EATX](builds/a2000-eatx.md) | One 50 cm lead with a 13-pin (7+6) connector, SATA data and Molex power for the optical drive. Ordered. | [AliExpress](https://www.aliexpress.com/item/1005006577742973.html) |
-| Dual floppy ribbon cable | [A2000 EATX](builds/a2000-eatx.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable for the EATX build. | [AmigaKit CABFDD260](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
+| Dual floppy ribbon cable | [A2000 EATX](builds/a2000-eatx.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable for the Samsung floppy drive and Gotek. | [AmigaKit CABFDD260](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
 | PS/2 keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) | Listed for the Amiga 1500. I expect to use the shared A4000D keyboard and DIN adaptor instead. | [eBay listing](https://www.ebay.co.uk/itm/146384808545) |
 
 ## A500 and A600 purchases
@@ -181,7 +181,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
 | Ultra ATA ribbon cables | [A1200 Tower](builds/a1200-tower.md) | 5 × 80-conductor IDE cables with three connectors each (39/40-pin). The two 45 cm Aquarius leads are a separate pair. | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
-| Optical drive audio cable | [A1200 Tower](builds/a1200-tower.md) | CD-ROM to sound card lead supplied with four drive screws. I may need another for the [A4000D](builds/a4000d.md). | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
+| Optical drive audio cable | [A1200 Tower](builds/a1200-tower.md) | CD-ROM to sound card lead supplied with four drive screws. I need a second lead for the [A4000D](builds/a4000d.md). | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Gotek front panel | [A1200 Tower](builds/a1200-tower.md) | Working 5¼-inch panel printed from files supplied by arymanx. Jon fitted pin headers to the Gotek. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [Panel details](builds/a1200-tower.md#gotek-front-panel) |
 | Gotek LCD1602 displays | [A1200 Tower](builds/a1200-tower.md) | 2 × grey Snvi 16 × 2 character displays with PCF8574 I²C interfaces. One is working on the Gotek front panel. | [AliExpress](https://www.aliexpress.com/item/1005007758009506.html) |
 | Gotek rotary encoder | [A1200 Tower](builds/a1200-tower.md) | KY-040 module with knob for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
@@ -328,7 +328,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | SCSI ribbon cables | Spare | 2 × 30 cm, 50-pin (2 × 25) IDC cables. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
 | Slimline SATA lead | Spare | One 50 cm 13-pin (7+6) lead with SATA data and Molex power. Ordered as a spare. | [AliExpress](https://www.aliexpress.com/item/1005006577742973.html) |
 | Four-pin floppy power connectors | Spare | 10 high-profile right-angle connectors. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
-| Ratte Monitor Switch with cables | Possible [A2000 EATX](builds/a2000-eatx.md#build-diary) upgrade or spare | I bought this switch on 18 November 2026 and received it on 26 November. The listing included a CIA adaptor and two ribbon cables, each about 30 cm long. | [shaman on AmiBay](https://www.amibay.com/threads/ratte-monitor-switch-with-cables.2461250/) |
+| Ratte Monitor Switch with cables | Spare | I bought this switch on 18 November 2026 and received it on 26 November. The listing included a CIA adaptor and two ribbon cables, each about 30 cm long. | [shaman on AmiBay](https://www.amibay.com/threads/ratte-monitor-switch-with-cables.2461250/) |
 | VGA cables | Spare | 2 × 30 cm, male to male. | [AliExpress](https://www.aliexpress.com/item/1005007931265977.html) |
 | Right-angle USB 2.0 adaptors | Spare | One downward-facing and one left-facing adaptor. | [AliExpress](https://www.aliexpress.com/item/1005007273449529.html) |
 | GL850G USB 2.0 hub | Spare | One sky-blue four-port hub. | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
