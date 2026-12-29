@@ -5,7 +5,11 @@
 
 On the website you can filter by machine, component, supplier or marketplace item number. I’ve kept the original purchase links, even where a listing has ended. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
 
-## Bought or supplied
+[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [Project components](#project-components) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups)
+
+<a id="bought-or-supplied"></a>
+
+## A4000D purchases
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
@@ -27,22 +31,59 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | SCSI ribbon cable | [A4000D](builds/a4000d.md) | 50-pin (2 × 25) IDC cable for the BlueSCSI, approximately 50 cm long. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
 | CompactFlash-to-IDE adaptor | [A4000D](builds/a4000d.md) | Double-sided adaptor with a 40-pin female IDE connector. I use it with a 64 GB SanDisk Extreme PRO CompactFlash card. | [AliExpress adaptor](https://www.aliexpress.com/item/1005004672188280.html) |
 | TEAC FD-235HF | [A4000D](builds/a4000d.md) | Black 3½-inch floppy drive fitted in preparation for the HDDLW modification. The adaptor awaits assembly. | [eBay listing](https://www.ebay.co.uk/itm/227565170610) |
-| Gotek FlashFloppy PLUS | [A4000D](builds/a4000d.md) | Black floppy emulator with an OLED display, rotary control and AT32F435 microcontroller. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
+| Gotek FlashFloppy PLUS | [A4000D](builds/a4000d.md) | Black floppy emulator with an OLED display, rotary control and AT32F435 microcontroller. Fitted and working alongside the TEAC FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
 | TEAC FD-235HG | [A4000D](builds/a4000d.md) | Earlier floppy drive, since replaced by the FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/318519649765) |
 | DriveRDY | [A4000D](builds/a4000d.md) | Temporary floppy drive adaptor. | [eBay listing](https://www.ebay.co.uk/itm/394844527396) |
+
+## A2000 EATX purchases
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
 | Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| Corsair SF450 | [A2000 EATX](builds/a2000-eatx.md) | 450 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |
+| Peripheral power cable | [A2000 EATX](builds/a2000-eatx.md) | Four-pin lead listed for the Corsair CX750M. Compatibility with the SF450 is unconfirmed. | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
+
+## A500 and A600 purchases
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
 | Gary and Paula | [A500](builds/a500.md) | Pair of custom chips bought together for the A500. | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
 | Lower case and trapdoor | [A600](builds/a600.md) | Bought for the A600 shielding. | [eBay listing](https://www.ebay.co.uk/itm/236893897206) |
 | FrameThrower 600 | [A600](builds/a600.md) | FT600 HDMI passthrough for PiStorm 600 or PiStorm16. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Mitsumi keyboard | [A600](builds/a600.md) | A600 keyboard. | [eBay listing](https://www.ebay.co.uk/itm/800323963653) |
 | Keyboard membrane | [A600](builds/a600.md) | Rigid replacement membrane for the green Mitsumi type. | [eBay listing](https://www.ebay.co.uk/itm/298384558174) |
-| TruMouse V4 | [A600](builds/a600.md) | Mouse adaptor with a black case. | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
+
+## A1200 purchases
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| Amiga 1200 | [A1200](builds/a1200.md) | The original keyboard-style computer. | [eBay listing](https://www.ebay.co.uk/itm/168035607359) |
+| A1200 case and UK keycaps | [A1200](builds/a1200.md) | Black case with matching black UK-layout keycaps. | [eBay listing](https://www.ebay.co.uk/itm/277578486288) |
+| CA-PSU | [A1200](builds/a1200.md) | External power supply for the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
+| TruMouse V4 | [A600](builds/a600.md) · [A1200](builds/a1200.md) | Black Amiga mouse adaptor. I chose the same variant for both keyboard computers. | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
+
+## A1200 Tower purchases
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| PAL A1200 motherboard | [A1200 Tower](builds/a1200-tower.md) | The seller described a board with polymer capacitors, timing fixes and ultrasonic cleaning. | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | EVGA SuperNOVA 550 GM | [A1200 Tower](builds/a1200-tower.md) | 550 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Phase 5 Blizzard 1230 | [A1200 Tower](builds/a1200-tower.md) | Accelerator supplied with 64 MB of RAM and a SCSI controller. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
+| Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
+| Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
+| TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
+| Gotek rotary encoder | [A1200 Tower](builds/a1200-tower.md) | KY-040 module with knob for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
+| Gotek push-button | [A1200 Tower](builds/a1200-tower.md) | Black 8 mm momentary switch for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
+| Gotek indicator LEDs | [A1200 Tower](builds/a1200-tower.md) | Pack of ten 3 mm diffused white LEDs for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
+
+## Project components
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
 | Xilinx XC95144XL-10TQG144C | N2630 and A4092 | Parts bought for the two board projects. | [AliExpress listing](https://www.aliexpress.com/item/1005004587390118.html) |
 | Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | Parts sourced in separate batches. | [AliExpress listing 1](https://www.aliexpress.com/item/1005012853690643.html) · [Listing 2](https://www.aliexpress.com/item/1005013212844422.html) |
 
@@ -58,9 +99,21 @@ On the website you can filter by machine, component, supplier or marketplace ite
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
+| Mitsumi A500/A500+ keyboard | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Keyboard with a green LED for the shared 3D-printed keyboard case. | [eBay listing](https://www.ebay.co.uk/itm/800075330488) |
 | ZonKEY 6570 | [A500](builds/a500.md) · [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Replacement controller for the A500 keyboard and the external keyboard shared by the A2000 EATX and A4000D. | [eBay listing](https://www.ebay.co.uk/itm/235736884759) |
 | Keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | 5-pin DIN male to 6-pin mini-DIN female. Lets the A2000 EATX use the A4000D keyboard. | [eBay listing](https://www.ebay.co.uk/itm/178306276619) |
 | Keyboard feet | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Black 3M self-adhesive rubber feet, 12 × 4 mm, for the printed keyboard case. | [eBay listing](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
+
+## Spares and backups
+
+| Component | Status | Notes | Public link |
+| --- | --- | --- | --- |
+| 3dfx Voodoo Banshee | Spare | Creative Labs CT6760 PCI graphics card with 16 MB of video memory. | [eBay listing](https://www.ebay.co.uk/itm/366124916913) |
+| Sound Blaster 128 | Spare | Creative CT4750 PCI sound card with a CT5880-DEQ chip. | [eBay listing](https://www.ebay.co.uk/itm/226376476719) |
+| Creative AudioPCI 6200 | Spare | PCI sound card listed as ES1371/ES1373. | [eBay listing](https://www.ebay.co.uk/itm/326886566846) |
+| Realtek RTL8029AS | Backup | 10 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/157734746430) |
+| 9130TX | Spare | 10/100 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/187419793309) |
+| PCMCIA Wi-Fi card | Spare | Originally bought for the [A1200 Tower](builds/a1200-tower.md). My purchase record identifies it as a Fujitsu card. | [eBay listing](https://www.ebay.co.uk/itm/165579814502) |
 
 ## Product and fit references
 

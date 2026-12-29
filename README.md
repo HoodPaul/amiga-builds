@@ -12,14 +12,14 @@ I’m Paul. This is my record of six Amigas, the parts I’ve collected for them
 | [Amiga 4000D](builds/a4000d.md) | A black RetroZen desktop with an Acill Rev B motherboard, Elbox Mediator and BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM. | [View A4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) |
 | [Amiga 500](builds/a500.md) | Parts for my A500 include an 8373R4PD Enhanced Denise, Gary, Paula and a ZonKEY keyboard controller. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
 | [Amiga 600](builds/a600.md) | A Mitsumi keyboard, replacement membrane, FrameThrower 600 and black TruMouse V4 are on the parts list. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
-| [Amiga 1200](builds/a1200.md) | The keyboard version, recorded separately from the tower conversion. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
+| [Amiga 1200](builds/a1200.md) | I chose a black case, UK keycaps, a CA-PSU and a black TruMouse V4 for this keyboard-style A1200. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
 | [Amiga 1200 Tower](builds/a1200-tower.md) | My Mediator tower with a Spider II USB card. I bought a Blizzard 1230 with 64 MB and SCSI for this build. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
 
 ## How I record a build
 
 Each inventory starts with the case, motherboard, PSU and accelerator. Memory, expansion cards, video, sound, networking, storage, cooling and peripherals follow. I keep component purchases separate from installation and test results.
 
-The [project index](projects.md) connects the N2630, BFG9060, A4092, Zorro LAN IDE CP, HDDLW, keyboard cases and printed mounts to their machines. The [parts register](parts.md) separates purchase links from manufacturer and fitting references.
+The [project index](projects.md) connects the N2630, BFG9060, A4092, Zorro LAN IDE CP, HDDLW, keyboard cases and printed mounts to their machines. The [parts register](parts.md) groups purchases by machine and lists [spares and backups](parts.md#spares-and-backups) separately from fitted hardware.
 
 ## Credits
 

@@ -13,7 +13,8 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | --- | --- | --- | --- |
 | Case | Black Fractal Design Focus G (FD-CA-FOCUS-BK-W). Original 5¼-inch cage removed and one clearance cut made. | Modified | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Motherboard | Amiga 2000 EATX, Rev 3.1 build plan. Nine mounting holes line up with the tray. | PCB ordered | [Board project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
-| PSU | Corsair SF450 SFX, 450 W, with an SFX-to-ATX bracket. Allow for an ATX extension lead. | On hand | Reused |
+| PSU | Corsair SF450, 450 W SFX, 80 PLUS Gold, with an SFX-to-ATX bracket. Allow for an ATX extension lead. | On hand | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |
+| Peripheral power cable | Four-pin peripheral lead advertised for the Corsair CX750M. I haven’t confirmed compatibility with the SF450. | Bought | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
 | Accelerator | Amiga N2630, version B, with a 50 MHz 68030 and a socketed MC68882RC50A FPU in PGA68. | Planned | [N2630](https://github.com/jasonsbeer/Amiga-N2630) |
 | Chip RAM | 2 MB target with an 8375 Agnus. | Agnus ordered | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | Fast RAM | 256 MB target on the N2630. | Planned | [CPU card](https://github.com/jasonsbeer/Amiga-N2630) |
@@ -31,7 +32,8 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Floppy emulator | Lower bay for a Gotek with FlashFloppy, display and rotary encoder, or a second floppy drive. | Planned | [FlashFloppy](https://github.com/keirf/flashfloppy) |
 | Floppy adaptor | HDDLW Rev 1 high-density adaptor. Drive compatibility still to check. | Parts ready | [HDDLW](https://github.com/schlae/amiga-hddlw) |
 | Cooling and power | Retain the front fans. A printed bar carries the distribution PCB across two unused mounting points 126 mm apart. | Mount designed | [PCB](https://github.com/HoodPaul/amiga-power-distribution) · [Bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) |
-| Keyboard | I chose a 5-pin DIN male to 6-pin mini-DIN female adaptor so I can use the A4000D keyboard with the A2000 EATX. | Adaptor bought | [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) · [Keyboard cases](../projects.md#keyboard-cases) |
+| Keyboard | Mitsumi A500/A500+ keyboard with a green LED for the external keyboard project shared with the A4000D. | Bought | [Mitsumi keyboard](https://www.ebay.co.uk/itm/800075330488) · [Keyboard cases](../projects.md#keyboard-cases) |
+| Keyboard adaptor | 5-pin DIN male to 6-pin mini-DIN female adaptor for the A2000 EATX keyboard socket. | Bought | [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) |
 | Keyboard parts | ZonKEY 6570 replacement controller and black 3M rubber feet, 12 × 4 mm, for the shared keyboard. | Bought | [ZonKEY](https://www.ebay.co.uk/itm/235736884759) · [Feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
 | ROM and software | Kickstart 2.04 ordered. Installed ROM, Workbench and driver versions to follow. | ROM ordered | Build notes |
 
@@ -46,7 +48,7 @@ The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/mai
 - **November 2026** · Ordered the EATX PCB and started collecting parts for the N2630 and Bluster boards.
 - **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive drive carriers to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
-- **29 December 2026** · Matched the Focus G case to its original listing and recorded the adaptor for sharing the [A4000D keyboard](a4000d.md#shared-keyboard).
+- **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
 
 ## Still to check
 

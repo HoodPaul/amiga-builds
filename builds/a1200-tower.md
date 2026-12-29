@@ -3,31 +3,46 @@
 
 # Amiga 1200 Tower
 
-This is my tower conversion with an Elbox Mediator PCI busboard. I keep the expansion cards and tower-specific wiring separate from the [keyboard-style A1200](a1200.md).
+This is my A1200 tower conversion with an Elbox Mediator PCI busboard. The parts list includes a Blizzard 1230, PCI graphics and sound cards, and the controls for my custom Gotek front panel. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
 ## Parts list
 
-The Mediator and Spider II are fitted. I’ll add the remaining parts as I check the hardware.
+The Mediator and Spider II are fitted. I’ll update the other entries as I check which parts are installed.
 
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
 | Case | Tower make, model, rear panel and drive bays. | Tower | |
-| Motherboard | A1200 board revision, custom chips and repairs. | To record | |
+| Motherboard | PAL A1200 board. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. Revision still to check. | Bought | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Bought | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Accelerator | Phase 5 Blizzard 1230 with 64 MB of RAM and a SCSI controller. | Bought as a set | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Memory | The Blizzard came with 64 MB. Chip RAM and any additional Fast RAM still to check. | 64 MB supplied | |
 | Expansion | Elbox Mediator PCI 1200 TX+ in the build notes. Verify the exact board marking and list each fitted card by slot. | Mediator fitted | [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
-| Video and sound | Display output, video adaptors and audio hardware. | To record | |
+| Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Bought | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
+| RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Bought | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
+| Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Bought | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
 | USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
-| Networking | Interface, connection and driver. | To record | |
+| Networking | I originally bought a PCMCIA Wi-Fi card for the Tower. I now keep it as a spare. | Current interface to check | [Spare cards](../parts.md#spares-and-backups) |
 | Storage | Boot device, controller, capacity and removable media. | To record | |
-| Drives | Floppy drive, optical drive and any emulator. | To record | |
+| Drives | Floppy and optical drive models still to check. | To record | |
+| Floppy emulator | Gotek with a custom front panel. | Panel parts bought | [Panel parts](#gotek-front-panel) |
 | Cooling | Fans, heatsinks and mounting hardware if fitted. | To record | |
 | Peripherals | Keyboard, mouse, joystick and adaptors. | To record | |
 | ROM and software | Kickstart, Workbench, patches and drivers. | To record | |
 
+## Gotek front panel
+
+I chose separate controls and white indicator LEDs for the custom front panel on the Tower’s Gotek.
+
+| Part | Specification | Status | Source |
+| --- | --- | --- | --- |
+| Rotary encoder | KY-040 module with a knob. | Bought | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
+| Push-button | Black 8 mm momentary switch, rated at 1 A at 24 V. | Bought | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
+| Indicator LEDs | 3 mm diffused white LEDs, supplied in a pack of ten. | Bought | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
+
 ## Build diary
 
-- **29 December 2026** · Recorded the EVGA SFX power supply and the Blizzard 1230 package with its 64 MB of RAM and SCSI controller.
+- **29 December 2026** · Recorded the PAL board, EVGA power supply and Blizzard 1230 package with 64 MB and SCSI.
+  - Matched the Indivision, Radeon and TerraTec cards to their original listings.
+  - Added the controls and LEDs for the Gotek panel. The PCMCIA Wi-Fi card is now a spare.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)
