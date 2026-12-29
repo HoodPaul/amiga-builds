@@ -10,6 +10,7 @@ These are the public product pages and project references I kept while collectin
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and PSU bought together. RetroZen specifies 250 W. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
+| Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | JLCPCB manufactured the board using the updated Gerbers from Acill’s project. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
