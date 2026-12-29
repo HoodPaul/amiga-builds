@@ -13,6 +13,7 @@ These are the public product pages and project references I kept while collectin
 | Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | JLCPCB manufactured the board using the updated Gerbers from Acill’s project. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
 | BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay manufactured the bare board for my 68060 accelerator. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
 | Motorola MC68060RC50 | [A4000D](builds/a4000d.md) | Revision 6 CPU for the BFG9060, mask 71E41J, rated at 50 MHz. | [Amiga68k](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) |
+| 68060 heatsink | [A4000D](builds/a4000d.md) | Black aluminium heatsink, 50 × 50 × 15 mm, for the BFG9060 processor. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
