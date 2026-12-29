@@ -37,9 +37,9 @@ The entries marked **Bought** still need checking against the installed hardware
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
 | Audio adaptors | Two 3.5 mm stereo to twin RCA adaptors, option C. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
 | USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) · [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
-| USB panel extension | 20 cm AMUP-AF-BK USB 2.0 lead. | Bought | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) |
-| USB header adaptors | Two 15 cm USB 3.0 to USB 2.0 adaptors, 20-pin male to 9-pin female. | Bought | [AliExpress](https://www.aliexpress.com/item/1005008038691036.html) |
-| USB header leads | Two USB-A male to 9-pin male leads. | Bought | [AliExpress](https://www.aliexpress.com/item/1005007394991982.html) |
+| USB HID panel extensions | AMST-AFPCB-BK and AMUP-AF-BK USB 2.0 leads for the keyboard and mouse. I bought both types in 10 cm and 20 cm lengths. The fitted lengths and quantities are unconfirmed. | Bought | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) |
+| Gotek USB adaptor | A 15 cm USB 3.0 to USB 2.0 adaptor connects the Gotek to the case’s USB 3.0 header. It has a 20-pin male plug and a 9-pin female socket. | Fitted | [AliExpress](https://www.aliexpress.com/item/1005008038691036.html) |
+| Spider II USB lead | USB-A male to 9-pin male lead from the Spider II PCI card to the case USB header. | Fitted | [AliExpress](https://www.aliexpress.com/item/1005007394991982.html) |
 | Networking | I use the external BlueSCSI v2 for Wi-Fi. | In use | [BlueSCSI Wi-Fi guide for Amiga](https://bluescsi.com/docs/WiFi-Amiga) |
 | Wired Ethernet | Edimax EN-9130TXA 10/100 Mbps PCI Ethernet card, part number 52-0000178-00. | Fitted and working | [Elbox driver guide](https://www.elbox.com/mdg.html) |
 | Boot device | External 25-pin (DB25) BlueSCSI v2 on the Blizzard 1230-IV’s SCSI module. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
@@ -48,7 +48,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
-| Additional IDE cables | Five 80-conductor Ultra ATA ribbon cables with three connectors per cable. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
+| Additional IDE cables | Five 80-conductor Ultra ATA ribbon cables. I think I damaged and discarded three of them while working on the FastATA. | Three likely discarded | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
 | Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. | Removed | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | IDE controller | Elbox 4xEIDE’99 buffered interface for the DVD-RW drive. | In use | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
 | Boot settings | Numerical boot priority and individual device settings. | To record |  |
@@ -56,11 +56,11 @@ The entries marked **Bought** still need checking against the installed hardware
 | Optical drive audio cable | Internal lead from the CD-ROM drive to the sound card, supplied with four drive screws. | Bought | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Floppy emulator | The Gotek is the only floppy device. It has a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
 | Cooling fans | Two case fans and one 40 × 40 × 20 mm Noctua fan over the Blizzard 1230-IV. | Fitted | [Fan power](#fan-and-floppy-drive-power) |
-| Heatsinks | Pack of 20 black 10 × 10 × 10 mm aluminium heatsinks with pads. I still need to check whether I fitted any of them. | Bought | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
+| Mediator heatsinks | Black 10 × 10 × 10 mm aluminium heatsinks with thermal pads on the chips of the Elbox Mediator 1200TX+ Black F. | Fitted | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
 | Keyboard | Black Perixx PERIBOARD-106, full-size UK layout with 105 keys and a wired USB-A connection. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 | USB input adaptor | SimonGk USB HID adaptor running RISKYKVM for the keyboard and mouse. | Fitted | [Adaptor photo](#keyboard-and-mouse) |
-| USB hub | Four-port GL850G USB 2.0 hub on the back of the RISKYKVM adaptor. | In use | [AliExpress](https://www.aliexpress.com/item/1005005391073913.html) |
-| Additional USB hub | Blue four-port GL850G hub. The sky-blue version is a spare. | Bought | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
+| USB hub | Sky-blue four-port GL850G USB 2.0 hub fitted to the back of the RISKYKVM adaptor for the keyboard and mouse. | In use | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
+| Additional USB hubs | One blue GL850G and two GL850G boards with USB sockets. These are separate purchases from the sky-blue hub. | Bought | [Blue hub](https://www.aliexpress.com/item/1005003614172238.html) · [Hubs with sockets](https://www.aliexpress.com/item/1005005391073913.html) |
 | Mouse | Paicreate dual-mode wireless mouse with 2.4 GHz USB, Bluetooth 5.1 and a USB-C adaptor. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B0FZJS7T6D) · [USB adaptor](#keyboard-and-mouse) |
 | Joystick | Immortal Joystick V2 self-build kit (JL-BK-R-1-1). The stick is on the left and the buttons are on the right. The case is black with translucent red buttons and a matching ball top. | In use | [Joystick details](../parts.md#product-and-fit-references) |
 | Kickstart ROM | Kickstart 3.2.3 (47.115). | In use | |
@@ -96,6 +96,8 @@ I fitted the PCI/Zorro bracket on the right. The kit also came with a stiffener,
 
 SimonGk, known as [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay, supplied the boards I use to power the Tower’s fans and Gotek. I have two case fans and a 40 × 40 × 20 mm Noctua fan over the Blizzard 1230-IV. We based our [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) design on his boards.
 
+I use four-pin female-to-female [Angitu leads](../parts.md#shared-supplies) for floppy drive power distribution. I bought them in 30 cm and 50 cm lengths.
+
 <figure class="diary-photo portrait">
   <a href="../photos/diary/a1200-tower-simongk-power.webp"><img src="../photos/diary/a1200-tower-simongk-power.webp" alt="Three blue and purple power distribution boards, one showing the white connectors and two showing the solder joints" width="360" height="640" loading="lazy"></a>
   <figcaption>The connector side is on the left. Both boards on the right carry the marking “SimonGk 11/2023”. <a href="../photos/diary/a1200-tower-simongk-power.webp">View full size</a></figcaption>
@@ -106,6 +108,8 @@ SimonGk, known as [arymanx](https://www.amibay.com/members/arymanx.15647/) on Am
 I originally mounted the Gotek in the second drive bay using a 5¼-inch to 3½-inch adaptor from an HP desktop. [arymanx](https://www.amibay.com/members/arymanx.15647/) designed the custom 5¼-inch front panel and sent me the 3D print files in a ZIP archive. The printed panel is now fitted and working.
 
 [Jon at JMC Electronics](https://www.jmc-electronics.co.uk/) modified the Gotek to use the case’s existing wiring. The Gotek drives the grey LCD1602 display over I²C.
+
+I connected the Gotek to the case’s USB 3.0 header with a 15 cm adaptor. A separate USB-A to 9-pin lead connects the Spider II to the case USB header.
 
 <figure class="diary-photo portrait">
   <a href="../photos/diary/a1200-tower-gotek.webp"><img src="../photos/diary/a1200-tower-gotek.webp" alt="Green Gotek circuit board with pin headers along the lower edge and a wired buzzer at the top left" width="360" height="640" loading="lazy"></a>
@@ -118,10 +122,13 @@ I originally mounted the Gotek in the second drive bay using a 5¼-inch to 3½-i
 | Rotary encoder | KY-040 module with a knob. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
 | Push-button | Black 8 mm momentary switch, rated at 1 A at 24 V. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
 | Indicator LEDs | 3 mm diffused white indicator LEDs. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
+| Gotek speaker | Mini plug-in PC speaker. | Fitted | [Mini speaker](https://www.aliexpress.com/item/1005007550841623.html) |
 
 ## Keyboard and mouse
 
-I use one of SimonGk’s USB HID adaptors for the Perixx keyboard and Paicreate mouse. It runs [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM). I fitted a [four-port GL850G USB 2.0 hub](https://www.aliexpress.com/item/1005005391073913.html) to the back of the board so I could plug both devices into it.
+I use one of SimonGk’s USB HID adaptors for the Perixx keyboard and Paicreate mouse. It runs [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM). I fitted a [sky-blue four-port GL850G USB 2.0 hub](https://www.aliexpress.com/item/1005003614172238.html) to the back of the board so I could plug both devices into it.
+
+I bought two types of panel-mount USB extension for this setup. The [parts register](../parts.md#a1200-tower-purchases) lists the quantities I ordered for each length.
 
 <figure class="diary-photo">
   <a href="../photos/diary/a1200-tower-simongk-usb-hid.webp"><img src="../photos/diary/a1200-tower-simongk-usb-hid.webp" alt="Two SimonGk USB HID adaptors with USB sockets on the left, a long blue board above a shorter black board" width="960" loading="lazy"></a>
@@ -164,18 +171,19 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - The TerraTec Promedia TT801-QD (version 1.0) and Elbox Spider II USB 2.0 are both working. I bought the Spider II from AMIGAstore.eu.
   - The third PCI slot holds an Edimax EN-9130TXA (52-0000178-00). My original notes describe the chipset as a Realtek 8139D. Wired Ethernet works, although I usually connect over Wi-Fi through the BlueSCSI v2.
   - I painted arymanx’s rear panel and baseplate satin black and fitted them with the PCI/Zorro bracket. The blue ATX/SFX adaptor is fitted but unused.
-  - I use the Gotek without a separate physical floppy drive. Jon converted its connections to pin headers. The custom front panel and LCD1602 display are working with the case wiring.
-  - I use the Perixx keyboard and Paicreate mouse through the GL850G hub on arymanx’s RISKYKVM board. My Immortal Joystick V2 has the stick on the left and translucent red buttons on the right.
+  - Jon converted the Gotek connections to pin headers. I fitted a mini speaker and connected the drive to the case’s USB 3.0 header. The custom front panel works with the case wiring and one of the two grey LCD1602 displays I bought.
+  - I use the Perixx keyboard and Paicreate mouse through the sky-blue GL850G hub on arymanx’s RISKYKVM board. My Immortal Joystick V2 has the stick on the left and translucent red buttons on the right.
   - I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
-  - I use both StarTech CompactFlash readers with their 45 cm IDE cables.
-  - The [Tower parts register](../parts.md#a1200-tower-purchases) lists the additional Ultra ATA cables, USB leads and both grey LCD1602 displays. I use one display on the Gotek.
+  - The two StarTech CompactFlash readers use separate 45 cm Aquarius IDE cables.
+  - I damaged some IDE cables while trying to get the FastATA working. I think I threw away all three from one [Ultra ATA order](../parts.md#a1200-tower-purchases).
   - I boot from the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I use CompactFlash as needed.
   - I run Kickstart 3.2.3 (47.115) and Workbench 3.1 with Amiga Game Selector 3.0 / 3.1 beta. I adapted this setup for my [A4000D](a4000d.md), which also uses a Mediator.
   - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare and the [two buffered adaptors](../parts.md#previous-purchases-and-fallback-parts) went to Jon with the TF1260.
   - I mounted the Ratte switch on the StarTech serial card’s rear bracket and used one 30 cm VGA extension as a loop cable.
   - I use P96 for the Radeon 9250.
   - I fitted an iComp RTC module and a separate Alinea Gayle adaptor. Nothing is connected to the Gayle adaptor.
-  - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive. I bought a separate audio lead for it.
+  - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I used 10 × 10 × 10 mm aluminium heatsinks with thermal pads on the Mediator chips.
+  - I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive. I bought a separate audio lead for it.
   - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
   - I use the 40 cm Blizzard SCSI Kit cable for the external BlueSCSI v2. I also fitted the A1200 motherboard insulation in the Tower.
 
