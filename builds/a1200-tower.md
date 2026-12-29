@@ -64,7 +64,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Mouse | Paicreate dual-mode wireless mouse with 2.4 GHz USB, Bluetooth 5.1 and a USB-C adaptor. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B0FZJS7T6D) · [USB adaptor](#keyboard-and-mouse) |
 | Joystick | Immortal Joystick V2 self-build kit (JL-BK-R-1-1). The stick is on the left and the buttons are on the right. The case is black with translucent red buttons and a matching ball top. | In use | [Joystick details](../parts.md#product-and-fit-references) |
 | Kickstart ROM | Kickstart 3.2.3 (47.115). | In use | |
-| Software | Workbench 3.1 with Amiga Game Selector (AGS) 3.0 / 3.1 beta, customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
+| Software | Workbench 3.1 with [Amiga Game Selector](https://www.amigagameselector.co.uk/) (AGS) 3.0 / 3.1 beta, customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
 | RTG software | P96 for the Radeon 9250 on the Elbox Mediator. | In use | [P96 documentation](https://wiki.icomp.de/wiki/P96) · [Software purchases](../parts.md#software) |
 | System details | Installed patches and PCI driver versions. | To record | |
 
@@ -176,7 +176,7 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
   - The two StarTech 35BAYCF2IDE readers share one 45 cm Aquarius ribbon cable. The DVD-RW drive has its own 45 cm cable. I think I damaged and discarded the [other three Ultra ATA cables](../parts.md#a1200-tower-purchases) while trying to get the FastATA working.
   - I boot from the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I use CompactFlash as needed.
-  - I run Kickstart 3.2.3 (47.115) and Workbench 3.1 with Amiga Game Selector 3.0 / 3.1 beta. I adapted this setup for my [A4000D](a4000d.md), which also uses a Mediator.
+  - I run Kickstart 3.2.3 (47.115) and Workbench 3.1 with [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.0 / 3.1 beta. I adapted this setup for my [A4000D](a4000d.md), which also uses a Mediator.
   - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare.
   - I gave Jon the [AmigaKit buffered 4xIDE interface and FastIDE adaptor](../parts.md#previous-purchases-and-fallback-parts).
   - I mounted the Ratte switch on the StarTech serial card’s rear bracket and used one 30 cm VGA extension as a loop cable.

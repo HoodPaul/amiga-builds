@@ -16,7 +16,7 @@ The Raspberry Pi 500+ has a computer built into a UK mechanical keyboard. I use 
 
 ## Amiga software
 
-I run **Amiga Game Selector 3.1 beta**. I still need to record the emulator, the Amiga model it emulates and the Kickstart and Workbench versions.
+I run **[Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.1 beta**. I still need to record the emulator, the Amiga model it emulates and the Kickstart and Workbench versions.
 
 ## Build diary
 

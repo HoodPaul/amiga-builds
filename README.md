@@ -17,7 +17,7 @@ I’m Paul. I keep build notes for six Amigas and a separate Raspberry Pi 500+ e
 
 ## Emulation
 
-[Raspberry Pi 500+](builds/emulated-amiga.md) · My UK Raspberry Pi 500+ runs Amiga Game Selector 3.1 beta. I paired it with a white and red 15.6-inch Raspberry Pi Monitor and a four-port USB 3 Hub. [View the setup](https://hoodpaul.github.io/amiga-builds/builds/emulated-amiga.html)
+[Raspberry Pi 500+](builds/emulated-amiga.md) · My UK Raspberry Pi 500+ runs [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.1 beta. I paired it with a white and red 15.6-inch Raspberry Pi Monitor and a four-port USB 3 Hub. [View the setup](https://hoodpaul.github.io/amiga-builds/builds/emulated-amiga.html)
 
 ## How I record a build
 
