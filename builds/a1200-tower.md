@@ -49,7 +49,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
 | Additional IDE cables | Five 80-conductor Ultra ATA ribbon cables. I think I damaged and discarded three of them while working on the FastATA. | Three likely discarded | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
-| Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. | Removed | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
+| Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. The [four 40-pin Kickstart ROM sockets and angled riser](../parts.md#a1200-tower-purchases) I used as spacers are still attached. | Removed and unused | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | IDE controller | Elbox 4xEIDE’99 buffered interface for the DVD-RW drive. | In use | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
 | Boot settings | Numerical boot priority and individual device settings. | To record |  |
 | Optical drive | DVD-RW drive connected to the Elbox 4xEIDE’99. | In use | [Controller details](../projects.md#networking-storage-and-drives) |

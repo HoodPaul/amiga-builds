@@ -7,7 +7,7 @@ On the website you can filter by machine, component, supplier, stock code or mar
 
 I’ve combined repeat purchases of the same part for each project. For example, I bought five heatsinks for the A4000D and fitted one to the 68060. The build pages show what’s installed.
 
-[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [Emulated Amiga](#emulated-amiga) · [Project components](#project-components) · [Board parts](#board-parts) · [Shared supplies](#shared-supplies) · [Workshop](#workshop) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Previous purchases and fallback parts](#previous-purchases-and-fallback-parts) · [Unassigned parts](#unassigned-parts)
+[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [Emulated Amiga](#emulated-amiga) · [Project components](#project-components) · [Board parts](#board-parts) · [Shared supplies](#shared-supplies) · [Workshop](#workshop) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Previous purchases and fallback parts](#previous-purchases-and-fallback-parts)
 
 <a id="bought-or-supplied"></a>
 
@@ -182,6 +182,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Blizzard SCSI Kit cable | [A1200 Tower](builds/a1200-tower.md) | 40 cm cable in use with the Blizzard 1230-IV SCSI module and external BlueSCSI v2. | [AmigaKit CABSCSKIT](https://www.amigakit.com/blizzard-scsi-cable-p-498.html) |
 | SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
 | Elbox FastATA 1200 MK-V CF/SATA | [A1200 Tower](builds/a1200-tower.md) | I removed this controller after stability problems in my Tower. The Elbox 4xEIDE’99 now runs the DVD-RW drive. | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
+| Kickstart ROM sockets | [A1200 Tower](builds/a1200-tower.md) | I bought four 40-pin sockets in two packs of two and used them as spacers for the FastATA MK-V. They are still attached to the unused controller. | [AmigaKit SOCKCKRM2](https://www.amigakit.com/amiga-kickstart-sockets-a1200-a3000-a4000-p-91348.html) |
+| Angled Kickstart riser | [A1200 Tower](builds/a1200-tower.md) | I used the angled ROM riser as a spacer for the FastATA MK-V. It is still attached to the unused controller. | [AmigaKit ADAANGKCK](https://www.amigakit.com/angled-kickstart-riser-socket-adapter-p-1295.html) |
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
@@ -255,6 +257,9 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | M3 × 12 mm low-profile screws | Shared across Amiga builds | 100 screws with 7 mm heads. | [AliExpress](https://www.aliexpress.com/item/1005009412452370.html) |
 | M3 hex nuts | Shared across Amiga builds | 100 in 304 stainless steel. | [AliExpress](https://www.aliexpress.com/item/4000152457370.html) |
 | M3 hex nuts | Shared across Amiga builds | 300 in carbon steel. | [AliExpress](https://www.aliexpress.com/item/4000152457370.html) |
+| CompactFlash case | Shared consumables | I keep this storage case with the unused CompactFlash cards. | [AmigaKit MEDCFLCSE](https://www.amigakit.com/compact-flash-card-case-p-1103.html) |
+
+<a id="unassigned-parts"></a>
 
 ## Workshop
 
@@ -264,6 +269,12 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Four-pin floppy power housings | Workshop | 10 housings with 2.54 mm pitch. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
 | Four-pin floppy power connectors | Workshop | 10 flat right-angle connectors. The [high-profile pack](#spares-and-backups) is a spare. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
 | Four-pin floppy power connectors | Workshop | 10 straight connectors. | [AliExpress](https://www.aliexpress.com/item/1005001789411803.html) |
+| Red RCA socket | Workshop | Red phono socket for the A600, A1200 or A4000. I used it as a reference for measurements. | [AmigaKit SOCAUDRED](https://www.amigakit.com/phono-audio-socket-amiga-60012004000-p-12678.html) |
+| White RCA socket | Workshop | White phono socket for the A600, A1200 or A4000. I used it as a reference for measurements. | [AmigaKit SOCAUDWHT](https://www.amigakit.com/phono-audio-socket-white-amiga-60012004000-p-12680.html) |
+| Yellow RCA socket | Workshop | Yellow phono socket for the A600, A1200 or CD32. I used it as a reference for measurements. | [AmigaKit SOCAUDYEL](https://www.amigakit.com/phono-audio-socket-yellow-amiga-6001200cd32-p-12681.html) |
+| 40-pin IDE terminators | Workshop | 3 × 40-pin IDE terminators for testing. | [AMIGAstore.eu](https://amigastore.eu/en/716-amiga-ide-terminator-40-pins.html) |
+| 44-pin IDE terminator | Workshop | 1 × 44-pin IDE terminator for testing. | [AMIGAstore.eu](https://amigastore.eu/en/752-amiga-ide-terminator-44-pin.html) |
+| 34-pin floppy drive terminators | Workshop | 2 × 34-pin floppy drive terminators for testing. | [AMIGAstore.eu](https://amigastore.eu/en/719-amiga-floppy-drive-terminator-34-pins.html) |
 
 ## Software
 
@@ -349,21 +360,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | TerribleFire TF1260 | Sold to Jon | I bought this A1200 accelerator from RetroPassion without a CPU. The [eBay TF1260](#spares-and-backups) is a separate card. | [RetroPassion](https://www.retropassion.co.uk/product/tf1260-amiga-a1200/) |
 | Buffered 4xIDE interface | Given to Jon | A1200/A600 buffered interface with a 12 cm lead for 2½-inch IDE devices. The Tower uses the Elbox 4xEIDE’99 for its DVD-RW drive. | [AmigaKit 4XBUFFIDE](https://www.amigakit.com/a1200a600-4xide-buffered-interface-p-465.html) |
 | FastIDE adaptor | Given to Jon | A1200 adaptor for the AmigaKit 4xIDE interface. | [AmigaKit 4XFASTIDE](https://www.amigakit.com/fastide-a1200-adapter-4xide-interface-p-12692.html) |
-| Clockport extension | Not in use | I don’t use this extension in the A1200 Tower. The wedge has two separate 12 cm cables from Amiga-Shop.net. | [AmigaKit CABCLKEXT](https://www.amigakit.com/clockport-extension-cable-p-662.html) |
-| Angled Kickstart riser | Retired | I no longer need this angled Kickstart ROM riser after removing the FastATA from the [A1200 Tower](builds/a1200-tower.md). | [AmigaKit ADAANGKCK](https://www.amigakit.com/angled-kickstart-riser-socket-adapter-p-1295.html) |
-| Kickstart ROM sockets | Previous purchase | Four 40-pin sockets, bought as two packs of two. | [AmigaKit SOCKCKRM2](https://www.amigakit.com/amiga-kickstart-sockets-a1200-a3000-a4000-p-91348.html) |
-| Red RCA socket | Previous purchase | Red phono socket for the A600, A1200 or A4000. | [AmigaKit SOCAUDRED](https://www.amigakit.com/phono-audio-socket-amiga-60012004000-p-12678.html) |
-| White RCA socket | Previous purchase | White phono socket for the A600, A1200 or A4000. | [AmigaKit SOCAUDWHT](https://www.amigakit.com/phono-audio-socket-white-amiga-60012004000-p-12680.html) |
-| Yellow RCA socket | Previous purchase | Yellow phono socket for the A600, A1200 or CD32. | [AmigaKit SOCAUDYEL](https://www.amigakit.com/phono-audio-socket-yellow-amiga-6001200cd32-p-12681.html) |
-| CompactFlash case | Previous purchase | Storage case for a CompactFlash card. | [AmigaKit MEDCFLCSE](https://www.amigakit.com/compact-flash-card-case-p-1103.html) |
-
-## Unassigned parts
-
-| Component | Machine or project | Purchase record | Public link |
-| --- | --- | --- | --- |
-| 40-pin IDE terminators | Unassigned | 3 × 40-pin IDE terminators. | [AMIGAstore.eu](https://amigastore.eu/en/716-amiga-ide-terminator-40-pins.html) |
-| 44-pin IDE terminator | Unassigned | 1 × 44-pin IDE terminator. | [AMIGAstore.eu](https://amigastore.eu/en/752-amiga-ide-terminator-44-pin.html) |
-| 34-pin floppy drive terminators | Unassigned | 2 × 34-pin floppy drive terminators. | [AMIGAstore.eu](https://amigastore.eu/en/719-amiga-floppy-drive-terminator-34-pins.html) |
+| Clockport extension | Discarded | I discarded this extension because the wires in every pair were crossed. The wedge has two separate 12 cm cables from Amiga-Shop.net. | [AmigaKit CABCLKEXT](https://www.amigakit.com/clockport-extension-cable-p-662.html) |
 
 ## Product and fit references
 
