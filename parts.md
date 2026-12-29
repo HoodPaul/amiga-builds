@@ -157,7 +157,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Fan and floppy drive power boards | [A1200 Tower](builds/a1200-tower.md) | I fitted arymanx’s boards in the Tower. They were the basis for our own power distribution design. | [arymanx](https://www.amibay.com/members/arymanx.15647/) |
 | Phase 5 Blizzard 1230-IV | [A1200 Tower](builds/a1200-tower.md) | I bought the 50 MHz 68030 accelerator with 64 MB of RAM and the SCSI module. A 50 MHz 68882 FPU is fitted. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Keystron 128 MB SIMMs | [A1200 Tower](builds/a1200-tower.md) | Matching pair of 128 MB low-profile 72-pin SIMMs rated at 50 ns. The Blizzard 1230-IV and its SCSI module each carry one SIMM, giving 256 MB of Fast RAM. | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
-| Elbox Mediator PCI 1200 TX Black | [A1200 Tower](builds/a1200-tower.md) | Six-slot PCI busboard fitted in the Tower. I still need to check the revision printed on the board. | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) |
+| Elbox Mediator 1200TX+ Black F | [A1200 Tower](builds/a1200-tower.md) | Sordan lists this six-slot busboard as the Mediator PCI 1200 TX Black. | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) |
 | KA37 PCMCIA adaptor | [A1200 Tower](builds/a1200-tower.md) | 90° adaptor fitted to the Tower’s PCMCIA slot. | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | PCI/Zorro bracket | [A1200 Tower](builds/a1200-tower.md) | Fitted to the custom rear panel. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Indivision AGA MK3 (Tower) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
@@ -361,7 +361,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Part | Machine | Notes | Link |
 | --- | --- | --- | --- |
-| Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Elbox’s TX family specifications. My Tower uses the 1200TX+ Black F. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Elbox 4xEIDE’99 | [A1200 Tower](builds/a1200-tower.md) | This buffered IDE interface runs the Tower’s DVD-RW drive. It replaced the FastATA MK-V. | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
 | Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use a Spider II in each Mediator build. Each card has four external USB ports and one internal port. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | Realtek Ethernet | [A1200 Tower](builds/a1200-tower.md) | 10/100 Mbps network card fitted and working in the Tower. | [Elbox driver guide](https://www.elbox.com/mdg.html) |

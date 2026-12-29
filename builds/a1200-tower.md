@@ -3,7 +3,7 @@
 
 # Amiga 1200 Tower
 
-I built this A1200 into a black Fractal Design Focus G with an Elbox Mediator PCI busboard. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I use its SCSI module to connect an external BlueSCSI v2 with a 128 GB SanDisk microSD card. My [keyboard-style A1200](a1200.md) has a separate build diary.
+I built this A1200 into a black Fractal Design Focus G with an Elbox Mediator 1200TX+ Black F busboard. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I use its SCSI module to connect an external BlueSCSI v2 with a 128 GB SanDisk microSD card. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
 [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
@@ -26,7 +26,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Chip RAM | 2 MB. | Fitted | |
 | Real-time clock | One Individual Computers RTC module for the A1200 Tower. | Allocated | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 | Gayle adaptor | Alinea adaptor bought separately for the Tower. The [A1200 wedge](a1200.md) uses the adaptor supplied with its clockport expander for reset. | Bought | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
-| Expansion | Elbox Mediator PCI 1200, sold as the six-slot TX Black. I still need to check the board revision and PCI slot order. | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| Expansion | Elbox Mediator 1200TX+ Black F with six PCI slots. I still need to check which card is in each slot. | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | PCMCIA adaptor | KA37 right-angle adaptor for the PCMCIA slot. | Fitted | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
@@ -123,7 +123,7 @@ PCIInfo lists **nine functions across five cards**. I’ve used the numbers show
   - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
   - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
   - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I bought the Spider II from AMIGAstore.eu. I use BlueSCSI Wi-Fi for my network connection.
-  - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model and the Mediator revision.
+  - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model.
   - I fitted arymanx’s rear panel, baseplate and PCI/Zorro bracket. The blue ATX/SFX adaptor is fitted but unused.
   - Jon converted the Gotek connections to pin headers. The custom front panel and LCD1602 display are working with the case wiring.
   - I use a GL850G hub on the back of arymanx’s RISKYKVM board for both the keyboard and mouse.
