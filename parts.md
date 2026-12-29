@@ -20,6 +20,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | DB23 female connector | [A4000D](builds/a4000d.md) | One 23-pin female connector from Individual Computers. | [iComp female drawing](https://wiki.icomp.de/wiki/DB23_connector#DB23-female_connector) |
 | BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay made the bare board. The assembled accelerator has 128 MB of Fast RAM. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
 | Motorola MC68060RC50 | [A4000D](builds/a4000d.md) | Revision 6 CPU for the BFG9060, mask 71E41J, rated at 50 MHz. | [Amiga68k](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) |
+| 68060 processor sockets | [A4000D](builds/a4000d.md) | 2 × open-centre PGA-206 sockets bought for the BFG9060 accelerator project. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-replacement-parts/Socket-for-68060-processor-PGA-206::1460.html) |
 | 68060 heatsink | [A4000D](builds/a4000d.md) | Black passive aluminium heatsink, 50 × 50 × 15 mm. A separate fan sits on my 3D-printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
 | BFG9060 fan | [A4000D](builds/a4000d.md#cooling) | 1 × Noctua NF-A6x15 FLX, 60 × 60 × 15 mm, 12 V, 3-pin. Powered by the distribution board’s fan header. | [Amazon UK](https://www.amazon.co.uk/dp/B0DJMHV4RP) · [Noctua](https://www.noctua.at/en/products/nf-a6x15-flx/specifications) |
 | Front case fans | [A4000D](builds/a4000d.md#cooling) | 2 × Noctua NF-A4x10 5V, 40 × 40 × 10 mm each, 5 V, 3-pin. Both use the Berg connector’s 5 V supply. | [Amazon UK](https://www.amazon.co.uk/dp/B00NEMGCIA) · [Noctua](https://www.noctua.at/en/products/nf-a4x10-5v/specifications) |
@@ -192,6 +193,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | 9130TX | Spare | 10/100 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/187419793309) |
 | PCMCIA Wi-Fi card | Spare | Originally bought for the [A1200 Tower](builds/a1200-tower.md). My purchase record identifies it as a Fujitsu card. | [eBay listing](https://www.ebay.co.uk/itm/165579814502) |
 | Samsung SFD-321B | Spare | 1.44 MB high-density floppy drive. | [eBay listing](https://www.ebay.co.uk/itm/407186111545) |
+| Fan power adaptors | Spare, unused | 2 × Alinea fan power adaptors with a 5 V or 12 V jumper setting. I ordered them without the optional splitter leads. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/Fan-power-adapter::1315.html) |
 | CompactFlash-to-IDE adaptor | Spare | 40-pin male IDE connector with a PCI slot bracket. | [eBay listing](https://www.ebay.co.uk/itm/364016036247) |
 
 ## Unassigned parts
@@ -200,8 +202,6 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | --- | --- | --- | --- |
 | CA-PSUs | Unassigned | Two external power supplies bought in separate orders. The [A1200 wedge](builds/a1200.md) has a separate eBay purchase record. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/CA-PSU-for-Amiga-500-600-1200::1355.html) |
 | A512 | Unassigned | 512 KB trapdoor expansion for the A500 or A500+. I use the A2048 as the RTC carrier in the current A500 build. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Ram-storage-media/A512-KB-memory-expansion-for-A500::816.html) |
-| 68060 processor sockets | Unassigned | 2 × open-centre PGA-206 sockets for the Motorola 68060. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-replacement-parts/Socket-for-68060-processor-PGA-206::1460.html) |
-| Fan power adaptors | Unassigned | 2 × Alinea fan power adaptors with a 5 V or 12 V jumper setting. I ordered them without the optional splitter leads. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/Fan-power-adapter::1315.html) |
 | Dual floppy power cable | Unassigned | One two-way floppy drive power lead, bought separately from the fan adaptors. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/2-fold-disk-drive-power-cable::1206.html) |
 | PiStorm32 Lite | A1200 model | I bought the accelerator without a Raspberry Pi or preconfigured SD card. | [AMIGAstore.eu](https://amigastore.eu/937-pistorm32-lite-amiga-1200.html) |
 | A1200 LED board | A1200 model | Black Rev 1.1 board, Type 2 (16 mm), for Rev E and A1200.NET cases. | [AMIGAstore.eu](https://amigastore.eu/en/705-amiga-1200-led-board.html) |
