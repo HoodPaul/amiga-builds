@@ -11,9 +11,9 @@ These are the public product pages and project references I kept while collectin
 | --- | --- | --- | --- |
 | RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and PSU bought together. RetroZen specifies 250 W. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
 | Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | JLCPCB manufactured the board using the updated Gerbers from Acill’s project. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
-| BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay manufactured the bare board for my 68060 accelerator. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
+| BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay made the bare board. The assembled accelerator has 128 MB of Fast RAM. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
 | Motorola MC68060RC50 | [A4000D](builds/a4000d.md) | Revision 6 CPU for the BFG9060, mask 71E41J, rated at 50 MHz. | [Amiga68k](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) |
-| 68060 heatsink | [A4000D](builds/a4000d.md) | Black aluminium heatsink, 50 × 50 × 15 mm, for the BFG9060 processor. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
+| 68060 heatsink | [A4000D](builds/a4000d.md) | Black passive aluminium heatsink, 50 × 50 × 15 mm. A separate fan sits on my 3D-printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
@@ -28,6 +28,7 @@ These links identify a product, a family of boards or the part used to size a br
 | --- | --- | --- | --- |
 | Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Case reference for the drive caddy and power distribution bar. | [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| A7 SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB SIMMs provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB SIMM. | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
 | Mediator PCI 4000Di 3V MK-IV | [A4000D](builds/a4000d.md) | Desktop busboard. | [Elbox](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
 | NorComp 179-025-413R691 | [A4000D](builds/a4000d.md) | Stacked DB25 serial and parallel connector. Fit confirmed in the RetroZen case. | [NorComp 179 series](https://www.norcomp.net/series/179-series-dual-port-900) |
 | SD35VC0 | [A4000D](builds/a4000d.md) | SD-to-IDE adaptor for the expansion bay bracket. | [AliExpress](https://www.aliexpress.com/item/1005012270492071.html) · [Bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |

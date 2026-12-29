@@ -9,7 +9,7 @@ I’m Paul. This is my record of six Amigas, the parts I’ve collected for them
 | Machine | Build notes | Website |
 | --- | --- | --- |
 | [Amiga 2000 EATX](builds/a2000-eatx.md) | A Fractal Design Focus G with a custom three-drive caddy, an N2630 accelerator and parts from an A500+. | [View A2000](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html) |
-| [Amiga 4000D](builds/a4000d.md) | A black RetroZen case, Acill Rev B motherboard, BFG9060 and Elbox Mediator. Includes the first A7 memory test. | [View A4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) |
+| [Amiga 4000D](builds/a4000d.md) | A black RetroZen desktop with an Acill Rev B motherboard, Elbox Mediator and BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM. | [View A4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) |
 | [Amiga 500](builds/a500.md) | Case, board revision and expansion details to follow. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
 | [Amiga 600](builds/a600.md) | The compact machine in the collection. Hardware survey to follow. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
 | [Amiga 1200](builds/a1200.md) | The keyboard version, recorded separately from the tower conversion. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
