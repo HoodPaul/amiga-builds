@@ -94,7 +94,7 @@ To adapt the A500/A500+ mechanism for use as an external keyboard on the A2000, 
 
 I bought a [3 m PS/2 lead](https://www.aliexpress.com/item/1005005860866697.html) for the shared keyboard. I chose [12 × 4 mm black rubber feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) for the case and prepared the flexible cable strain relief for printing in TPU.
 
-My [A500](builds/a500.md) has a separate [Mitsumi keyboard](https://www.ebay.co.uk/itm/389581104271) with its own ZonKEY 6570 and the UK keycaps I bought with the black case in April. The [keyboard parts list](parts.md#keyboard-parts) records both green-LED mechanisms and the black CDTV keycaps.
+My [A500](builds/a500.md) has a separate [Mitsumi keyboard](https://www.ebay.co.uk/itm/389581104271) with its own ZonKEY 6570 and the UK keycaps I bought with the black case in April. The [keyboard parts list](parts.md#keyboard-parts) lists both green-LED Mitsumi mechanisms.
 
 [Enclosure design reference](https://www.cgtrader.com/3d-print-models/gadgets/pc-laptop/amiga-4000-keyboard-3d-printed-enclosure) · [Video I followed](https://www.youtube.com/watch?v=57I-TQW23pg)
 
