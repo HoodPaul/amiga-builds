@@ -9,7 +9,7 @@ These are the public product pages and project references I kept while collectin
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| RetroZen case and PSU | [A4000D](builds/a4000d.md) | Black replica desktop case supplied with a PSU of approximately 250 W. | [Supplier](https://retrozen.pl/) |
+| RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and PSU bought together. RetroZen specifies 250 W. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
@@ -25,6 +25,7 @@ These links identify a product, a family of boards or the part used to size a br
 | Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Case reference for the drive caddy and power distribution bar. | [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Mediator PCI 4000Di 3V MK-IV | [A4000D](builds/a4000d.md) | Desktop busboard. | [Elbox](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
+| NorComp 179-025-413R691 | [A4000D](builds/a4000d.md) | Stacked DB25 serial and parallel connector. Fit confirmed in the RetroZen case. | [NorComp 179 series](https://www.norcomp.net/series/179-series-dual-port-900) |
 | SD35VC0 | [A4000D](builds/a4000d.md) | SD-to-IDE adaptor for the expansion bay bracket. | [AliExpress](https://www.aliexpress.com/item/1005012270492071.html) · [Bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
 | AMST-AF-BK | [A4000D](builds/a4000d.md) | USB-A extension tail for the rear mount. | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) · [Mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount) |
 | Metal RJ45 bezel | Zorro LAN IDE CP | Ethernet bezel used when sizing the printed spacers. | [eBay](https://www.ebay.co.uk/itm/397937168243) · [Spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
