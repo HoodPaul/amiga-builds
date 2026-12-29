@@ -23,10 +23,11 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Expansion | Zorro slots and ISA connectors. The ISA section is included in the parts list. | Planned | [EATX project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
 | Native video | Indivision ECS V4. | Ordered | [iComp shop](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Manual](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | HDMI option | RGBtoHDMI with Raspberry Pi Zero. Our Rev 8 design adds a separate Paula audio output for AmiGUS. | Rev 8 untested | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) |
+| Backup HDMI adaptor | RGB2HDMI DX for the A2000 in case our Rev 8 board isn’t ready in time. | Fallback | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
 | RTG graphics | GBAPII++ with Cirrus Logic CL-GD5434. | Bought on AmiBay | [Project](https://gitlab.com/MHeinrichs/A500-GraKa) |
 | Sound | AmiGUS sound card. | Planned | [AmiGUS](https://github.com/necronomfive/AmiGUS-pub) |
 | Networking and IDE | Zorro LAN IDE CP with Ethernet, IDE and a clock port. | Installation planned | [Zorro LAN IDE CP](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) |
-| Storage | IDE storage. A separate Buddha controller is an option if needed. | To confirm | [Controller notes](../projects.md) |
+| IDE controller options | Individual Computers Buddha Zorro card or the RIPPLE IDE from my RetroZen order. I haven’t chosen which to use yet. | To decide | [Buddha](https://www.ebay.co.uk/itm/920070933371) · [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) · [Controller notes](../projects.md#networking-storage-and-drives) |
 | Optical drive | LG / HL-DT-ST GT80N, 12.7 mm slimline SATA CD/DVD drive, in the top bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
 | Optical drive adaptor | Chenyang CY-SA-101 bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | Bought | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
 | Floppy drive | Samsung SFD-321B 3½-inch drive in the middle bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
@@ -35,7 +36,9 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Cooling and power | Retain the front fans. A printed bar carries the distribution PCB across two unused mounting points 126 mm apart. | Mount designed | [PCB](https://github.com/HoodPaul/amiga-power-distribution) · [Bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) |
 | Keyboard | Shared black 3D-printed keyboard with a Mitsumi A500/A500+ mechanism, green LED and ZonKEY 6570 controller. | Working on the A4000D | [Mitsumi keyboard](https://www.ebay.co.uk/itm/800075330488) · [Keyboard cases](../projects.md#keyboard-cases) |
 | Keyboard adaptor | 5-pin DIN male to 6-pin mini-DIN female adaptor for the A2000 EATX keyboard socket. | Bought | [DIN adaptor](https://www.ebay.co.uk/itm/178306276619) |
-| Keyboard parts | ZonKEY 6570 replacement controller and black 3M rubber feet, 12 × 4 mm, for the shared keyboard. | Bought | [ZonKEY](https://www.ebay.co.uk/itm/235736884759) · [Feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
+| PS/2 keyboard adaptor | PC keyboard adaptor sold for the Amiga 1500. I plan to use the shared keyboard instead. | Likely to remain unused | [eBay listing](https://www.ebay.co.uk/itm/146384808545) |
+| Keyboard controller | ZonKEY 6570 in the shared keyboard. The A500 has its own ZonKEY controller. | Fitted | [ZonKEY](https://www.ebay.co.uk/itm/235736884759) |
+| Keyboard feet | Black 3M rubber feet, 12 × 4 mm, for the shared keyboard. | Bought | [Feet](https://www.ebay.co.uk/itm/394861449648?var=663426583256) |
 | ROM and software | Kickstart 2.04 ordered. Installed ROM, Workbench and driver versions to follow. | ROM ordered | Build notes |
 
 ## Case and drive fit
@@ -51,6 +54,7 @@ The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/mai
 - **23 December 2026** · Published the drive caddy and power distribution mount.
 - **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
   - I bought a CY-SA-101 converter for the slimline SATA optical drive in the top bay.
+  - I have an RGB2HDMI DX as a fallback for our Rev 8 board. I’m still choosing between the Buddha and RIPPLE IDE controllers.
 
 ## Still to check
 

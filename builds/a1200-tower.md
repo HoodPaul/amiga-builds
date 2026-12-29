@@ -25,6 +25,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
+| Monitor switch bracket | Rear bracket from a StarTech two-port RS-232 PCI card for the Ratte Auto Monitor Switch. | Bought | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
 | USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) · [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | Networking | I use the external BlueSCSI v2 for Wi-Fi. | In use | [BlueSCSI Wi-Fi guide for Amiga](https://bluescsi.com/docs/WiFi-Amiga) |
@@ -36,6 +37,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
 | Storage configuration | IDE controller and boot settings. | To record | |
 | Optical drive | My original layout had a CD-RW drive in the top 5¼-inch bay. | Current drive to check | |
+| Optical drive audio cable | Internal lead from the CD-ROM drive to the sound card, supplied with four drive screws. | Bought | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Physical floppy drive | Drive model and fitment to check. | To record | |
 | Floppy emulator | Gotek with a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
 | Cooling | Fans, heatsinks and mounting hardware if fitted. | To record | |
@@ -90,5 +92,6 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
   - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
   - I’ve kept the modified Kickstart ROM set, 32 GB CompactFlash card and two buffered adaptors in the [parts list for both A1200s](../parts.md#a1200-parts-to-match) until I check which items went into each machine.
+  - I bought the StarTech card for its rear bracket to mount the Ratte switch. The optical drive audio lead is for this Tower.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)
