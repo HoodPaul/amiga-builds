@@ -178,7 +178,8 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - I damaged some IDE cables while trying to get the FastATA working. I think I threw away all three from one [Ultra ATA order](../parts.md#a1200-tower-purchases).
   - I boot from the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I use CompactFlash as needed.
   - I run Kickstart 3.2.3 (47.115) and Workbench 3.1 with Amiga Game Selector 3.0 / 3.1 beta. I adapted this setup for my [A4000D](a4000d.md), which also uses a Mediator.
-  - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare and the [two buffered adaptors](../parts.md#previous-purchases-and-fallback-parts) went to Jon with the TF1260.
+  - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare.
+  - I gave Jon the [AmigaKit buffered 4xIDE interface and FastIDE adaptor](../parts.md#previous-purchases-and-fallback-parts).
   - I mounted the Ratte switch on the StarTech serial card’s rear bracket and used one 30 cm VGA extension as a loop cable.
   - I use P96 for the Radeon 9250.
   - I fitted an iComp RTC module and a separate Alinea Gayle adaptor. Nothing is connected to the Gayle adaptor.

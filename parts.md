@@ -54,6 +54,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | TEAC FD-235HG | [A4000D](builds/a4000d.md) | Earlier floppy drive, since replaced by the FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/318519649765) |
 | DriveRDY | [A4000D](builds/a4000d.md) | Temporary floppy drive adaptor. | [eBay listing](https://www.ebay.co.uk/itm/394844527396) |
 | USB keyboard adaptor | [A4000D](builds/a4000d.md) | Bought for the A4000D. The listing describes it as a CD32 USB keyboard adaptor. I use the [shared Mitsumi keyboard](builds/a4000d.md#shared-keyboard). | [eBay listing](https://www.ebay.co.uk/itm/116717056092) |
+| A4000 mouse mat | [A4000D](builds/a4000d.md) | I keep the Amiga 4000 mouse mat with the A4000D kit. | [AmigaKit MSEMATA4K](https://www.amigakit.com/a4000-mouse-p-379.html) |
 
 ## A2000 EATX purchases
 
@@ -120,10 +121,12 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | --- | --- | --- | --- |
 | Amiga 1200 | [A1200](builds/a1200.md) | The original wedge has a Rev 1B motherboard with a fixed joystick port. | [eBay listing](https://www.ebay.co.uk/itm/168035607359) |
 | A1200 case and UK keycaps | [A1200](builds/a1200.md) | Black replacement case and matching UK keycaps fitted to the wedge. | [eBay listing](https://www.ebay.co.uk/itm/277578486288) |
+| A1200 mouse mat | [A1200 wedge](builds/a1200.md) | I keep the Amiga 1200 logo mouse mat with the wedge kit. | [AmigaKit MSEMATA12](https://www.amigakit.com/a1200-logo-branded-mouse-p-726.html) |
 | Rear panel | [A1200](builds/a1200.md) | Fitted the aluminium rear connector panel with its black inner face. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Rear-panel-for-Amiga-1200::1416.html) |
 | CA-PSU | [A1200](builds/a1200.md) | External power supply in use on the A1200 wedge. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
 | PiStorm32 Lite | [A1200 wedge](builds/a1200.md) | Fitted in the keyboard-style A1200. I bought the accelerator board on its own. | [AMIGAstore.eu](https://amigastore.eu/937-pistorm32-lite-amiga-1200.html) |
 | Raspberry Pi 4 Model B and SD card | [A1200 wedge](builds/a1200.md) | I use an 8 GB Pi 4B and boot from a 128 GB SD card with a 64 GB image on the PiStorm32 Lite. | Personal stock |
+| Buffered CF-to-IDE adaptors | [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) | I fitted one adaptor in each machine. One came with a 55 cm IDE cable with three 44-pin IDC connectors. The other came without a cable. | [AMIGAstore.eu](https://amigastore.eu/en/891-a1200600-cf-ide-adapter-buffered.html) |
 | 32 GB SD card with SD-to-IDE adaptor | [A1200 wedge](builds/a1200.md) | The first preconfigured SD card came with the SD-to-IDE interface and ribbon cable. I don’t use the card. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
 | Second 32 GB SD card | [A1200 wedge](builds/a1200.md) | The second preconfigured card from the same package is also unused. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
 | A1200 Kickstart LO/HI ROMs | [A1200 wedge](builds/a1200.md) | One physical pair supplied with the AmigaOS 3.2 CD-ROM package. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
@@ -344,9 +347,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Component | Status | Notes | Public link |
 | --- | --- | --- | --- |
 | TerribleFire TF1260 | Sold to Jon | I bought this A1200 accelerator from RetroPassion without a CPU. The [eBay TF1260](#spares-and-backups) is a separate card. | [RetroPassion](https://www.retropassion.co.uk/product/tf1260-amiga-a1200/) |
-| Buffered CF-to-IDE adaptors | Passed on to Jon | Both A1200/A600 adaptors went to Jon with the RetroPassion TF1260. One came with a 55 cm IDE cable with three 44-pin IDC connectors and one without a cable. | [AMIGAstore.eu](https://amigastore.eu/en/891-a1200600-cf-ide-adapter-buffered.html) |
-| Buffered 4xIDE interface | Previous purchase | A1200/A600 buffered interface with a 12 cm lead for 2½-inch IDE devices. The Tower uses the Elbox 4xEIDE’99 for its DVD-RW drive. | [AmigaKit 4XBUFFIDE](https://www.amigakit.com/a1200a600-4xide-buffered-interface-p-465.html) |
-| FastIDE adaptor | Previous purchase | A1200 adaptor for the AmigaKit 4xIDE interface. | [AmigaKit 4XFASTIDE](https://www.amigakit.com/fastide-a1200-adapter-4xide-interface-p-12692.html) |
+| Buffered 4xIDE interface | Given to Jon | A1200/A600 buffered interface with a 12 cm lead for 2½-inch IDE devices. The Tower uses the Elbox 4xEIDE’99 for its DVD-RW drive. | [AmigaKit 4XBUFFIDE](https://www.amigakit.com/a1200a600-4xide-buffered-interface-p-465.html) |
+| FastIDE adaptor | Given to Jon | A1200 adaptor for the AmigaKit 4xIDE interface. | [AmigaKit 4XFASTIDE](https://www.amigakit.com/fastide-a1200-adapter-4xide-interface-p-12692.html) |
 | Clockport extension | Not in use | I don’t use this extension in the A1200 Tower. The wedge has two separate 12 cm cables from Amiga-Shop.net. | [AmigaKit CABCLKEXT](https://www.amigakit.com/clockport-extension-cable-p-662.html) |
 | Angled Kickstart riser | Retired | I no longer need this angled Kickstart ROM riser after removing the FastATA from the [A1200 Tower](builds/a1200-tower.md). | [AmigaKit ADAANGKCK](https://www.amigakit.com/angled-kickstart-riser-socket-adapter-p-1295.html) |
 | Kickstart ROM sockets | Previous purchase | Four 40-pin sockets, bought as two packs of two. | [AmigaKit SOCKCKRM2](https://www.amigakit.com/amiga-kickstart-sockets-a1200-a3000-a4000-p-91348.html) |
@@ -354,8 +356,6 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | White RCA socket | Previous purchase | White phono socket for the A600, A1200 or A4000. | [AmigaKit SOCAUDWHT](https://www.amigakit.com/phono-audio-socket-white-amiga-60012004000-p-12680.html) |
 | Yellow RCA socket | Previous purchase | Yellow phono socket for the A600, A1200 or CD32. | [AmigaKit SOCAUDYEL](https://www.amigakit.com/phono-audio-socket-yellow-amiga-6001200cd32-p-12681.html) |
 | CompactFlash case | Previous purchase | Storage case for a CompactFlash card. | [AmigaKit MEDCFLCSE](https://www.amigakit.com/compact-flash-card-case-p-1103.html) |
-| A1200 mouse mat | Previous purchase | Amiga 1200 logo. | [AmigaKit MSEMATA12](https://www.amigakit.com/a1200-logo-branded-mouse-p-726.html) |
-| A4000 mouse mat | Previous purchase | Amiga 4000 design. | [AmigaKit MSEMATA4K](https://www.amigakit.com/a4000-mouse-p-379.html) |
 
 ## Unassigned parts
 
