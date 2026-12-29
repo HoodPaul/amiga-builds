@@ -28,6 +28,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Networking and IDE | Zorro LAN IDE CP with Ethernet, IDE and a clock port. | Installation planned | [Zorro LAN IDE CP](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) |
 | Storage | IDE storage. A separate Buddha controller is an option if needed. | To confirm | [Controller notes](../projects.md) |
 | Optical drive | LG / HL-DT-ST GT80N, 12.7 mm slimline SATA CD/DVD drive, in the top bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
+| Optical drive adaptor | Chenyang CY-SA-101 bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | Bought | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
 | Floppy drive | Samsung SFD-321B 3½-inch drive in the middle bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
 | Floppy emulator | Lower bay for a Gotek with FlashFloppy, display and rotary encoder, or a second floppy drive. | Planned | [FlashFloppy](https://github.com/keirf/flashfloppy) |
 | Floppy adaptor | HDDLW Rev 1 high-density adaptor. Drive compatibility still to check. | Parts ready | [HDDLW](https://github.com/schlae/amiga-hddlw) |
@@ -49,6 +50,7 @@ The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/mai
 - **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive drive carriers to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
 - **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
+  - I bought a CY-SA-101 converter for the slimline SATA optical drive in the top bay.
 
 ## Still to check
 

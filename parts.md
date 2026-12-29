@@ -36,6 +36,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Gotek FlashFloppy PLUS | [A4000D](builds/a4000d.md) | Black floppy emulator with an OLED display, rotary control and AT32F435 microcontroller. Fitted and working alongside the TEAC FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
 | TEAC FD-235HG | [A4000D](builds/a4000d.md) | Earlier floppy drive, since replaced by the FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/318519649765) |
 | DriveRDY | [A4000D](builds/a4000d.md) | Temporary floppy drive adaptor. | [eBay listing](https://www.ebay.co.uk/itm/394844527396) |
+| Paicreate wireless mouse | [A4000D](builds/a4000d.md) | Black dual-mode mouse with 2.4 GHz USB and Bluetooth 5.1, paired with the TruMouse adaptor. | [Amazon UK](https://www.amazon.co.uk/dp/B0FZJS7T6D) |
 
 ## A2000 EATX purchases
 
@@ -47,6 +48,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
+| Chenyang CY-SA-101 | [A2000 EATX](builds/a2000-eatx.md) | Bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
 
 ## A500 and A600 purchases
 
@@ -66,21 +68,25 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Amiga 1200 | [A1200](builds/a1200.md) | The original keyboard-style computer. | [eBay listing](https://www.ebay.co.uk/itm/168035607359) |
 | A1200 case and UK keycaps | [A1200](builds/a1200.md) | Black case with matching black UK-layout keycaps. | [eBay listing](https://www.ebay.co.uk/itm/277578486288) |
 | CA-PSU | [A1200](builds/a1200.md) | External power supply for the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
-| TruMouse V4 | [A600](builds/a600.md) · [A1200](builds/a1200.md) | Black Amiga mouse adaptor. I chose the same variant for both keyboard computers. | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
+| TruMouse V4 | [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A4000D](builds/a4000d.md) | I chose the same black adaptor for the A600, keyboard-style A1200 and A4000D. | [eBay listing](https://www.ebay.co.uk/itm/145085897288?var=445090468142) |
 
 ## A1200 Tower purchases
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
+| Fractal Design Focus G | [A1200 Tower](builds/a1200-tower.md) | 1 × black FD-CA-FOCUS-BK-W mid-tower case with a windowed side panel. | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
 | PAL A1200 motherboard | [A1200 Tower](builds/a1200-tower.md) | The seller described a board with polymer capacitors, timing fixes and ultrasonic cleaning. | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | EVGA SuperNOVA 550 GM | [A1200 Tower](builds/a1200-tower.md) | 550 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Phase 5 Blizzard 1230 | [A1200 Tower](builds/a1200-tower.md) | Accelerator supplied with 64 MB of RAM and a SCSI controller. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
+| StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
+| Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
 | Gotek rotary encoder | [A1200 Tower](builds/a1200-tower.md) | KY-040 module with knob for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
 | Gotek push-button | [A1200 Tower](builds/a1200-tower.md) | Black 8 mm momentary switch for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
 | Gotek indicator LEDs | [A1200 Tower](builds/a1200-tower.md) | Pack of ten 3 mm diffused white LEDs for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
+| Perixx PERIBOARD-106 | [A1200 Tower](builds/a1200-tower.md) | Black 105-key UK-layout keyboard with a wired USB-A connection. | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 
 ## Project components
 
