@@ -13,7 +13,7 @@ I’m Paul. I keep build notes for six Amigas and a separate Raspberry Pi 500+ e
 | [Amiga 500](builds/a500.md) | My Revision 6A A500 has a black A1200.NET case, 2 MB of Chip RAM from the ACE2b and a PiStorm with FrameThrower for HDMI. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
 | [Amiga 600](builds/a600.md) | My A600 boots from a PiStorm 600 and uses a FrameThrower 600 for HDMI. The A604n brings Chip RAM to 2 MB and carries the clock. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
 | [Amiga 1200](builds/a1200.md) | My black A1200 wedge has a Rev 1B motherboard, a PiStorm32 Lite with an 8 GB Pi 4B and an Indivision AGA MK3 for native video. A Pi Zero 2 W provides Wi-Fi through an A314-CP clockport adaptor. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
-| [Amiga 1200 Tower](builds/a1200-tower.md) | A black Fractal Design Focus G with a 50 MHz Blizzard 1230-IV, 256 MB of Fast RAM and an Elbox Mediator 1200TX+ Black F with Spider II USB. I use an external BlueSCSI v2 for main storage and CompactFlash as needed. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
+| [Amiga 1200 Tower](builds/a1200-tower.md) | A PAL A1200 Rev 2B in a black Fractal Design Focus G with a 50 MHz Blizzard 1230-IV, 256 MB of Fast RAM and an Elbox Mediator 1200TX+ Black F with Spider II USB. I boot from an external BlueSCSI v2 and use CompactFlash as needed. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
 
 ## Emulation
 

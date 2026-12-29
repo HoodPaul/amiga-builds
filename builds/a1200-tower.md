@@ -3,7 +3,7 @@
 
 # Amiga 1200 Tower
 
-I built this A1200 into a black Fractal Design Focus G with an Elbox Mediator 1200TX+ Black F busboard. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I use its SCSI module to connect an external BlueSCSI v2 with a 128 GB SanDisk microSD card. My [keyboard-style A1200](a1200.md) has a separate build diary.
+I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
 [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
@@ -15,7 +15,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | --- | --- | --- | --- |
 | Case | 1 × black Fractal Design Focus G mid-tower (FD-CA-FOCUS-BK-W) with a windowed side panel. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
 | Case conversion | Satin black stainless steel rear panel and motherboard baseplate for the Fractal Design Focus G. | Fitted | [Rear panel and baseplate](#rear-panel-and-baseplate) |
-| Motherboard | PAL A1200 board. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. Revision still to check. | Bought | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
+| Motherboard | PAL A1200 Rev 2B. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | Motherboard insulation | Insulating sheet under the A1200 motherboard. | Fitted | [AmigaKit](https://www.amigakit.com/a1200-motherboard-insulation-layer-p-611.html) |
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Power adaptor | Blue ATX/SFX adaptor board with cable loom and power loopback. | Fitted, unused | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
@@ -24,16 +24,16 @@ The entries marked **Bought** still need checking against the installed hardware
 | FPU | 68882 floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
-| Real-time clock | One Individual Computers RTC module for the A1200 Tower. | Allocated | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
-| Gayle adaptor | Alinea adaptor bought separately for the Tower. The [A1200 wedge](a1200.md) uses the adaptor supplied with its clockport expander for reset. | Bought | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
+| Real-time clock | Individual Computers (iComp) RTC module. | Fitted | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
+| Gayle adaptor | Separate Alinea Gayle adaptor. Nothing is connected to it. The [A1200 wedge](a1200.md) uses its own adaptor for reset. | Fitted | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
 | Expansion | Elbox Mediator 1200TX+ Black F with six PCI slots. [Current PCI card layout](#mediator-pci-slot-layout) | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | PCMCIA adaptor | KA37 right-angle adaptor for the PCMCIA slot. | Fitted | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | VGA monitor switch | Ratte Auto Monitor Switch with a PLCC CIA adaptor, a VGA cable and an Indivision MK3 cable for the A1200. | Fitted and working | [highpuff on AmiBay](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
-| Monitor switch bracket | Rear bracket from a StarTech two-port RS-232 PCI card for the Ratte Auto Monitor Switch. | Bought | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
-| VGA extensions | Three 30 cm male-to-female leads. | Bought | [Pair](https://www.aliexpress.com/item/1005007931265977.html) · [Single lead](https://www.aliexpress.com/item/1005008250149594.html) |
+| Monitor switch bracket | I mounted the Ratte switch on the rear bracket from a StarTech two-port RS-232 PCI card. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
+| VGA extensions | I use one of the three 30 cm male-to-female extensions as a loop cable for the Ratte switch. | One in use | [Pair](https://www.aliexpress.com/item/1005007931265977.html) · [Single lead](https://www.aliexpress.com/item/1005008250149594.html) |
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
 | Audio adaptors | Two 3.5 mm stereo to twin RCA adaptors, option C. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
 | USB controller | Elbox Spider II USB 2.0 PCI controller on the Mediator. | Fitted and working | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) · [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
@@ -41,8 +41,8 @@ The entries marked **Bought** still need checking against the installed hardware
 | USB header adaptors | Two 15 cm USB 3.0 to USB 2.0 adaptors, 20-pin male to 9-pin female. | Bought | [AliExpress](https://www.aliexpress.com/item/1005008038691036.html) |
 | USB header leads | Two USB-A male to 9-pin male leads. | Bought | [AliExpress](https://www.aliexpress.com/item/1005007394991982.html) |
 | Networking | I use the external BlueSCSI v2 for Wi-Fi. | In use | [BlueSCSI Wi-Fi guide for Amiga](https://bluescsi.com/docs/WiFi-Amiga) |
-| Wired Ethernet | Realtek 10/100 Mbps Ethernet card. | Fitted and working | [Elbox driver guide](https://www.elbox.com/mdg.html) |
-| Main storage | External 25-pin (DB25) BlueSCSI v2 connected to the Blizzard SCSI module. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
+| Wired Ethernet | Edimax EN-9130TXA 10/100 Mbps PCI Ethernet card, part number 52-0000178-00. | Fitted and working | [Elbox driver guide](https://www.elbox.com/mdg.html) |
+| Boot device | External 25-pin (DB25) BlueSCSI v2 on the Blizzard 1230-IV’s SCSI module. | In use | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
 | SCSI cable | 40 cm Blizzard SCSI Kit cable for the external BlueSCSI v2. | In use | [AmigaKit](https://www.amigakit.com/blizzard-scsi-cable-p-498.html) |
 | BlueSCSI media | 128 GB SanDisk microSD card. | In use | Personal stock |
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
@@ -51,21 +51,22 @@ The entries marked **Bought** still need checking against the installed hardware
 | Additional IDE cables | Five 80-conductor Ultra ATA ribbon cables with three connectors per cable. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
 | Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. | Removed | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | IDE controller | Elbox 4xEIDE’99 buffered interface for the DVD-RW drive. | In use | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
-| Boot settings | Boot priority and device settings. | To record |  |
+| Boot settings | Numerical boot priority and individual device settings. | To record |  |
 | Optical drive | DVD-RW drive connected to the Elbox 4xEIDE’99. | In use | [Controller details](../projects.md#networking-storage-and-drives) |
 | Optical drive audio cable | Internal lead from the CD-ROM drive to the sound card, supplied with four drive screws. | Bought | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
-| Physical floppy drive | Drive model and fitment to check. | To record | |
-| Floppy emulator | Gotek with a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
-| Cooling | Pack of 20 black 10 × 10 × 10 mm aluminium heatsinks with pads. Fan details still to record. | Bought | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
+| Floppy emulator | The Gotek is the only floppy device. It has a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
+| Cooling fans | Two case fans and one 40 × 40 × 20 mm Noctua fan over the Blizzard 1230-IV. | Fitted | [Fan power](#fan-and-floppy-drive-power) |
+| Heatsinks | Pack of 20 black 10 × 10 × 10 mm aluminium heatsinks with pads. I still need to check whether I fitted any of them. | Bought | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
 | Keyboard | Black Perixx PERIBOARD-106, full-size UK layout with 105 keys and a wired USB-A connection. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 | USB input adaptor | SimonGk USB HID adaptor running RISKYKVM for the keyboard and mouse. | Fitted | [Adaptor photo](#keyboard-and-mouse) |
 | USB hub | Four-port GL850G USB 2.0 hub on the back of the RISKYKVM adaptor. | In use | [AliExpress](https://www.aliexpress.com/item/1005005391073913.html) |
 | Additional USB hub | Blue four-port GL850G hub. The sky-blue version is a spare. | Bought | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
-| Other peripherals | Mouse and joystick models. | To record | |
+| Mouse | Paicreate dual-mode wireless mouse with 2.4 GHz USB, Bluetooth 5.1 and a USB-C adaptor. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B0FZJS7T6D) · [USB adaptor](#keyboard-and-mouse) |
+| Joystick | Immortal Joystick V2 self-build kit (JL-BK-R-1-1). The stick is on the left and the buttons are on the right. The case is black with translucent red buttons and a matching ball top. | In use | [Joystick details](../parts.md#product-and-fit-references) |
 | Kickstart ROM | Kickstart 3.2.3 (47.115). | In use | |
-| Software | Amiga Game Station 3.0 (AGS), customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
+| Software | Workbench 3.1 with Amiga Game Selector (AGS) 3.0 / 3.1 beta, customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
 | RTG software | P96 for the Radeon 9250 on the Elbox Mediator. | In use | [P96 documentation](https://wiki.icomp.de/wiki/P96) · [Software purchases](../parts.md#software) |
-| System details | Workbench version, patches and PCI drivers. | To record | |
+| System details | Installed patches and PCI driver versions. | To record | |
 
 ## Mediator PCI slot layout
 
@@ -75,10 +76,10 @@ With the Blizzard 1230-IV fitted, I use four of the six slots on the Mediator 12
 | --- | --- |
 | Top | Sapphire Radeon 9250 graphics card (128 MB) |
 | Second | Empty |
-| Third | Realtek 10/100 Mbps Ethernet card |
+| Third | Edimax EN-9130TXA 10/100 Mbps PCI Ethernet card |
 | Fourth | Elbox Spider II USB 2.0 controller |
 | Fifth | Empty |
-| Bottom | TerraTec Promedia TT801-QD sound card |
+| Bottom | TerraTec Promedia TT801-QD sound card (version 1.0) |
 
 ## Rear panel and baseplate
 
@@ -93,7 +94,7 @@ I fitted the PCI/Zorro bracket on the right. The kit also came with a stiffener,
 
 ## Fan and floppy drive power
 
-SimonGk, known as [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay, supplied the boards I use to power the Tower’s fans and floppy drive. We based our [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) design on his boards.
+SimonGk, known as [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay, supplied the boards I use to power the Tower’s fans and Gotek. I have two case fans and a 40 × 40 × 20 mm Noctua fan over the Blizzard 1230-IV. We based our [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) design on his boards.
 
 <figure class="diary-photo portrait">
   <a href="../photos/diary/a1200-tower-simongk-power.webp"><img src="../photos/diary/a1200-tower-simongk-power.webp" alt="Three blue and purple power distribution boards, one showing the white connectors and two showing the solder joints" width="360" height="640" loading="lazy"></a>
@@ -120,7 +121,7 @@ I originally mounted the Gotek in the second drive bay using a 5¼-inch to 3½-i
 
 ## Keyboard and mouse
 
-I use one of SimonGk’s USB HID adaptors for both the keyboard and mouse. It runs [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM). I fitted a [four-port GL850G USB 2.0 hub](https://www.aliexpress.com/item/1005005391073913.html) to the back of the board so I could plug both devices into it.
+I use one of SimonGk’s USB HID adaptors for the Perixx keyboard and Paicreate mouse. It runs [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM). I fitted a [four-port GL850G USB 2.0 hub](https://www.aliexpress.com/item/1005005391073913.html) to the back of the board so I could plug both devices into it.
 
 <figure class="diary-photo">
   <a href="../photos/diary/a1200-tower-simongk-usb-hid.webp"><img src="../photos/diary/a1200-tower-simongk-usb-hid.webp" alt="Two SimonGk USB HID adaptors with USB sockets on the left, a long blue board above a shorter black board" width="960" loading="lazy"></a>
@@ -154,27 +155,27 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
 
 ### Blizzard 1230-IV configuration
 
-- **29 December 2026** · Recorded the PAL motherboard and Blizzard 1230-IV, originally supplied with 64 MB of RAM and the SCSI module.
+- **29 December 2026** · The Tower has a PAL A1200 Rev 2B motherboard. The Blizzard 1230-IV originally came with 64 MB of RAM and the SCSI module.
   - I fitted the EVGA SuperNOVA 550 GM after the [rear panel photo](#rear-panel-and-baseplate) was taken.
   - The 68030 and 68882 FPU both run at 50 MHz.
   - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
   - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
   - I fitted the Ratte Auto Monitor Switch for VGA in the Tower. It came in the [same kit as the wedge’s HDMI switch](a1200.md#build-diary). Both switches are working.
-  - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I bought the Spider II from AMIGAstore.eu. I use BlueSCSI Wi-Fi for my network connection.
-  - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model.
+  - The TerraTec Promedia TT801-QD (version 1.0) and Elbox Spider II USB 2.0 are both working. I bought the Spider II from AMIGAstore.eu.
+  - The third PCI slot holds an Edimax EN-9130TXA (52-0000178-00). My original notes describe the chipset as a Realtek 8139D. Wired Ethernet works, although I usually connect over Wi-Fi through the BlueSCSI v2.
   - I painted arymanx’s rear panel and baseplate satin black and fitted them with the PCI/Zorro bracket. The blue ATX/SFX adaptor is fitted but unused.
-  - Jon converted the Gotek connections to pin headers. The custom front panel and LCD1602 display are working with the case wiring.
-  - I use a GL850G hub on the back of arymanx’s RISKYKVM board for both the keyboard and mouse.
+  - I use the Gotek without a separate physical floppy drive. Jon converted its connections to pin headers. The custom front panel and LCD1602 display are working with the case wiring.
+  - I use the Perixx keyboard and Paicreate mouse through the GL850G hub on arymanx’s RISKYKVM board. My Immortal Joystick V2 has the stick on the left and translucent red buttons on the right.
   - I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
-  - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
+  - I use both StarTech CompactFlash readers with their 45 cm IDE cables.
   - The [Tower parts register](../parts.md#a1200-tower-purchases) lists the additional Ultra ATA cables, USB leads and both grey LCD1602 displays. I use one display on the Gotek.
-  - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
-  - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
+  - I boot from the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I use CompactFlash as needed.
+  - I run Kickstart 3.2.3 (47.115) and Workbench 3.1 with Amiga Game Selector 3.0 / 3.1 beta. I adapted this setup for my [A4000D](a4000d.md), which also uses a Mediator.
   - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare and the [two buffered adaptors](../parts.md#previous-purchases-and-fallback-parts) went to Jon with the TF1260.
-  - I bought the StarTech card for its rear bracket to mount the Ratte switch. The optical drive audio lead is for this Tower.
-  - I use P96 for the Radeon 9250. One of my four iComp clock modules is for this Tower.
-  - I bought a separate Gayle adaptor for the Tower.
-  - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive.
+  - I mounted the Ratte switch on the StarTech serial card’s rear bracket and used one 30 cm VGA extension as a loop cable.
+  - I use P96 for the Radeon 9250.
+  - I fitted an iComp RTC module and a separate Alinea Gayle adaptor. Nothing is connected to the Gayle adaptor.
+  - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive. I bought a separate audio lead for it.
   - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
   - I use the 40 cm Blizzard SCSI Kit cable for the external BlueSCSI v2. I also fitted the A1200 motherboard insulation in the Tower.
 
