@@ -24,7 +24,7 @@ Some boards belong to one machine. Others have more than one build on the bench.
 | Elbox eFlash 4000 | [A4000D](builds/a4000d.md) | This 2 MB Zorro III card can load libraries and ROM updates from flash memory at startup. | [Elbox specifications](https://www.elbox.com/products/eflash_4000.html) · [AMIGAstore.eu](https://amigastore.eu/953-eflash-4000-2mb.html) |
 | A7 SIMMs | [A4000D](builds/a4000d.md) | I built these 72-pin SIMMs using chips from [Hyundai donor SIMMs](https://www.ebay.co.uk/itm/287615083199). Four modules provide 16 MB of Fast RAM and a fifth provides 2 MB of usable Chip RAM. | [Board](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Test](https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) |
 | A500 Chip RAM and clock | [A500](builds/a500.md) | The ACE2b supplies 2 MB of Chip RAM. I use only the RTC socket on the A2048 trapdoor board. | [ACE2b](https://shop.icomp.de/index.php/en/shop/product/ace2.html) · [A2048](https://shop.icomp.de/index.php/en/shop/product/a2048.html) · [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
-| A600 trapdoor expansion | [A600](builds/a600.md) | I bought an A604n and a real-time clock module. The expansion is still to be fitted. | [A604n](https://shop.icomp.de/index.php/en/shop/product/a604n.html) · [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
+| A600 trapdoor expansion | [A600](builds/a600.md) | I fitted the A604n and its real-time clock module. The expansion brings the A600 to 2 MB of Chip RAM. | [A604n](https://shop.icomp.de/index.php/en/shop/product/a604n.html) · [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 
 ## Networking, storage and drives
 
@@ -51,7 +51,8 @@ Some boards belong to one machine. Others have more than one build on the bench.
 | FrameThrower 600 | [A600](builds/a600.md) | FT600 HDMI passthrough for PiStorm 600 or PiStorm16. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | I ordered the OCS/ECS version for native Amiga video. | [iComp shop](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Manual](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Indivision AGA MK3 (A4000D) | [A4000D](builds/a4000d.md) | Converts the Amiga’s native AGA video for a monitor with a VGA or digital input. | [iComp guide](https://wiki.icomp.de/wiki/Indivision_AGA_MK3) · [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
-| Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | I use the A1200 and A4000T version for native Amiga video in the Tower. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
+| Indivision AGA MK3 (wedge) | [A1200](builds/a1200.md) | A1200/A4000T model for the keyboard-style A1200. The Tower has a separate unit. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Indivision-AGA-MK3-flickerfixer-for-AGA-Amigas::1357.html) |
+| Indivision AGA MK3 (Tower) | [A1200 Tower](builds/a1200-tower.md) | I use the A1200 and A4000T version for native Amiga video in the Tower. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Lets the Indivision and an RTG graphics card share one monitor. The dual VGA bracket is for the RetroZen case. | [highpuff on AmiBay](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) · [Dual VGA bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/ratte-auto-monitor-switch-bracket) |
 | Ratte switch bracket | [A1200 Tower](builds/a1200-tower.md) | I bought a StarTech two-port serial card for its rear bracket. I designed a separate 3D-printed bracket for the A4000D. | [Donor card](https://www.ebay.co.uk/itm/287175120866) |
 | Sapphire Radeon 9250 PCI | [A4000D](builds/a4000d.md) | This 128 MB PCI card is fitted to the Mediator for RTG graphics. | [eBay listing](https://www.ebay.co.uk/itm/188912040996) |
@@ -72,6 +73,6 @@ I chose [12 × 4 mm black rubber feet](https://www.ebay.co.uk/itm/394861449648?v
 
 [Enclosure design reference](https://www.cgtrader.com/3d-print-models/gadgets/pc-laptop/amiga-4000-keyboard-3d-printed-enclosure) · [Video I followed](https://www.youtube.com/watch?v=57I-TQW23pg)
 
-**Checkmate keyboard.** A separate black Checkmate case, an A500/+ keyboard, black keycaps and a Keyrah V3. I keep this assembly separate from the printed A4000 case. [Checkmate](https://www.checkmate1500plus.com/)
+**Checkmate keyboard.** A separate black Checkmate case, an A500/+ keyboard, black keycaps and a [Keyrah V3 USB keyboard and joystick interface](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Keyrah-V3-USB-Keyboard-Joystick-Interface::1311.html). I keep this assembly separate from the printed A4000 case. [Checkmate](https://www.checkmate1500plus.com/)
 
 [All printed parts](https://github.com/HoodPaul/amiga-3d-prints) · [Parts and suppliers](parts.md)
