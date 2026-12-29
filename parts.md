@@ -91,7 +91,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | ACE2b | [A500](builds/a500.md) | Provides all 2 MB of Chip RAM in the A500. | [iComp](https://shop.icomp.de/index.php/en/shop/product/ace2.html) |
 | A512 | [A500](builds/a500.md) | Fitted in the trapdoor as the carrier for the iComp real-time clock module. The ACE2b supplies the 2 MB of Chip RAM. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Ram-storage-media/A512-KB-memory-expansion-for-A500::816.html) |
 | PiStorm | [A500](builds/a500.md) | I fitted the accelerator and the A500/A500+ relocator. The original kit listing included a printed guide, a Pi 3 Model A+ and a 64 GB SD card with AmigaOS 3.2.3, applications and games. | [AMIGAstore.eu](https://amigastore.eu/853-pistorm.html) |
-| Raspberry Pi and SD card | [A500](builds/a500.md) | I boot from the PiStorm with my own Raspberry Pi 3 Model A+ and a 128 GB SD card containing a 64 GB image. | Personal stock |
+| Raspberry Pi and SD card | [A500](builds/a500.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM. I boot from a 128 GB SD card with a 64 GB image. | Personal stock |
 | RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | I donated the kit to Jon. It came with a Pi Zero W, a configured SD card and a Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip fitted to the Revision 6 board. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
 | Gary and Paula | [A500](builds/a500.md) | Bought together for the A500. I still need to check whether I fitted this pair. | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
@@ -104,7 +104,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | A600 dust cover | [A600](builds/a600.md) | Received and paired with the matching mouse mat. | [AmigaKit KEYCVRAM6](https://www.amigakit.com/a600-dust-cover-amiga-p-692.html) |
 | A600 mouse mat | [A600](builds/a600.md) | A600 logo mouse mat to go with the dust cover. | [AmigaKit MSEMATA60](https://www.amigakit.com/a600-logo-branded-mouse-p-727.html) |
 | PiStorm 600 | [A600](builds/a600.md) | PiStorm 600 accelerator with a downloadable guide. I use it for booting and Wi-Fi. | [AMIGAstore.eu](https://amigastore.eu/951-pistorm-600.html) |
-| Raspberry Pi and SD card | [A600](builds/a600.md) | Raspberry Pi 3 Model A+ and a 128 GB SD card with a 64 GB image for the PiStorm 600. | Personal stock |
+| Raspberry Pi and SD card | [A600](builds/a600.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM. I boot from a 128 GB SD card with a 64 GB image on the PiStorm 600. | Personal stock |
 | A604n | [A600](builds/a600.md) | Fitted in the A600 trapdoor. It adds 1 MB of Chip RAM and carries the RTC module. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a604n.html) |
 | FrameThrower 600 | [A600](builds/a600.md) | The Retro Ready FT600 passes native Amiga video through to HDMI on my PiStorm 600. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Mitsumi keyboard | [A600](builds/a600.md) | My Mitsumi A600 keyboard works with the black UK keycaps. | [eBay listing](https://www.ebay.co.uk/itm/800323963653) |
