@@ -32,6 +32,8 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Optical drive adaptor | Chenyang CY-SA-101 bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | Bought | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
 | Floppy drive | Samsung SFD-321B 3½-inch drive in the middle bay. | Caddy reference | [Drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx) |
 | Floppy emulator | Lower bay for a Gotek with FlashFloppy, display and rotary encoder, or a second floppy drive. | Planned | [FlashFloppy](https://github.com/keirf/flashfloppy) |
+| Floppy ribbon cable | AmigaKit CABFDD260, 60 cm, for two drives. | Allocated | [AmigaKit](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
+| Floppy power cable | One two-way power lead for the drive bays. | Allocated | [Power leads](../parts.md#project-components) |
 | Floppy adaptor | HDDLW Rev 1 high-density adaptor. Drive compatibility still to check. | Parts ready | [HDDLW](https://github.com/schlae/amiga-hddlw) |
 | Cooling and power | Retain the front fans. A printed bar carries the distribution PCB across two unused mounting points 126 mm apart. | Mount designed | [PCB](https://github.com/HoodPaul/amiga-power-distribution) · [Bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) |
 | Keyboard | Shared black 3D-printed keyboard with a Mitsumi A500/A500+ mechanism, green LED and ZonKEY 6570 controller. | Working on the A4000D | [Mitsumi keyboard](https://www.ebay.co.uk/itm/800075330488) · [Keyboard cases](../projects.md#keyboard-cases) |
@@ -56,6 +58,7 @@ The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/mai
   - I bought a CY-SA-101 converter for the slimline SATA optical drive in the top bay.
   - I have an RGB2HDMI DX as a fallback for our Rev 8 board. I’m still choosing between the Buddha and RIPPLE IDE controllers.
   - iComp shipped the OCS/ECS version of the Indivision ECS V4.
+  - I set aside a 60 cm dual-drive ribbon cable and a separate two-way floppy power lead for this build.
 
 ## Still to check
 

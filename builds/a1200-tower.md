@@ -23,8 +23,9 @@ The entries marked **Bought** still need checking against the installed hardware
 | Chip RAM | 2 MB. | Fitted | |
 | Real-time clock | One Individual Computers RTC module for the A1200 Tower. | Allocated | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 | Gayle adaptor | Alinea adaptor bought separately for the Tower. The [A1200 wedge](a1200.md) has its own adaptor with the clockport expander. | Bought | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
-| Expansion | Elbox Mediator PCI 1200 TX+ in the build notes. Verify the exact board marking and list each fitted card by slot. | Mediator fitted | [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| Expansion | Elbox Mediator PCI 1200, sold as the six-slot TX Black. I still need to check the board revision and PCI slot order. | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
+| PCMCIA adaptor | KA37 right-angle adaptor for the PCMCIA slot. | Fitted | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | Monitor switch bracket | Rear bracket from a StarTech two-port RS-232 PCI card for the Ratte Auto Monitor Switch. | Bought | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
@@ -37,7 +38,8 @@ The entries marked **Bought** still need checking against the installed hardware
 | CompactFlash readers | 2 × StarTech 35BAYCF2IDE single-slot CompactFlash-to-IDE readers for 3½-inch drive bays. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
-| Storage configuration | IDE controller and boot settings. | To record | |
+| Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. | Removed | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
+| Storage configuration | Current IDE controller and boot settings. | To record | |
 | Optical drive | My original layout had a CD-RW drive in the top 5¼-inch bay. | Current drive to check | |
 | Optical drive audio cable | Internal lead from the CD-ROM drive to the sound card, supplied with four drive screws. | Bought | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Physical floppy drive | Drive model and fitment to check. | To record | |
@@ -98,5 +100,7 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - I bought the StarTech card for its rear bracket to mount the Ratte switch. The optical drive audio lead is for this Tower.
   - I use P96 for the Radeon 9250. One of my four iComp clock modules is for this Tower.
   - I bought a separate Gayle adaptor for the Tower.
+  - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I removed the FastATA MK-V because this setup was unstable.
+  - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)

@@ -37,7 +37,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | SCSI ribbon cable | [A4000D](builds/a4000d.md) | 50-pin (2 × 25) IDC cable for the BlueSCSI, approximately 50 cm long. | [AliExpress](https://www.aliexpress.com/item/1005006442097525.html) |
 | CompactFlash-to-IDE adaptor | [A4000D](builds/a4000d.md) | Double-sided adaptor with a 40-pin female IDE connector. I use it with a 64 GB SanDisk Extreme PRO CompactFlash card. | [AliExpress adaptor](https://www.aliexpress.com/item/1005004672188280.html) |
 | Pioneer DVR-112D BK | [A4000D](builds/a4000d.md) | Black ATAPI DVD writer connected to the IDE port on the Zorro LAN IDE CP. | [eBay listing](https://www.ebay.co.uk/itm/358402770731) |
-| Dual floppy ribbon cable | [A4000D](builds/a4000d.md) | 60 cm AmigaKit cable for two drives, sold for the A2000 and A4000. | [eBay listing](https://www.ebay.co.uk/itm/167023018821) |
+| Dual floppy ribbon cable | [A4000D](builds/a4000d.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable. I bought this one on eBay. | [eBay listing](https://www.ebay.co.uk/itm/167023018821) |
 | TEAC FD-235HF | [A4000D](builds/a4000d.md) | Black 3½-inch floppy drive fitted in preparation for the HDDLW modification. The adaptor awaits assembly. | [eBay listing](https://www.ebay.co.uk/itm/227565170610) |
 | Gotek FlashFloppy PLUS | [A4000D](builds/a4000d.md) | Black floppy emulator with an OLED display, rotary control and AT32F435 microcontroller. Fitted and working alongside the TEAC FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
 | TEAC FD-235HG | [A4000D](builds/a4000d.md) | Earlier floppy drive, since replaced by the FD-235HF. | [eBay listing](https://www.ebay.co.uk/itm/318519649765) |
@@ -59,6 +59,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Individual Computers Buddha | [A2000 EATX](builds/a2000-eatx.md) | Zorro IDE controller. I’m choosing between this card and the RIPPLE IDE for the A2000 EATX. | [eBay listing](https://www.ebay.co.uk/itm/920070933371) |
 | RIPPLE IDE | [A2000 EATX](builds/a2000-eatx.md) | Alternative to the Buddha. I ordered the RIPPLE IDE from RetroZen. | [RetroZen board](https://retrozen.pl/en_US/p/RIPPLE-IDE-GOLD-CONTROLLER/678) |
 | Chenyang CY-SA-101 | [A2000 EATX](builds/a2000-eatx.md) | Bidirectional IDE (PATA) to SATA converter for the slimline CD/DVD drive. | [Amazon UK](https://www.amazon.co.uk/dp/B07MC2TMR4) |
+| Dual floppy ribbon cable | [A2000 EATX](builds/a2000-eatx.md) | 60 cm AmigaKit CABFDD260 dual-drive data cable for the EATX build. | [AmigaKit](https://www.amigakit.com/a2000-a4000-dual-floppy-drive-cable-60cm-length-p-647.html) |
 | PS/2 keyboard adaptor | [A2000 EATX](builds/a2000-eatx.md) | Listed for the Amiga 1500. I expect to use the shared A4000D keyboard and DIN adaptor instead. | [eBay listing](https://www.ebay.co.uk/itm/146384808545) |
 
 ## A500 and A600 purchases
@@ -75,6 +76,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
 | Gary and Paula | [A500](builds/a500.md) | Pair of custom chips bought together for the A500. | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
 | Large external Gotek | [A500](builds/a500.md) | Black FlashFloppy PLUS with OLED display and rotary control. I bought the internal A4000D Gotek from the same listing. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
+| External Gotek interface cables | [A500](builds/a500.md) · [A1200](builds/a1200.md) | Two cables, one for the A500’s FlashFloppy PLUS and one for the smaller Gotek on the A1200 wedge. | [Sordan](https://sordan.ie/product/622/interface-cable-adapter---gotek-external-fdd-amiga-500-600-1200/) |
 | Kickstart 3.2.3 ROMs | [A500](builds/a500.md) · [A600](builds/a600.md) | I bought one standard ROM for the A500 and one for the A600, both without the TF boot modification. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
 | Lower case and trapdoor | [A600](builds/a600.md) | Bought for the A600 shielding. | [eBay listing](https://www.ebay.co.uk/itm/236893897206) |
 | PiStorm 600 | [A600](builds/a600.md) | Board with a downloadable guide. No Raspberry Pi or preconfigured SD card included. | [AMIGAstore.eu](https://amigastore.eu/951-pistorm-600.html) |
@@ -113,6 +115,8 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Fan and floppy drive power boards | [A1200 Tower](builds/a1200-tower.md) | I fitted arymanx’s boards in the Tower. They were the basis for our own power distribution design. | [arymanx](https://www.amibay.com/members/arymanx.15647/) |
 | Phase 5 Blizzard 1230-IV | [A1200 Tower](builds/a1200-tower.md) | I bought the 50 MHz 68030 accelerator with 64 MB of RAM and the SCSI module. A 50 MHz 68882 FPU is fitted. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Keystron 128 MB SIMMs | [A1200 Tower](builds/a1200-tower.md) | Matching pair of 128 MB low-profile 72-pin SIMMs rated at 50 ns. The Blizzard 1230-IV and its SCSI module each carry one SIMM, giving 256 MB of Fast RAM. | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
+| Elbox Mediator PCI 1200 TX Black | [A1200 Tower](builds/a1200-tower.md) | Six-slot PCI busboard fitted in the Tower. I still need to check the revision printed on the board. | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) |
+| KA37 PCMCIA adaptor | [A1200 Tower](builds/a1200-tower.md) | 90° adaptor fitted to the Tower’s PCMCIA slot. | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | PCI/Zorro bracket | [A1200 Tower](builds/a1200-tower.md) | Fitted to the custom rear panel. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Indivision AGA MK3 (Tower) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Ratte switch rear bracket | [A1200 Tower](builds/a1200-tower.md) | The rear bracket from a StarTech two-port RS-232 PCI card is for the Ratte Auto Monitor Switch. | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
@@ -121,6 +125,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Elbox Spider II | [A1200 Tower](builds/a1200-tower.md) | USB 2.0 PCI controller for the Mediator. Fitted and working in the Tower. | [AMIGAstore.eu](https://amigastore.eu/en/418-spiderii-usb-20-hi-speed-card-for-mediator-pci.html) |
 | BlueSCSI v2 external | [A1200 Tower](builds/a1200-tower.md) | 25-pin (DB25) model connected to the Blizzard 1230-IV’s SCSI module. I use it for storage and Wi-Fi. | [Amiga68k](https://amiga68k.com/product/bluescsi-v2-external-db25/) |
 | SanDisk 128 GB microSD | [A1200 Tower](builds/a1200-tower.md) | I used a card I already had for the external BlueSCSI v2. | Personal stock |
+| Elbox FastATA 1200 MK-V CF/SATA | [A1200 Tower](builds/a1200-tower.md) | I removed this IDE controller after stability problems in my Tower. | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
@@ -147,6 +152,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | A2048 | A500+ | I bought this expansion for an A500+ and later donated it to Jon. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a2048.html) |
+| Dual floppy power leads | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | One two-way power lead for each build. I bought one from Amiga-Shop.net and one from AmigaKit (CABPWRFSP). I haven’t checked which machine has the AmigaKit lead. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/2-fold-disk-drive-power-cable::1206.html) · [AmigaKit](https://www.amigakit.com/floppy-splitter-power-cable-p-1030.html) |
 | Real-time clock modules | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Four iComp RTC modules, one for each machine. The A500 clock is on the A512 and the A600 clock is on the A604n. | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 | Xilinx XC95144XL-10TQG144C | N2630 and A4092 | Parts bought for the two board projects. | [AliExpress listing](https://www.aliexpress.com/item/1005004587390118.html) |
 | Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | Parts sourced in separate batches. | [AliExpress listing 1](https://www.aliexpress.com/item/1005012853690643.html) · [Listing 2](https://www.aliexpress.com/item/1005013212844422.html) |
@@ -193,8 +199,15 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | TerraTec TerraTValue LR102 | Spare | PCI TV tuner card with S-Video input. | [eBay listing](https://www.ebay.co.uk/itm/287138959479) |
 | Realtek RTL8029AS | Backup | 10 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/157734746430) |
 | 9130TX | Spare | 10/100 Mbps PCI Ethernet card. | [eBay listing](https://www.ebay.co.uk/itm/187419793309) |
+| AmiKey1200 | Spare | USB HID keyboard interface for the A1200. The [A1200 Tower](builds/a1200-tower.md) uses a RISKYKVM adaptor. | [Sordan](https://sordan.ie/product/1504/amikey1200-amiga-1200-usb-hid-keyboard-compact-interface-adapter/) |
+| Black Tank Mouse | Spare | Wireless USB and Bluetooth 5.0 model without a scroll wheel. | [Sordan (original link now redirects)](https://sordan.ie/product/1599/tank-mouse-black-usb-wireless-bluetooth-50-amiga-pc-no-scroll/) |
+| Mitsumi keycap springs | Spare | Pack of 100 replacement keyboard springs. | [Sordan](https://sordan.ie/product/1587/100x-mitsumi-keyboard-keycaps-springs---amiga-500-600-1200-4000/) |
+| DiagROM v2.0 | Spare | Diagnostic ROM pair (HI and LO) for the A1200, A3000 and A4000. | [Sordan](https://sordan.ie/product/647/diagrom-v20-stable-diagnostic-rom-for-amiga-1200-3000-4000/) |
 | PCMCIA Wi-Fi card | Spare | Originally bought for the [A1200 Tower](builds/a1200-tower.md). My purchase record identifies it as a Fujitsu card. | [eBay listing](https://www.ebay.co.uk/itm/165579814502) |
 | Samsung SFD-321B | Spare | 1.44 MB high-density floppy drive. | [eBay listing](https://www.ebay.co.uk/itm/407186111545) |
+| 44-pin IDE ribbon cable | Likely unused | 5 cm female-to-female cable for a 2½-inch IDE device. | [Sordan](https://sordan.ie/product/130/44-pin-25-inch-ide-hard-drive-tape-cable-female-to-female/) |
+| FDD and Molex power cable | Spare | Three female floppy power connectors and one female Molex connector. | [Sordan](https://sordan.ie/product/595/power-cable-3x-female-fdd--1x-female-molex-amiga-600-1200/) |
+| A600 LED board | Spare | Replacement board with three LEDs and a power cable connector for the A600. | [Sordan](https://sordan.ie/product/588/amiga-600-3x-led-replacement-with-power-cable-connector/) |
 | Fan power adaptors | Spare, unused | 2 × Alinea fan power adaptors with a 5 V or 12 V jumper setting. I ordered them without the optional splitter leads. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/Fan-power-adapter::1315.html) |
 | CompactFlash-to-IDE adaptor | Spare | 40-pin male IDE connector with a PCI slot bracket. | [eBay listing](https://www.ebay.co.uk/itm/364016036247) |
 
@@ -202,7 +215,6 @@ On the website you can filter by machine, component, supplier or marketplace ite
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| Dual floppy power cable | Unassigned | One two-way floppy drive power lead, bought separately from the fan adaptors. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/2-fold-disk-drive-power-cable::1206.html) |
 | PiStorm32 Lite | A1200 model | I bought the accelerator without a Raspberry Pi or preconfigured SD card. | [AMIGAstore.eu](https://amigastore.eu/937-pistorm32-lite-amiga-1200.html) |
 | A1200 LED board | A1200 model | Black Rev 1.1 board, Type 2 (16 mm), for Rev E and A1200.NET cases. | [AMIGAstore.eu](https://amigastore.eu/en/705-amiga-1200-led-board.html) |
 | 40-pin IDE terminators | Unassigned | 3 × 40-pin IDE terminators. | [AMIGAstore.eu](https://amigastore.eu/en/716-amiga-ide-terminator-40-pins.html) |
