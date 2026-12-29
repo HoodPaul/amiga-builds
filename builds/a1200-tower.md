@@ -22,6 +22,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
 | Real-time clock | One Individual Computers RTC module for the A1200 Tower. | Allocated | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
+| Gayle adaptor | Alinea adaptor bought separately for the Tower. The [A1200 wedge](a1200.md) has its own adaptor with the clockport expander. | Bought | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
 | Expansion | Elbox Mediator PCI 1200 TX+ in the build notes. Verify the exact board marking and list each fitted card by slot. | Mediator fitted | [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
@@ -96,5 +97,6 @@ I considered using separate boards for the keyboard and mouse. I’ve kept a sec
   - I’ve kept the modified Kickstart ROM set, 32 GB CompactFlash card and two buffered adaptors in the [parts list for both A1200s](../parts.md#a1200-parts-to-match) until I check which items went into each machine.
   - I bought the StarTech card for its rear bracket to mount the Ratte switch. The optical drive audio lead is for this Tower.
   - I use P96 for the Radeon 9250. One of my four iComp clock modules is for this Tower.
+  - I bought a separate Gayle adaptor for the Tower.
 
 [Shared projects](../projects.md) · [Parts and suppliers](../parts.md)
