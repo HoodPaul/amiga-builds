@@ -5,7 +5,7 @@
 
 On the website you can filter by machine, component, supplier or marketplace item number. I’ve kept the original purchase links, even where a listing has ended. The [reference links](#product-and-fit-references) identify products and designs without confirming the supplier.
 
-[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Unassigned parts](#unassigned-parts)
+[A4000D](#a4000d-purchases) · [A2000 EATX](#a2000-eatx-purchases) · [A500 and A600](#a500-and-a600-purchases) · [A1200](#a1200-purchases) · [A1200 Tower](#a1200-tower-purchases) · [A1200 parts to match](#a1200-parts-to-match) · [Project components](#project-components) · [Software](#software) · [Donor and test RAM](#donor-and-test-memory) · [Keyboard parts](#keyboard-parts) · [Spares](#spares-and-backups) · [Unassigned parts](#unassigned-parts)
 
 <a id="bought-or-supplied"></a>
 
@@ -16,6 +16,8 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and PSU bought together. RetroZen specifies 250 W. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
 | Amiga 4000 Replica Project Board Rev 2B | [A4000D](builds/a4000d.md) | I bought two boards. I have yet to confirm whether the A4000D uses one of these or one of Jon’s JLCPCB boards. | [AMIGAstore.eu](https://amigastore.eu/en/903-amiga-4000-replica-proyect-board-rev-2b.html) |
 | Acill A4000 Rev B motherboard | [A4000D](builds/a4000d.md) | Jon had boards made by JLCPCB from the updated Acill Gerbers. These are the other possible source of the fitted motherboard. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
+| DB23 male connector | [A4000D](builds/a4000d.md) | One 23-pin male connector from Individual Computers. | [iComp male drawing](https://wiki.icomp.de/wiki/DB23_connector#DB23-male_connector) |
+| DB23 female connector | [A4000D](builds/a4000d.md) | One 23-pin female connector from Individual Computers. | [iComp female drawing](https://wiki.icomp.de/wiki/DB23_connector#DB23-female_connector) |
 | BFG9060 accelerator PCB | [A4000D](builds/a4000d.md) | PCBWay made the bare board. The assembled accelerator has 128 MB of Fast RAM. | [PCBWay](https://www.pcbway.com/) · [BFG9060 design](https://gitlab.com/MHeinrichs/a4000-tk) |
 | Motorola MC68060RC50 | [A4000D](builds/a4000d.md) | Revision 6 CPU for the BFG9060, mask 71E41J, rated at 50 MHz. | [Amiga68k](https://amiga68k.com/product/mc68060rc50-cpu-revision-6-mask-71e41j/) |
 | 68060 heatsink | [A4000D](builds/a4000d.md) | Black passive aluminium heatsink, 50 × 50 × 15 mm. A separate fan sits on my 3D-printed bracket. | [AliExpress](https://www.aliexpress.com/item/1005009131954149.html) |
@@ -24,7 +26,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Emerson PrPMC8005E-1259 | [A4000D](builds/a4000d.md) | 450 MHz MPC7410 PowerPC G4 module with 128 MB of RAM for the PMC-to-PCI carrier project. | [eBay listing](https://www.ebay.co.uk/itm/184255849620) |
 | Mediator PCI 4000Di 3V MK-IV Black | [A4000D](builds/a4000d.md) | Bought directly from Elbox. The kit includes the A4000Di 3V daughterboard and the MK-IV Core Logic card. | [Elbox store](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
 | Elbox eFlash 4000 2 MB | [A4000D](builds/a4000d.md) | Bought from AMIGAstore.eu with the software download option. | [AMIGAstore.eu](https://amigastore.eu/953-eflash-4000-2mb.html) |
-| Indivision AGA MK3 | [A4000D](builds/a4000d.md) | Bought the A4000D/CD32 version directly from Individual Computers. | [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
+| Indivision AGA MK3 | [A4000D](builds/a4000d.md) | I bought the A4000D/CD32 version directly from Individual Computers. It is fitted and working. | [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
 | Ratte Auto Monitor Switch | [A4000D](builds/a4000d.md) | Bought from highpuff on AmiBay. | [Seller’s listing](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
 | Sapphire Radeon 9250 PCI | [A4000D](builds/a4000d.md) | Bought the 128 MB card on eBay for the Mediator. | [eBay listing](https://www.ebay.co.uk/itm/188912040996) |
 | TerraTec SoundSystem 512i Digital | [A4000D](builds/a4000d.md) | Bought on eBay. The seller’s photo shows the board marking `TT801-QD Vers. 1.0`. | [eBay listing](https://www.ebay.co.uk/itm/376752905839) · [Model reference](https://www.dosdays.co.uk/topics/Manufacturers/terratec/512i_digital.php) |
@@ -49,7 +51,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Corsair SF450 | [A2000 EATX](builds/a2000-eatx.md) | 450 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |
 | Peripheral power cable | [A2000 EATX](builds/a2000-eatx.md) | Four-pin lead listed for the Corsair CX750M. Compatibility with the SF450 is unconfirmed. | [eBay listing](https://www.ebay.co.uk/itm/177307759076) |
-| Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
+| Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Individual Computers shipped the OCS/ECS version for my A2000 EATX. | [iComp listing](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | RGB2HDMI DX | [A2000 EATX](builds/a2000-eatx.md) | Backup video adaptor in case our Rev 8 RGBtoHDMI board is not ready for the build. | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
 | Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
 | GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
@@ -64,6 +66,8 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | --- | --- | --- | --- |
 | Bouncing Ball case badge | [A600](builds/a600.md) · [A1200](builds/a1200.md) | Colour logo sticker for the A600 and the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/386320274653) |
 | A500 insulation | [A500](builds/a500.md) | Insulating sheets for the A500 and A500+. | [AMIGAstore.eu](https://amigastore.eu/en/684-insulation-layers-for-amiga.html) |
+| ACE2b | [A500](builds/a500.md) | Provides all 2 MB of Chip RAM in the A500. | [iComp](https://shop.icomp.de/index.php/en/shop/product/ace2.html) |
+| A2048 | [A500](builds/a500.md) | I use the trapdoor board only to carry the real-time clock module. Its RAM is not in use. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a2048.html) |
 | PiStorm | [A500](builds/a500.md) | Raspberry Pi 3 Model A+, A500/A500+ relocator, printed guide and 64 GB SD card with AmigaOS 3.2.3, applications and games. | [AMIGAstore.eu](https://amigastore.eu/853-pistorm.html) |
 | RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | Supplied with a Pi Zero W, configured SD card and Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
@@ -72,6 +76,7 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Kickstart 3.2.3 ROMs | [A500](builds/a500.md) · [A600](builds/a600.md) | I bought one standard ROM for the A500 and one for the A600, both without the TF boot modification. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
 | Lower case and trapdoor | [A600](builds/a600.md) | Bought for the A600 shielding. | [eBay listing](https://www.ebay.co.uk/itm/236893897206) |
 | PiStorm 600 | [A600](builds/a600.md) | Board with a downloadable guide. No Raspberry Pi or preconfigured SD card included. | [AMIGAstore.eu](https://amigastore.eu/951-pistorm-600.html) |
+| A604n | [A600](builds/a600.md) | 1 MB Chip RAM expansion for the A600 trapdoor. Bought and awaiting installation. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a604n.html) |
 | FrameThrower 600 | [A600](builds/a600.md) | FT600 HDMI passthrough for PiStorm 600 or PiStorm16. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Mitsumi keyboard | [A600](builds/a600.md) | A600 keyboard. | [eBay listing](https://www.ebay.co.uk/itm/800323963653) |
 | Keyboard membrane | [A600](builds/a600.md) | Rigid replacement membrane for the green Mitsumi type. | [eBay listing](https://www.ebay.co.uk/itm/298384558174) |
@@ -132,8 +137,16 @@ On the website you can filter by machine, component, supplier or marketplace ite
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
+| Real-time clock modules | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Four iComp RTC modules, one for each machine. The A500 uses the socket on the A2048. The A600 module is set aside for its A604n. | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 | Xilinx XC95144XL-10TQG144C | N2630 and A4092 | Parts bought for the two board projects. | [AliExpress listing](https://www.aliexpress.com/item/1005004587390118.html) |
 | Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | Parts sourced in separate batches. | [AliExpress listing 1](https://www.aliexpress.com/item/1005012853690643.html) · [Listing 2](https://www.aliexpress.com/item/1005013212844422.html) |
+
+## Software
+
+| Software | Machine | Use | Public links |
+| --- | --- | --- | --- |
+| P96 RTG software | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use P96 with the Radeon 9250 on both Mediator systems. | [iComp shop](https://shop.icomp.de/index.php/en/shop/product/p96-rtg-software-not-logged-in.html) · [P96 documentation](https://wiki.icomp.de/wiki/P96) |
+| AmiTCP install disk (ADF) | Unassigned | Amiga disk image of the AmiTCP networking installer. | [iComp shop](https://shop.icomp.de/index.php/en/shop/product/amitcp-install-disk-adf-not-logged-in.html) · [AmiTCP documentation](https://wiki.icomp.de/wiki/AmiTCP) |
 
 ## Donor and test memory
 

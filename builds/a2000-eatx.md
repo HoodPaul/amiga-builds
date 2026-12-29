@@ -21,7 +21,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Custom chips | A500+ donor parts and separately sourced chips including Gary, Paula, two CIAs and Denise. Final Denise revision to check. | Sourcing | Donor hardware |
 | Bus controller | Bluster Rev C replacement for the A2000 Buster. | Parts ready | [Bluster](https://github.com/LIV2/Bluster) |
 | Expansion | Zorro slots and ISA connectors. The ISA section is included in the parts list. | Planned | [EATX project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
-| Native video | Indivision ECS V4. | Ordered | [iComp shop](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Manual](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
+| Native video | Indivision ECS V4 for OCS/ECS computers. | Shipped | [iComp shop](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Manual](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | HDMI option | RGBtoHDMI with Raspberry Pi Zero. Our Rev 8 design adds a separate Paula audio output for AmiGUS. | Rev 8 untested | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) |
 | Backup HDMI adaptor | RGB2HDMI DX for the A2000 in case our Rev 8 board isn’t ready in time. | Fallback | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
 | RTG graphics | GBAPII++ with Cirrus Logic CL-GD5434. | Bought on AmiBay | [Project](https://gitlab.com/MHeinrichs/A500-GraKa) |
@@ -55,6 +55,7 @@ The [two-piece drive caddy](https://github.com/HoodPaul/amiga-3d-prints/tree/mai
 - **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
   - I bought a CY-SA-101 converter for the slimline SATA optical drive in the top bay.
   - I have an RGB2HDMI DX as a fallback for our Rev 8 board. I’m still choosing between the Buddha and RIPPLE IDE controllers.
+  - iComp shipped the OCS/ECS version of the Indivision ECS V4.
 
 ## Still to check
 
