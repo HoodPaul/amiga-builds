@@ -57,7 +57,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Floppy emulator | Gotek with a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
 | Cooling | Pack of 20 black 10 × 10 × 10 mm aluminium heatsinks with pads. Fan details still to record. | Bought | [AliExpress](https://www.aliexpress.com/item/1005004935354385.html) |
 | Keyboard | Black Perixx PERIBOARD-106, full-size UK layout with 105 keys and a wired USB-A connection. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
-| USB input adaptor | One RISKYKVM adaptor for the keyboard and mouse. | Fitted | [USB input](#keyboard-and-mouse) |
+| USB input adaptor | SimonGk USB HID adaptor running RISKYKVM for the keyboard and mouse. | Fitted | [Adaptor photo](#keyboard-and-mouse) |
 | USB hub | Four-port GL850G USB 2.0 hub on the back of the RISKYKVM adaptor. | In use | [AliExpress](https://www.aliexpress.com/item/1005005391073913.html) |
 | Additional USB hub | Blue four-port GL850G hub. The sky-blue version is a spare. | Bought | [AliExpress](https://www.aliexpress.com/item/1005003614172238.html) |
 | Other peripherals | Mouse and joystick models. | To record | |
@@ -114,9 +114,14 @@ I originally mounted the Gotek in the second drive bay using a 5¼-inch to 3½-i
 
 ## Keyboard and mouse
 
-My keyboard and mouse share a [four-port GL850G USB 2.0 hub](https://www.aliexpress.com/item/1005005391073913.html) fitted to the back of a single adaptor board from [arymanx](https://www.amibay.com/members/arymanx.15647/). The board runs [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM).
+I use one of SimonGk’s USB HID adaptors for both the keyboard and mouse. It runs [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM). I fitted a [four-port GL850G USB 2.0 hub](https://www.aliexpress.com/item/1005005391073913.html) to the back of the board so I could plug both devices into it.
 
-I considered using separate boards for the keyboard and mouse. I’ve kept a second adaptor as a spare for possible use in the [A4000D](a4000d.md).
+<figure class="diary-photo">
+  <a href="../photos/diary/a1200-tower-simongk-usb-hid.webp"><img src="../photos/diary/a1200-tower-simongk-usb-hid.webp" alt="Two SimonGk USB HID adaptors with USB sockets on the left, a long blue board above a shorter black board" width="960" loading="lazy"></a>
+  <figcaption>The blue board has a right-angle pin header along its lower edge. The same holes on the black board are empty. <a href="../photos/diary/a1200-tower-simongk-usb-hid.webp">View full size</a></figcaption>
+</figure>
+
+I originally considered using separate adaptors for the keyboard and mouse. I’ve kept the second board as a spare for possible use in the [A4000D](a4000d.md).
 
 ## Build diary
 
