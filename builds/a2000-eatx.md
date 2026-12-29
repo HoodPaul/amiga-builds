@@ -28,6 +28,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | HDMI option | RGBtoHDMI with Raspberry Pi Zero. Our Rev 8 design adds a separate Paula audio output for AmiGUS. | Rev 8 untested | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) |
 | Backup HDMI adaptor | RGB2HDMI DX for the A2000 in case our Rev 8 board isn’t ready in time. | Fallback | [eBay listing](https://www.ebay.co.uk/itm/167413312630) |
 | RTG graphics | GBAPII++ with Cirrus Logic CL-GD5434. | Bought on AmiBay | [Project](https://gitlab.com/MHeinrichs/A500-GraKa) |
+| Monitor switch | Ratte Monitor Switch with cables. I’m keeping it as a [spare](../parts.md#spares-and-backups) unless I use it in this build. | On hand | [shaman on AmiBay](https://www.amibay.com/threads/ratte-monitor-switch-with-cables.2461250/) |
 | VGA sockets | Right-angle 15-pin female sockets. | Bought | [AliExpress](https://www.aliexpress.com/item/1005005950949521.html) |
 | Sound | AmiGUS sound card. | Planned | [AmiGUS](https://github.com/necronomfive/AmiGUS-pub) |
 | Audio adaptor | 3.5 mm stereo to twin RCA, option C. | Bought | [AliExpress](https://www.aliexpress.com/item/1005006843496413.html) |
@@ -82,6 +83,7 @@ The [conversion](../projects.md#keyboard-cases) involved lifting one transistor 
 ## Build diary
 
 - **November 2026** · Ordered the EATX PCB and started collecting parts for the N2630 and Bluster boards.
+- **18 November 2026** · I bought a Ratte Monitor Switch with cables from shaman on AmiBay. The seller posted it on 19 November and it arrived on 26 November.
 - **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive [drive carriers](#case-and-drive-fit) to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
 - **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).

@@ -31,6 +31,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | PCMCIA adaptor | KA37 right-angle adaptor for the PCMCIA slot. | Fitted | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
+| VGA monitor switch | Ratte Auto Monitor Switch with a PLCC CIA adaptor, a VGA cable and an Indivision MK3 cable for the A1200. | Fitted and working | [highpuff on AmiBay](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
 | Monitor switch bracket | Rear bracket from a StarTech two-port RS-232 PCI card for the Ratte Auto Monitor Switch. | Bought | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
 | VGA extensions | Three 30 cm male-to-female leads. | Bought | [Pair](https://www.aliexpress.com/item/1005007931265977.html) · [Single lead](https://www.aliexpress.com/item/1005008250149594.html) |
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
@@ -158,6 +159,7 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - The 68030 and 68882 FPU both run at 50 MHz.
   - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
   - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
+  - I fitted the Ratte Auto Monitor Switch for VGA in the Tower. It came in the [same kit as the wedge’s HDMI switch](a1200.md#build-diary). Both switches are working.
   - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I bought the Spider II from AMIGAstore.eu. I use BlueSCSI Wi-Fi for my network connection.
   - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model.
   - I painted arymanx’s rear panel and baseplate satin black and fitted them with the PCI/Zorro bracket. The blue ATX/SFX adaptor is fitted but unused.
