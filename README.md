@@ -10,9 +10,9 @@ I’m Paul. This is my record of six Amigas, the parts I’ve collected for them
 | --- | --- | --- |
 | [Amiga 2000 EATX](builds/a2000-eatx.md) | A Fractal Design Focus G with a custom three-drive caddy, an N2630 accelerator and parts from an A500+. | [View A2000](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html) |
 | [Amiga 4000D](builds/a4000d.md) | A black RetroZen desktop with a replica A4000 motherboard, Elbox Mediator and BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM. | [View A4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) |
-| [Amiga 500](builds/a500.md) | The ACE2b supplies 2 MB of Chip RAM and the A512 carries the clock. I bought a PiStorm with an A500 relocator and an angled RGB2HDMI for video. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
+| [Amiga 500](builds/a500.md) | The ACE2b supplies 2 MB of Chip RAM and the A512 carries the clock. The Raspberry Pi and SD card for the PiStorm came from my own stock. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
 | [Amiga 600](builds/a600.md) | The A604n gives my A600 a total of 2 MB of Chip RAM and carries its real-time clock. I also bought a PiStorm 600, a FrameThrower 600 and a Mitsumi keyboard with a new membrane. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
-| [Amiga 1200](builds/a1200.md) | I chose a black case, UK keycaps, a CA-PSU and a black TruMouse V4 for this keyboard-style A1200. The 8 GB Raspberry Pi 4B and SD card came from my own stock. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
+| [Amiga 1200](builds/a1200.md) | I fitted a PiStorm32 Lite in this black, keyboard-style A1200. The 8 GB Raspberry Pi 4B and SD card came from my own stock. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
 | [Amiga 1200 Tower](builds/a1200-tower.md) | A black Fractal Design Focus G with a 50 MHz Blizzard 1230-IV, 256 MB of Fast RAM and an Elbox Mediator with Spider II USB. I use an external BlueSCSI v2 for main storage and CompactFlash as needed. | [View A1200T](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) |
 
 ## How I record a build

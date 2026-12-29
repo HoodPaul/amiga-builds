@@ -86,9 +86,9 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | CA-PSUs | [A500](builds/a500.md) · [A600](builds/a600.md) | Two Individual Computers power supplies, one for the A500 and one for the A600. The A1200 wedge has a third unit from eBay. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/CA-PSU-for-Amiga-500-600-1200::1355.html) |
 | ACE2b | [A500](builds/a500.md) | Provides all 2 MB of Chip RAM in the A500. | [iComp](https://shop.icomp.de/index.php/en/shop/product/ace2.html) |
 | A512 | [A500](builds/a500.md) | Fitted in the trapdoor as the carrier for the iComp real-time clock module. The ACE2b supplies the 2 MB of Chip RAM. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Ram-storage-media/A512-KB-memory-expansion-for-A500::816.html) |
-| PiStorm | [A500](builds/a500.md) | The original order lists a Raspberry Pi 3 Model A+, an A500/A500+ relocator, a printed guide and a 64 GB SD card with AmigaOS 3.2.3, applications and games. | [AMIGAstore.eu](https://amigastore.eu/853-pistorm.html) |
-| Raspberry Pi and SD card | [A500](builds/a500.md) | I set aside a Pi and an SD card I already had for this build. | Personal stock |
-| RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | Supplied with a Pi Zero W, configured SD card and Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
+| PiStorm | [A500](builds/a500.md) | PiStorm board, A500/A500+ relocator and printed guide. The original order also lists a Pi 3 Model A+ and a 64 GB SD card with AmigaOS 3.2.3, applications and games. | [AMIGAstore.eu](https://amigastore.eu/853-pistorm.html) |
+| Raspberry Pi and SD card | [A500](builds/a500.md) | I supplied the Raspberry Pi and SD card for the PiStorm from my own stock. | Personal stock |
+| RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | I donated the kit to Jon. It came with a Pi Zero W, a configured SD card and a Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
 | Gary and Paula | [A500](builds/a500.md) | Pair of custom chips bought together for the A500. | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
 | Large external Gotek | [A500](builds/a500.md) | Black FlashFloppy PLUS with OLED display and rotary control. I bought the internal A4000D Gotek from the same listing. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
@@ -112,7 +112,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | A1200 case and UK keycaps | [A1200](builds/a1200.md) | Black case with matching black UK-layout keycaps. | [eBay listing](https://www.ebay.co.uk/itm/277578486288) |
 | Rear panel | [A1200](builds/a1200.md) | Replacement aluminium rear connector panel with a black inner face. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Rear-panel-for-Amiga-1200::1416.html) |
 | CA-PSU | [A1200](builds/a1200.md) | External power supply for the keyboard-style A1200. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
-| Raspberry Pi 4 Model B and SD card | [A1200 wedge](builds/a1200.md) | Pi 4B with 8 GB of RAM and its own SD card. Card capacity to confirm. | Personal stock |
+| PiStorm32 Lite | [A1200 wedge](builds/a1200.md) | Fitted in the keyboard-style A1200. I bought the accelerator board on its own. | [AMIGAstore.eu](https://amigastore.eu/937-pistorm32-lite-amiga-1200.html) |
+| Raspberry Pi 4 Model B and SD card | [A1200 wedge](builds/a1200.md) | 8 GB Pi 4B and SD card for the PiStorm32 Lite. Card capacity to confirm. | Personal stock |
 | Fan adaptor coupler | [A1200](builds/a1200.md) | Four-pin Berg coupler for the fan adaptor in the A1200 wedge. | [AmigaKit ADAPWRFLP](https://www.amigakit.com/floppy-power-berg-coupler-joiner-adapter-p-91296.html) |
 | Indivision AGA MK3 (wedge) | [A1200](builds/a1200.md) | A1200/A4000T version for the keyboard-style A1200. The Tower has a separate unit from eBay. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Indivision-AGA-MK3-flickerfixer-for-AGA-Amigas::1357.html) |
 | Stereo audio cable | [A1200 wedge](builds/a1200.md) | One 1.5 m lead with 3.5 mm plugs at both ends. | [AliExpress](https://www.aliexpress.com/item/1005006445881194.html) |
@@ -330,7 +331,6 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| PiStorm32 Lite | A1200 model | I bought the accelerator without a Raspberry Pi or preconfigured SD card. | [AMIGAstore.eu](https://amigastore.eu/937-pistorm32-lite-amiga-1200.html) |
 | A1200 LED board | A1200 model | Black Rev 1.1 board, Type 2 (16 mm), for Rev E and A1200.NET cases. | [AMIGAstore.eu](https://amigastore.eu/en/705-amiga-1200-led-board.html) |
 | 40-pin IDE terminators | Unassigned | 3 × 40-pin IDE terminators. | [AMIGAstore.eu](https://amigastore.eu/en/716-amiga-ide-terminator-40-pins.html) |
 | 44-pin IDE terminator | Unassigned | 1 × 44-pin IDE terminator. | [AMIGAstore.eu](https://amigastore.eu/en/752-amiga-ide-terminator-44-pin.html) |
