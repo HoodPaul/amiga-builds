@@ -73,8 +73,26 @@ Some boards belong to one machine. Others have more than one build on the bench.
 | RGBtoHDMI and AmiGUS | [A2000 EATX](builds/a2000-eatx.md) | Our Rev 8 board routes Paula stereo to AmiGUS separately from the HDMI video. It still needs testing. The [RGB2HDMI DX](https://www.ebay.co.uk/itm/167413312630) is my fallback. | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) · [AmiGUS](https://github.com/necronomfive/AmiGUS-pub) |
 | Tower fan and floppy power | [A1200 Tower](builds/a1200-tower.md) | I fitted SimonGk’s original boards in the Tower. He supplied them as [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay. We based our own power distribution design on them. | [Board photo](builds/a1200-tower.md#fan-and-floppy-drive-power) · [Amiga Power Distribution](https://github.com/HoodPaul/amiga-power-distribution) |
 | Drive and fan power | [A2000](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | The board has 5 V and 12 V fan variants. I fitted the 12 V version in the A4000D to power the BFG9060 fan. The two front fans use 5 V from the Berg connector. The separate A2000 EATX mount spans two fan holes in the Focus G. | [12 V guide](https://github.com/HoodPaul/amiga-power-distribution/blob/main/12V-FAN/README.md) · [Boards](https://github.com/HoodPaul/amiga-power-distribution) · [A2000 bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) · [A4000 mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) |
-| DB23 connector project | Workshop | I bought male and female connectors for the DB23 project. I bought a separate pair from iComp for the A4000D. | [Connector design](https://github.com/HoodPaul/amiga-db23-alternative) · [Connector purchases](parts.md#board-parts) |
+| [DB23 connector project](#db23-connectors-for-future-builds) | Future builds | Our 3D-printed ABS bracket adapts a 23-pin solder-cup D-sub connector for right-angle mounting. I prefer M3 brass inserts. | [Connector design](https://github.com/HoodPaul/amiga-db23-alternative) · [Connector purchases](parts.md#board-parts) |
 | BitFunx OSSC v1.8 | Shared across Amiga builds | I keep this scan converter with the shared video equipment. | [AliExpress](https://www.aliexpress.com/item/32992317490.html) · [Shared supplies](parts.md#shared-supplies) |
+
+## DB23 connectors for future builds
+
+For future builds that need a 23-pin D-sub connector, I’ll use [our DB23 alternative](https://github.com/HoodPaul/amiga-db23-alternative). I’ll print the bracket in **ABS** and fit a solder-cup connector. The same bracket design takes a **male DB23 for video** or a **female DB23 for the external floppy drive**.
+
+<figure class="diary-photo">
+  <a href="photos/diary/db23-connectors.webp"><img src="photos/diary/db23-connectors.webp" alt="Male and female DB23 connectors in black printed brackets with the separate socket fit gauge on the right" width="1280" height="960" loading="lazy"></a>
+  <figcaption>From left to right, the video connector, the external floppy connector and the socket fit gauge. <a href="photos/diary/db23-connectors.webp">View full size</a></figcaption>
+</figure>
+
+The two bracket versions differ in how they attach to the motherboard.
+
+| Bracket | Motherboard fixing | Print file |
+| --- | --- | --- |
+| **02 · Preferred** | M3 screws into brass heat-set inserts | [Brass insert STL](https://github.com/HoodPaul/amiga-db23-alternative/blob/main/print/bracket/02-One-piece-inserts.stl) |
+| 01 · Alternative | M3 screws with nuts that slide into the rear slots | [Rear nut STL](https://github.com/HoodPaul/amiga-db23-alternative/blob/main/print/bracket/01-One-piece-rear-nuts.stl) |
+
+I bought the DB23 pair for my [current A4000D](builds/a4000d.md#parts-list) separately from Individual Computers.
 
 ## Keyboard cases
 

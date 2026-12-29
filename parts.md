@@ -230,7 +230,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Double-row female headers | [A4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) | 2.54 mm pitch. 30 of each listing option, “20Pin” and “17Pin”. | [AliExpress](https://www.aliexpress.com/item/1005008966856219.html) |
 | 40-pin IDC box headers | [A4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) | 10 right-angle and 10 straight headers, each with two rows of 20 pins. | [AliExpress](https://www.aliexpress.com/item/1005006195593825.html) |
 | 34-pin IDC box headers | [A4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) | 10 straight headers with two rows of 17 pins for the floppy connection. | [AliExpress](https://www.aliexpress.com/item/1005006195593825.html) |
-| DB23 connectors | [DB23 connector project](https://github.com/HoodPaul/amiga-db23-alternative) | 7 male and 5 female connectors on hand. These are separate from the iComp pair for the A4000D. | [AliExpress](https://www.aliexpress.com/item/1005012138133288.html) |
+| DB23 connectors | [DB23 connector project](https://github.com/HoodPaul/amiga-db23-alternative) | 7 male and 5 female connectors on hand for [future builds with our ABS brackets](projects.md#db23-connectors-for-future-builds). The A4000D’s iComp pair is separate. | [AliExpress](https://www.aliexpress.com/item/1005012138133288.html) |
 | Additional DB23 connectors | [DB23 connector project](https://github.com/HoodPaul/amiga-db23-alternative) | A further 2 male and 2 female connectors on order. | [AliExpress](https://www.aliexpress.com/item/1005012138133288.html) |
 
 ## Shared supplies
