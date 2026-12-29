@@ -71,10 +71,10 @@ article h3 { margin: 2rem 0 .8rem; font-size: clamp(1.2rem, 2.4vw, 1.48rem) }
 .diary-photo img { display: block; width: 100%; height: auto }
 .diary-photo figcaption { margin-top: .6rem; color: var(--dim); font-size: .94rem; max-width: 80ch }
 .diary-photo figcaption a { white-space: nowrap }
-.keyboard-photos, .rtc-carrier, .simm-tests { display: grid; gap: 1.3rem; max-width: 1060px; margin: 1.5rem 0 }
-.keyboard-photos .diary-photo, .rtc-carrier .diary-photo, .simm-tests .diary-photo { margin: 0; min-width: 0 }
+.photo-pair, .keyboard-photos, .rtc-carrier, .simm-tests { display: grid; gap: 1.3rem; max-width: 1060px; margin: 1.5rem 0 }
+.photo-pair .diary-photo, .keyboard-photos .diary-photo, .rtc-carrier .diary-photo, .simm-tests .diary-photo { margin: 0; min-width: 0 }
 @media (min-width: 820px) {
-  .keyboard-photos { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .photo-pair, .keyboard-photos { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .rtc-carrier { grid-template-columns: 2.23fr 1fr }
   .simm-tests { grid-template-columns: 1fr 1fr 1.35fr; align-items: start }
   .simm-tests > :first-child { grid-column: 1 / 3 }
