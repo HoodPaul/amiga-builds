@@ -94,7 +94,6 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Raspberry Pi and SD card | [A500](builds/a500.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM. I boot from a 128 GB SD card with a 64 GB image. | Personal stock |
 | RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | I donated the kit to Jon. It came with a Pi Zero W, a configured SD card and a Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip fitted to the Revision 6 board. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
-| Gary and Paula | [A500](builds/a500.md) | Bought together for the A500. I still need to check whether I fitted this pair. | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
 | Large external Gotek | [A500](builds/a500.md) | Black FlashFloppy PLUS with OLED display and rotary control. It works with the Sordan cable. I bought the internal A4000D Gotek from the same listing. | [eBay listing](https://www.ebay.co.uk/itm/126371834387) |
 | External Gotek interface cables | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) | Each external Gotek has its own Sordan cable. The small drive moves between the A600 and A1200 wedge. | [Sordan](https://sordan.ie/product/622/interface-cable-adapter---gotek-external-fdd-amiga-500-600-1200/) |
 | Kickstart 3.2.3 ROMs | [A500](builds/a500.md) · [A600](builds/a600.md) | Both machines have standard Kickstart 3.2.3 ROMs without the TF boot modification. | [AMIGAstore.eu](https://amigastore.eu/en/857-kickstart-rom-amigaos-323.html) |
@@ -292,6 +291,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Component | Status | Notes | Public link |
 | --- | --- | --- | --- |
 | A500 Rev 5 motherboard | Spare | 1989 board supplied without the custom chips. | [eBay listing](https://www.ebay.co.uk/itm/800405716772) |
+| Gary and Paula | A500 Rev 5 spares | I bought this pair for the spare Revision 5 motherboard when I was considering [trying the ACE2b on it](builds/a500.md#build-diary). | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
 | 8520 CIA chips | Spare | Pair of Rev 1 chips sold for the A500, A500+, A1500 and A2000. | [eBay listing](https://www.ebay.co.uk/itm/800388459685) |
 | AmigaOS 3.2.3 CompactFlash | Spare | 32 GB A1200 CompactFlash card with AmigaOS 3.2.3. | [AMIGAstore.eu](https://amigastore.eu/908-amigaos-321-cf-card.html) |
 | TF1260 | Spare | I kept this eBay A1200 accelerator as a spare. The [RetroPassion card](#previous-purchases-and-fallback-parts) went to Jon. | [eBay listing](https://www.ebay.co.uk/itm/298141031428) |
