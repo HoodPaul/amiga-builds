@@ -290,7 +290,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| Hyundai HYM532220WG-70 | [A4000D](builds/a4000d.md) | 8 MB 72-pin FPM donor SIMM. I used its HY5118160JC-70 chips on my A7 SIMMs. | [eBay listing](https://www.ebay.co.uk/itm/287615083199) |
+| Hyundai HYM532220WG-70 | [A4000D](builds/a4000d.md) | 8 MB 72-pin FPM donor SIMM. I reused its HY5118160JC-70 chips in my custom 72-pin FPM SIMMs. | [eBay listing](https://www.ebay.co.uk/itm/287615083199) |
 | Toshiba 4 MB test SIMM | [A4000D](builds/a4000d.md) | Single-sided 72-pin FPM module with TC514400ASJ-70 chips for testing Fast RAM. | [eBay listing](https://www.ebay.co.uk/itm/276775366256) |
 | Toshiba 2 MB test SIMM | [A4000D](builds/a4000d.md) | 72-pin FPM module with TC514256BJ-60 chips for testing Chip RAM. | [eBay listing](https://www.ebay.co.uk/itm/277948644185) |
 
@@ -369,7 +369,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Elbox 4xEIDE’99 | [A1200 Tower](builds/a1200-tower.md) | This buffered IDE interface runs the Tower’s DVD-RW drive. It replaced the FastATA MK-V. | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
 | Elbox Spider II USB 2.0 PCI | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I use a Spider II in each Mediator build. Each card has four external USB ports and one internal port. | [Elbox specifications](https://www.elbox.com/products/spider_usb_20_pci.html) |
 | Edimax EN-9130TXA | [A1200 Tower](builds/a1200-tower.md) | 10/100 Mbps PCI Ethernet card, part number 52-0000178-00. Fitted and working in the Tower’s third PCI slot. | [Tower PCI layout](builds/a1200-tower.md#mediator-pci-slot-layout) · [Elbox driver guide](https://www.elbox.com/mdg.html) |
-| A7 SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB SIMMs provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB SIMM. | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
+| Custom 72-pin FPM SIMMs | [A4000D](builds/a4000d.md) | Four 4 MB modules provide 16 MB of motherboard Fast RAM. The Chip RAM socket uses 2 MB of an 8 MB module. All five use the 1M×16 design (Rev A7). | [SIMM design](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Memory test](builds/a4000d.md#first-memory-test) |
 | Power distribution board | [A4000D](builds/a4000d.md) | I assembled and fitted the board with the 12 V fan output. | [12 V guide](https://github.com/HoodPaul/amiga-power-distribution/blob/main/12V-FAN/README.md) · [Optical drive mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) |
 | NorComp 179-025-413R691 | [A4000D](builds/a4000d.md#rear-panel-fit) | Stacked DB25 connector. The serial and parallel ports line up with both openings in the RetroZen case. | [NorComp 179 series](https://www.norcomp.net/series/179-series-dual-port-900) |
 | Metal RJ45 bezel | Zorro LAN IDE CP | Ethernet bezel used when sizing the printed spacers. | [eBay](https://www.ebay.co.uk/itm/397937168243) · [Spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
