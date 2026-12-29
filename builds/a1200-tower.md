@@ -5,6 +5,8 @@
 
 I built this A1200 into a black Fractal Design Focus G with an Elbox Mediator PCI busboard. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I use its SCSI module to connect an external BlueSCSI v2 with a 128 GB SanDisk microSD card. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
+[Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+
 ## Parts list
 
 The entries marked **Bought** still need checking against the installed hardware.
@@ -92,6 +94,29 @@ My keyboard and mouse share a [four-port GL850G USB 2.0 hub](https://www.aliexpr
 I considered using separate boards for the keyboard and mouse. I’ve kept a second adaptor as a spare for possible use in the [A4000D](a4000d.md).
 
 ## Build diary
+
+### Previous TF1260 configuration
+
+Before I fitted the Blizzard 1230-IV, I ran a **TerribleFire TF1260** with a **Revision 6 Motorola MC68060 at 50 MHz**. The Workbench screen below shows the five PCI cards I used with that setup.
+
+<figure class="diary-photo">
+  <a href="../photos/diary/a1200-tower-tf1260.webp"><img src="../photos/diary/a1200-tower-tf1260.webp" alt="Workbench on the A1200 Tower with PCIInfo on the left, ShowConfig at the top right and WhichAmiga below it" width="1640" loading="lazy"></a>
+  <figcaption>PCIInfo on the left, ShowConfig at the top right and WhichAmiga below it. <a href="../photos/diary/a1200-tower-tf1260.webp">View full size</a></figcaption>
+</figure>
+
+WhichAmiga detected the 68060’s FPU, an active MMU, Gayle revision 13 and a hardware clock. I was running **Workbench 3.1 (40.42)** with **Kickstart 3.2.3 (47.115)** and Picasso96. The SetPatch version looks like 43.7 in the photo.
+
+WhichAmiga shows **2 MB of Chip RAM**. The system-wide Fast RAM reading appears to be **226,304 K (221 MiB)**. The [TF1260](https://www.retropassion.co.uk/product/tf1260-amiga-a1200/) carried 128 MB. The [Mediator can share Radeon memory with AmigaOS](https://www.elbox.com/downloads_mediator.html), which could account for the extra 93 MiB. I can’t confirm the setting from the photo.
+
+PCIInfo lists **nine functions across five cards**. I’ve used the numbers shown on screen. The physical slot order is still to check.
+
+- **1** · ATI Radeon RV280, identified as a Radeon 9200 Pro / 9250, with 128 MB of video memory.
+- **2 to 4** · NEC USB 2.0 controller, consistent with my Spider II.
+- **5** · Realtek RTL8029AS 10 Mbps Ethernet card.
+- **6 and 7** · Brooktree Bt878 video and audio capture, consistent with the TerraTec TerraTValue tuner I now keep as a [spare](../parts.md#spares-and-backups).
+- **8 and 9** · ForteMedia FM801 sound card and game port.
+
+### Blizzard 1230-IV configuration
 
 - **29 December 2026** · Recorded the PAL board, EVGA power supply and Blizzard 1230-IV, originally supplied with 64 MB of RAM and the SCSI module.
   - The 68030 and 68882 FPU both run at 50 MHz.
