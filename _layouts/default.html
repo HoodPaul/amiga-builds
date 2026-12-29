@@ -1,0 +1,66 @@
+{% assign slug = page.name | split: '.' | first %}
+{% assign unit = site.data.machines | where: 'slug', slug | first %}
+{% assign page_title = unit.name | default: page.title | default: site.title %}
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page_title | escape }} · Paul Hood</title>
+  <meta name="description" content="{{ unit.summary | default: site.description | escape }}">
+  <meta name="theme-color" content="#101317">
+  <link rel="stylesheet" href="{{ '/assets/builds.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/mark.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+</head>
+<body id="top"{% unless unit %} class="reference"{% endunless %}>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap mast">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/mark.svg' | relative_url }}" width="36" height="36" alt="">Amiga builds</a>
+    <nav aria-label="Main">
+      <a {% if page.home or unit %}aria-current="page"{% endif %} href="{{ '/' | relative_url }}">Machines</a>
+      <a {% if slug == 'projects' %}aria-current="page"{% endif %} href="{{ '/projects.html' | relative_url }}">Projects</a>
+      <a {% if slug == 'parts' %}aria-current="page"{% endif %} href="{{ '/parts.html' | relative_url }}">Parts</a>
+      <a href="https://github.com/HoodPaul/amiga-builds">GitHub ↗</a>
+    </nav>
+  </div></header>
+  <main class="wrap" id="main">
+  {% if page.home %}
+    {{ content }}
+  {% else %}
+    <div class="crumb"><a href="{{ '/' | relative_url }}">← All machines</a><a href="https://github.com/HoodPaul/amiga-builds/blob/main/{{ page.path }}">Read on GitHub ↗</a></div>
+    <article>
+      {% if unit %}
+        <div class="unit"><div><div class="eyebrow">{{ unit.kind }} &nbsp; / &nbsp; {% if unit.detail %}Build diary{% else %}Inventory{% endif %}</div>
+          {{ content | split: '<h2' | first }}
+        </div>{% include art.html machine=unit %}</div>
+        {% if gallery.size > 1 %}
+          <div class="gallery">{% for file in gallery %}
+            {% assign caption = site.data.captions[file.name] | default: unit.name %}
+            <a href="{{ file.path | relative_url }}"><img loading="lazy" src="{{ file.path | relative_url }}" alt="{{ caption | escape }}"><span>{{ caption | escape }}</span></a>
+          {% endfor %}</div>
+        {% endif %}
+        {% assign intro = content | split: '<h2' | first %}
+        {% assign body = content | remove_first: intro %}
+      {% else %}
+        <span class="eyebrow">Paul Hood &nbsp; / &nbsp; Reference</span>
+        {% assign intro = content | split: '<h2' | first %}
+        {{ intro }}
+        {% assign body = content | remove_first: intro %}
+      {% endif %}
+      <div class="search" hidden>
+        <label for="find">Filter parts</label><input type="search" id="find" placeholder="Try a part, supplier or project" autocomplete="off">
+        <output for="find" aria-live="polite"></output>
+      </div>
+      {{ body }}
+    </article>
+    <nav class="models" aria-label="Machines">{% for m in site.data.machines %}<a {% if m.slug == slug %}aria-current="page"{% endif %} href="{{ '/builds/' | append: m.slug | append: '.html' | relative_url }}">{{ m.key }}</a>{% endfor %}</nav>
+    <script defer src="{{ '/assets/filter.js' | relative_url }}"></script>
+  {% endif %}
+  </main>
+  <footer><div class="wrap">
+    <div><a href="https://github.com/HoodPaul">Paul Hood</a> · Amiga hardware projects with Jon at <a href="https://www.jmc-electronics.co.uk/">JMC Electronics</a></div>
+    <a href="#top">Back to top ↑</a>
+  </div></footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{% assign model = include.machine %}
+{% assign prefix = '/photos/' | append: model.slug | append: '-' %}
+{% assign candidates = site.static_files | where_exp: 'f', 'f.path contains prefix' | sort: 'path' %}
+{% assign gallery = '' | split: ',' %}
+{% assign allowed = '.jpg,.jpeg,.png,.webp' | split: ',' %}
+{% for f in candidates %}
+  {% assign ext = f.extname | downcase %}
+  {% assign number = f.path | remove_first: prefix | split: '.' | first | plus: 0 %}
+  {% if number > 0 and allowed contains ext %}{% assign gallery = gallery | push: f %}{% endif %}
+{% endfor %}
+{% assign cover = gallery | first %}
+{% if cover %}
+  {% if page.home %}<div class="art photo">{% else %}<a class="art photo" href="{{ cover.path | relative_url }}">{% endif %}
+    <img src="{{ cover.path | relative_url }}" alt="{{ site.data.captions[cover.name] | default: model.name | escape }}">
+  {% if page.home %}</div>{% else %}</a>{% endif %}
+{% else %}
+  <div class="art diagram" aria-hidden="true">
+    {% include outline.html model=model %}
+    <span>{{ model.key }}</span>
+  </div>
+{% endif %}

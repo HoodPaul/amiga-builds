@@ -1,0 +1,72 @@
+{% assign shape = include.model.style %}
+<svg viewBox="0 0 420 224" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+  <g class="ticks"><path d="M18 28V12h16m352 0h16v16M18 196v16h16m352 0h16v-16M210 7v10M210 207v10M12 112h12m372 0h12"/></g>
+  {% if shape == 'focus' or shape == 'tower' %}
+  <g transform="translate(100 10)">
+    <path fill="#292f34" d="m10 35 127-29 83 11-123 32z"/>
+    <path fill="#191f24" d="m97 49 123-32v152L97 200z"/>
+    <path fill="#0e1215" d="m10 35 87 14v151l-87-17z"/>
+    <g transform="matrix(1 .17 0 1 10 35)">
+      <rect x="7" y="8" width="73" height="14" rx="1"/><path d="M13 14h49m5 4h8"/>
+      <rect x="7" y="25" width="73" height="15" rx="1"/><path d="M17 32h46m4 3h6"/>
+      <rect x="7" y="43" width="73" height="15" rx="1"/><path class="gold" d="M15 50h24m21 0h4m5 0h4" stroke-width="3"/>
+      {% if shape == 'focus' %}
+        {% for y in (0..1) %}
+          <g transform="translate(43 {{ y | times: 40 | plus: 81 }})">
+            <circle r="18.8"/><circle r="14" class="thin"/><circle r="6" class="gold"/>
+            {% for blade in (0..6) %}<path class="thin" transform="rotate({{ blade | times: 51.43 }})" d="M0-6q12-9 0-12"/>{% endfor %}
+          </g>
+        {% endfor %}
+      {% else %}
+        <circle cx="62" cy="80" r="7" class="gold"/>
+        {% for slot in (1..9) %}<path class="thin" d="M15 {{ slot | times: 4 | plus: 102 }}h55"/>{% endfor %}
+      {% endif %}
+    </g>
+    <g transform="matrix(1 -.255 0 1 97 49)">
+      <rect x="9" y="10" width="105" height="130" rx="3"/>
+      {% if shape == 'focus' %}
+        <g class="thin"><path d="M20 19h82v84H20zM11 113h102M19 121h43v13H19z"/>
+          <rect x="65" y="29" width="23" height="24"/><path d="M69 34h15v14H69zM28 27h6v27h-6zM38 27h6v27h-6zM48 27h6v27h-6z"/>
+          {% for n in (0..4) %}<path d="M43 {{ n | times: 7 | plus: 66 }}h54"/>{% endfor %}
+        </g><path d="M30 64h68v8H30zm10 14h58v8H40z" class="gold"/>
+      {% else %}
+        {% for n in (1..11) %}<path d="M70 {{ n | times: 4 | plus: 69 }}h34" class="thin"/>{% endfor %}
+      {% endif %}
+    </g>
+  </g>
+  {% elsif shape == 'desktop' %}
+  <g transform="translate(41 17)">
+    <path fill="#252c31" d="M8 78 108 23l218 24-93 62z"/>
+    <path fill="#101519" d="m8 78 225 31v67L8 140z"/>
+    <path fill="#181e23" d="m233 109 93-62v62l-93 67z"/>
+    <path d="M14 80v55l213 34v-60M234 115l92-62" class="thin"/>
+    <g transform="matrix(1 .149 0 1 8 78)">
+      <rect x="119" y="5" width="98" height="18" rx="1"/><path d="M125 12h67m6 5h12"/>
+      <rect x="134" y="26" width="82" height="15" rx="1"/><path d="M146 33h52m4 3h8"/>
+      <rect x="134" y="44" width="82" height="14" rx="1"/><path class="gold" stroke-width="3" d="M142 51h24m28 0h5m6 0h4"/>
+      <rect x="13" y="11" width="48" height="16" rx="1" class="thin"/>
+      <text fill="#f5c468" stroke="none" font-family="monospace" font-size="10" x="18" y="22">A4000</text>
+      <path d="M23 42h12m6 0h12m6 0h12" class="gold" stroke-width="3"/>
+      <rect x="94" y="34" width="12" height="13" rx="2"/>
+    </g>
+    {% for n in (0..17) %}<path d="M{{ n | times: 3 | plus: 258 }} {{ n | times: -2 | plus: 111 }}v26" class="thin"/>{% endfor %}
+    {% for n in (0..13) %}<path d="M{{ n | times: 5 | plus: 101 }} {{ n | times: 0.59 | plus: 39 }}l-23 13" class="thin"/>{% endfor %}
+  </g>
+  {% else %}
+  {% if shape == 'compact' %}<g transform="translate(47 4) scale(.86 1)">{% else %}<g>{% endif %}
+    <path d="M32 145 85 44h261l42 101-9 20H41z" fill="#242b31"/>
+    <path d="M32 145h356l-9 20H41z" fill="#11161a"/>
+    <path d="M68 80h288M99 55h31M98 61h20" class="gold" stroke-width="3"/>
+    {% for n in (1..23) %}<path d="M{{ n | times: 7 | plus: 147 }} 53l1 15" class="thin"/>{% endfor %}
+    <g transform="translate(65 85)">
+      {% for row in (0..4) %}<g transform="translate({{ row | times: -3 }} {{ row | times: 11 }})">
+        {% for key in (0..13) %}<rect x="{{ key | times: 15 }}" width="12" height="8" rx="1"/>{% endfor %}
+        {% unless shape == 'compact' %}{% for key in (0..3) %}<rect x="{{ key | times: 14 | plus: 231 }}" width="11" height="8" rx="1"/>{% endfor %}{% endunless %}
+      </g>{% endfor %}
+      <rect x="20" y="44" width="108" height="8" rx="1" fill="#2a3037" class="gold"/>
+      {% if shape == 'compact' %}<path d="M223 34h46m-26-14v24"/>{% endif %}
+    </g>
+    <path d="M325 154h28" stroke-width="3" class="gold"/>
+  </g>
+  {% endif %}
+</svg>

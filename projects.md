@@ -1,0 +1,42 @@
+---
+---
+
+# Shared hardware projects
+
+Some boards belong to one machine. Others have more than one build on the bench. These are the designs, test reports and printed parts I use to keep track of them.
+
+## Processors and expansion
+
+| Project | Machine | What it does | Source |
+| --- | --- | --- | --- |
+| N2630 | [A2000 EATX](builds/a2000-eatx.md) | 68030 processor card. My version B plan uses a PGA 68882 and 256 MB of Fast RAM. | [N2630 design](https://github.com/jasonsbeer/Amiga-N2630) |
+| Bluster | [A2000 EATX](builds/a2000-eatx.md) | CPLD replacement for the A2000 Buster. My parts list is for Rev C. | [Bluster design](https://github.com/LIV2/Bluster) |
+| BFG9060 | [A4000D](builds/a4000d.md) | Accelerator built around a revision 6 68060 in this machine. | [Board design](https://gitlab.com/MHeinrichs/a4000-tk) · [Documentation](https://gitlab.com/tkurbad/amiga-hardware-info/-/tree/master/BFG9060) |
+| Elbox Mediator | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | The two machines use different PCI busboards. I keep separate card and driver lists for each. | [A1200 TX](https://www.elbox.com/products/mediator_pci_1200_tx.html) · [4000Di](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
+| A7 SIMMs | [A4000D](builds/a4000d.md) | 72-pin modules built from recovered Hyundai DRAMs. Five modules gave 18 MB in the first detection test. | [Board](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · [Test](https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) |
+
+## Networking, storage and drives
+
+| Project | Machine | What it does | Source |
+| --- | --- | --- | --- |
+| Zorro LAN IDE CP | [A2000](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Ethernet, IDE and a clock port on one Zorro card. I need to check which case suits the short RJ45 ribbon and which suits the socket on the card. | [Card](https://gitlab.com/MHeinrichs/Zorro-LAN-IDE) · [LAN mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp-lan-mount) · [Bezel spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
+| Amiga A4092 | [A4000D](builds/a4000d.md) | Rev C SCSI-2 controller for the internal BlueSCSI. Firmware and boot testing still to record. | [Controller](https://github.com/A4091/A4092) · [Firmware](https://github.com/A4091/a4091-software) |
+| HDDLW | [A2000](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | High-density floppy adaptor. I have the Rev 1 parts list and ordered the PCBs. Each drive and adaptor pairing needs a separate test. | [HDDLW design](https://github.com/schlae/amiga-hddlw) |
+| IDE expander | [A4000D](builds/a4000d.md) | Two IDE channels and a floppy pass-through on a compact prototype PCB. | [Board](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · [SD bay bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
+| BlueSCSI tray | [A4000D](builds/a4000d.md) | Positions a 50-pin BlueSCSI board so the SD card is accessible from the side. | [Tray files](https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray) |
+
+## Video, audio and power
+
+| Project | Machine | What it does | Source |
+| --- | --- | --- | --- |
+| GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | RTG graphics using a Cirrus Logic CL-GD5434. | [Graphics project](https://gitlab.com/MHeinrichs/A500-GraKa) |
+| RGBtoHDMI and AmiGUS | [A2000 EATX](builds/a2000-eatx.md) | Rev 8 routes Paula stereo to AmiGUS separately from the HDMI video. Hardware testing is still to come. | [Video board](https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi) · [AmiGUS](https://github.com/necronomfive/AmiGUS-pub) |
+| Drive and fan power | [A2000](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | Separate 5 V and 12 V fan variants. One mount spans fan holes in the Focus G. The other fits the side of an optical drive. | [Boards](https://github.com/HoodPaul/amiga-power-distribution) · [A2000 bar](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount) · [A4000 mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount) |
+
+## Keyboard cases
+
+**3D-printed A4000 keyboard case.** I had the housing professionally printed in black. A separate flexible cable strain relief was prepared for printing in TPU. I still need to record the keyboard mechanism, interface and cable fitted to this housing. [Enclosure design reference](https://www.cgtrader.com/3d-print-models/gadgets/pc-laptop/amiga-4000-keyboard-3d-printed-enclosure) · [Video I followed](https://www.youtube.com/watch?v=57I-TQW23pg)
+
+**Checkmate keyboard.** A separate black Checkmate case, an A500/+ keyboard, black keycaps and a Keyrah V3. I keep this assembly separate from the printed A4000 case. [Checkmate](https://www.checkmate1500plus.com/)
+
+[All printed parts](https://github.com/HoodPaul/amiga-3d-prints) · [Parts and suppliers](parts.md)

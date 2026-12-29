@@ -1,0 +1,30 @@
+---
+layout: default
+title: My Amiga builds
+home: true
+---
+<section class="intro">
+  <div>
+    <span class="eyebrow">Paul Hood &nbsp; / &nbsp; Hardware collection</span>
+    <h1>My Amiga builds<span>.</span></h1>
+    <p>Six machines, from the A500 to the A4000D. These are my build notes, the parts I’ve used and the pieces I’ve made to get everything to fit.</p>
+  </div>
+  <div class="quick">
+    <a href="{{ '/projects.html' | relative_url }}">Shared hardware projects <span>↗</span></a>
+    <a href="{{ '/parts.html' | relative_url }}">Parts and suppliers <span>↗</span></a>
+  </div>
+</section>
+{% for m in site.data.machines %}
+{% if forloop.index == 1 %}<section aria-labelledby="work"><h2 class="rule" id="work">Build diaries</h2><div class="cards lead">{% endif %}
+{% if forloop.index == 3 %}</div></section><section aria-labelledby="more"><h2 class="rule" id="more">Also in the collection</h2><div class="cards small">{% endif %}
+  <a class="card" href="{{ '/builds/' | append: m.slug | append: '.html' | relative_url }}">
+    {% include art.html machine=m %}
+    <div class="caption">
+      <span class="eyebrow">{{ m.kind }}</span>
+      <h3>{{ m.name }} <span aria-hidden="true">→</span></h3>
+      <p>{{ m.summary }}</p>
+      <strong>{% if m.detail %}View build diary{% else %}View checklist{% endif %}</strong>
+    </div>
+  </a>
+{% endfor %}
+</div></section>

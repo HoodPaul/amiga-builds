@@ -1,0 +1,33 @@
+---
+---
+
+# Parts and suppliers
+
+These are the public product pages and project references I kept while collecting parts. Some marketplace listings cover several variants or have ended. Check the exact part marking before using an old listing.
+
+## Bought or supplied
+
+| Component | Machine or project | Purchase record | Public link |
+| --- | --- | --- | --- |
+| RetroZen case and PSU | [A4000D](builds/a4000d.md) | Black replica desktop case supplied with a PSU of approximately 250 W. | [Supplier](https://retrozen.pl/) |
+| Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | Ordered from Individual Computers. | [iComp listing](https://shop.icomp.de/index.php/en/shop/product/Flickerfixer_Scandoubler.html) · [Model reference](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
+| Agnus 8375 | [A2000 EATX](builds/a2000-eatx.md) | Ordered for the 2 MB Chip RAM build. | [eBay listing](https://www.ebay.co.uk/itm/800944263761) |
+| GBAPII++ | [A2000 EATX](builds/a2000-eatx.md) | Bought on AmiBay. Original sale link still to add. | [Design reference](https://gitlab.com/MHeinrichs/A500-GraKa) |
+| Xilinx XC95144XL-10TQG144C | N2630 and A4092 | Parts bought for the two board projects. | [AliExpress listing](https://www.aliexpress.com/item/1005004587390118.html) |
+| Xilinx XC95288XL-10TQG144C | Zorro LAN IDE CP | Parts sourced in separate batches. | [AliExpress listing 1](https://www.aliexpress.com/item/1005012853690643.html) · [Listing 2](https://www.aliexpress.com/item/1005013212844422.html) |
+
+## Product and fit references
+
+These links identify a product, a family of boards or the part used to size a bracket. A link here does not establish which seller supplied the part.
+
+| Part | Machine | Notes | Link |
+| --- | --- | --- | --- |
+| Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Case reference for the drive caddy and power distribution bar. | [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| Mediator PCI 1200 TX | [A1200 Tower](builds/a1200-tower.md) | Family reference. Check the exact suffix against the PCB. | [Elbox](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| Mediator PCI 4000Di 3V MK-IV | [A4000D](builds/a4000d.md) | Desktop busboard. | [Elbox](https://shop.elbox.com/index.php?controller=product&id_product=9&rewrite=mediator-pci-4000di-3v-mk-iv) |
+| SD35VC0 | [A4000D](builds/a4000d.md) | SD-to-IDE adaptor for the expansion bay bracket. | [AliExpress](https://www.aliexpress.com/item/1005012270492071.html) · [Bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) |
+| AMST-AF-BK | [A4000D](builds/a4000d.md) | USB-A extension tail for the rear mount. | [AliExpress](https://www.aliexpress.com/item/1005009862187964.html) · [Mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount) |
+| Metal RJ45 bezel | Zorro LAN IDE CP | Ethernet bezel used when sizing the printed spacers. | [eBay](https://www.ebay.co.uk/itm/397937168243) · [Spacers](https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers) |
+| USB keyboard adaptor | [A4000D](builds/a4000d.md) | One option considered for the external keyboard. | [eBay](https://www.ebay.co.uk/itm/116717056092) |
+
+[Shared projects](projects.md) · [Keyboard cases](projects.md#keyboard-cases)

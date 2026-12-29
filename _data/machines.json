@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "a2000-eatx",
+    "name": "Amiga 2000 EATX",
+    "key": "A2000",
+    "style": "focus",
+    "kind": "EATX tower",
+    "summary": "A Fractal Design Focus G with a custom three-drive caddy, an N2630 accelerator and parts from an A500+.",
+    "detail": true
+  },
+  {
+    "slug": "a4000d",
+    "name": "Amiga 4000D",
+    "key": "A4000D",
+    "style": "desktop",
+    "kind": "Mediator desktop",
+    "summary": "A black RetroZen case, Acill Rev B motherboard, BFG9060 and Elbox Mediator. Includes the first A7 memory test.",
+    "detail": true
+  },
+  {
+    "slug": "a500",
+    "name": "Amiga 500",
+    "key": "A500",
+    "style": "wide",
+    "kind": "Keyboard computer",
+    "summary": "Case, board revision and expansion details to follow."
+  },
+  {
+    "slug": "a600",
+    "name": "Amiga 600",
+    "key": "A600",
+    "style": "compact",
+    "kind": "Keyboard computer",
+    "summary": "The compact machine in the collection. Hardware survey to follow."
+  },
+  {
+    "slug": "a1200",
+    "name": "Amiga 1200",
+    "key": "A1200",
+    "style": "slim",
+    "kind": "Keyboard computer",
+    "summary": "The keyboard version, recorded separately from the tower conversion."
+  },
+  {
+    "slug": "a1200-tower",
+    "name": "Amiga 1200 Tower",
+    "key": "A1200T",
+    "style": "tower",
+    "kind": "Mediator tower",
+    "summary": "My A1200 tower with an Elbox Mediator PCI expansion board."
+  }
+]
