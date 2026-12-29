@@ -81,10 +81,14 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | Fractal Design Focus G | [A1200 Tower](builds/a1200-tower.md) | 1 × black FD-CA-FOCUS-BK-W mid-tower case with a windowed side panel. | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
+| Rear panel and baseplate | [A1200 Tower](builds/a1200-tower.md) | Focus G conversion kit in 0.8 mm stainless steel. I painted the panels satin black. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | PAL A1200 motherboard | [A1200 Tower](builds/a1200-tower.md) | The seller described a board with polymer capacitors, timing fixes and ultrasonic cleaning. | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | EVGA SuperNOVA 550 GM | [A1200 Tower](builds/a1200-tower.md) | 550 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
+| ATX/SFX power adaptor | [A1200 Tower](builds/a1200-tower.md) | Blue PCB supplied with the cable loom and power loopback. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
+| Fan and floppy drive power boards | [A1200 Tower](builds/a1200-tower.md) | I requested two replacement boards for the Tower after buying the original kit. | [arymanx](https://www.amibay.com/members/arymanx.15647/) |
 | Phase 5 Blizzard 1230-IV | [A1200 Tower](builds/a1200-tower.md) | I bought the 50 MHz 68030 accelerator with 64 MB of RAM and the SCSI module. A 50 MHz 68882 FPU is fitted. | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | Keystron 128 MB SIMMs | [A1200 Tower](builds/a1200-tower.md) | Matching pair of 128 MB low-profile 72-pin SIMMs rated at 50 ns. The Blizzard 1230-IV and its SCSI module each carry one SIMM, giving 256 MB of Fast RAM. | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
+| PCI/Zorro bracket | [A1200 Tower](builds/a1200-tower.md) | Expansion card bracket for the custom rear panel. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Indivision AGA MK3 (A1200) | [A1200 Tower](builds/a1200-tower.md) | A1200 and A4000T version of the scandoubler. | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | Sapphire Radeon 9250 PCI | [A1200 Tower](builds/a1200-tower.md) | 128 MB graphics card with VGA, DVI and S-Video outputs. | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | TerraTec Promedia TT801-QD | [A1200 Tower](builds/a1200-tower.md) | Version 1.0 PCI sound card. | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
@@ -94,9 +98,13 @@ On the website you can filter by machine, component, supplier or marketplace ite
 | StarTech 35BAYCF2IDE | [A1200 Tower](builds/a1200-tower.md) | 2 × single-slot CompactFlash-to-IDE readers designed for 3½-inch drive bays. | [Amazon UK](https://www.amazon.co.uk/dp/B000T9QQP0) |
 | SanDisk Extreme PRO CompactFlash | [A1200 Tower](builds/a1200-tower.md) · Shared cards | 4 × 64 GB UDMA 7 cards, rated for reads up to 160 MB/s. I use them as needed. | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | Aquarius IDE cables | [A1200 Tower](builds/a1200-tower.md) | 2 × 80-conductor IDE ribbon cables, 45 cm each. | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
+| Gotek front panel | [A1200 Tower](builds/a1200-tower.md) | 5¼-inch 3D-printable design for an LCD1602 display, supplied by arymanx. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [Panel details](builds/a1200-tower.md#gotek-front-panel) |
+| Gotek LCD1602 display | [A1200 Tower](builds/a1200-tower.md) | Grey Snvi 16 × 2 character display with a PCF8574 I²C interface. | [AliExpress](https://www.aliexpress.com/item/1005007758009506.html) |
 | Gotek rotary encoder | [A1200 Tower](builds/a1200-tower.md) | KY-040 module with knob for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
 | Gotek push-button | [A1200 Tower](builds/a1200-tower.md) | Black 8 mm momentary switch for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
 | Gotek indicator LEDs | [A1200 Tower](builds/a1200-tower.md) | Pack of ten 3 mm diffused white LEDs for the custom front panel. | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
+| RISKYKVM USB adaptors | [A1200 Tower](builds/a1200-tower.md) | One keyboard and mouse adaptor with the original kit. I later ordered a pair with short and long brackets. | [arymanx](https://www.amibay.com/members/arymanx.15647/) · [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) · [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM) |
+| GL850G USB 2.0 hub | [A1200 Tower](builds/a1200-tower.md) | Four-port USB hub module with USB sockets, bought for the keyboard and mouse setup. | [AliExpress](https://www.aliexpress.com/item/1005005391073913.html) |
 | Perixx PERIBOARD-106 | [A1200 Tower](builds/a1200-tower.md) | Black 105-key UK-layout keyboard with a wired USB-A connection. | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
 
 ## A1200 parts to match

@@ -23,7 +23,11 @@ The [project index](projects.md) connects the N2630, BFG9060, A4092, Zorro LAN I
 
 ## Credits
 
-I work with Jon at [JMC Electronics](https://www.jmc-electronics.co.uk/) on Amiga hardware and printed parts. The linked authors and maintainers deserve credit for their own designs. I used Codex to help organise these records and build the website.
+I work with Jon at [JMC Electronics](https://www.jmc-electronics.co.uk/) on Amiga hardware and printed parts.
+
+Thanks to [arymanx](https://www.amibay.com/members/arymanx.15647/) on AmiBay for the A1200 Tower’s [rear panel and baseplate](builds/a1200-tower.md#rear-panel-and-baseplate) and the [5¼-inch Gotek panel design](builds/a1200-tower.md#gotek-front-panel).
+
+The linked authors and maintainers deserve credit for their own designs. I used Codex to help organise these records and build the website.
 
 These are my hobby build notes. Check the original design, revision and safety guidance before using them on your own hardware.
 

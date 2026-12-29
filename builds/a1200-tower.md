@@ -12,13 +12,16 @@ The entries marked **Bought** still need checking against the installed hardware
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
 | Case | 1 × black Fractal Design Focus G mid-tower (FD-CA-FOCUS-BK-W) with a windowed side panel. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
+| Case conversion | Custom rear panel and motherboard baseplate for the Fractal Design Focus G. | Bought | [Rear panel and baseplate](#rear-panel-and-baseplate) |
 | Motherboard | PAL A1200 board. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. Revision still to check. | Bought | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Bought | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
+| Power adaptor | Blue ATX/SFX adaptor board with cable loom and power loopback. | Bought | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Accelerator | Phase 5 Blizzard 1230-IV with a 50 MHz 68030 processor and a SCSI module. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | FPU | 68882 floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
 | Expansion | Elbox Mediator PCI 1200 TX+ in the build notes. Verify the exact board marking and list each fitted card by slot. | Mediator fitted | [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| Expansion bracket | PCI/Zorro bracket for the rear panel. | Bought | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
 | RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | Sound | TerraTec Promedia TT801-QD, version 1.0, PCI sound card. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/397744312078) |
@@ -31,24 +34,39 @@ The entries marked **Bought** still need checking against the installed hardware
 | CompactFlash cards | 64 GB SanDisk Extreme PRO CompactFlash (UDMA 7), rated for reads up to 160 MB/s. | Used as needed | [CeX UK](https://uk.webuy.com/product-detail/?id=619659102463) |
 | IDE ribbon cables | 2 × Aquarius 80-conductor IDE ribbon cables, 45 cm each. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) |
 | Storage configuration | IDE controller and boot settings. | To record | |
-| Drives | Floppy and optical drive models still to check. | To record | |
-| Floppy emulator | Gotek with a custom front panel. | Panel parts bought | [Panel parts](#gotek-front-panel) |
+| Optical drive | My original layout had a CD-RW drive in the top 5¼-inch bay. | Current drive to check | |
+| Physical floppy drive | Drive model and fitment to check. | To record | |
+| Floppy emulator | Gotek in the second 5¼-inch bay, originally in a 5¼-inch to 3½-inch bay adaptor from an HP desktop. | Original layout | [Panel parts](#gotek-front-panel) |
 | Cooling | Fans, heatsinks and mounting hardware if fitted. | To record | |
 | Keyboard | Black Perixx PERIBOARD-106, full-size UK layout with 105 keys and a wired USB-A connection. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B016I5ZGB8) |
-| Other peripherals | Mouse, joystick and adaptors. | To record | |
+| USB input adaptors | RISKYKVM boards for the keyboard and mouse. | Bought | [USB input](#keyboard-and-mouse) |
+| Other peripherals | Mouse and joystick models. | To record | |
 | Kickstart ROM | Kickstart 3.2.3 (47.115). | In use | |
 | Software | Amiga Game Station 3.0 (AGS), customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
 | System details | Workbench version, patches and PCI drivers. | To record | |
 
+## Rear panel and baseplate
+
+[arymanx](https://www.amibay.com/members/arymanx.15647/) designed and supplied the [Focus G conversion kit](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) for the Amiga 600 and 1200. I painted the 0.8 mm stainless steel rear panel and baseplate satin black for this A1200 Tower.
+
+The rear panel came with a stiffener, a holder for a microSD extension and a printed bracket for an SD-to-IDE or CF-to-IDE adaptor. My original order also included the PCI/Zorro bracket, blue ATX/SFX power adaptor and USB keyboard and mouse adaptor. I later requested two replacement fan and floppy drive power boards.
+
 ## Gotek front panel
 
-I chose separate controls and white indicator LEDs for the custom front panel on the Tower’s Gotek.
+[arymanx](https://www.amibay.com/members/arymanx.15647/) also supplied the 3D-printable design for the 5¼-inch Gotek front panel. I chose a grey LCD1602 display with an I²C interface, a rotary encoder, a separate push-button and white indicator LEDs.
 
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
+| Display | Snvi LCD1602, 16 characters × 2 lines, grey, with a PCF8574 I²C interface. | Bought | [AliExpress](https://www.aliexpress.com/item/1005007758009506.html) |
 | Rotary encoder | KY-040 module with a knob. | Bought | [eBay listing](https://www.ebay.co.uk/itm/296204887011) |
 | Push-button | Black 8 mm momentary switch, rated at 1 A at 24 V. | Bought | [eBay listing](https://www.ebay.co.uk/itm/187656455362) |
 | Indicator LEDs | 3 mm diffused white LEDs, supplied in a pack of ten. | Bought | [eBay listing](https://www.ebay.co.uk/itm/354844415659?var=625586251269) |
+
+## Keyboard and mouse
+
+The original USB adaptor from [arymanx](https://www.amibay.com/members/arymanx.15647/) uses the [RISKYKVM firmware](https://github.com/arkadiuszmakarenko/RISKYKVM). I bought a [four-port GL850G USB 2.0 hub](https://www.aliexpress.com/item/1005005391073913.html) to connect a keyboard and mouse to one adaptor.
+
+I later ordered two more adaptors, one with a short bracket and one with a long bracket, so I could give the keyboard and mouse separate connections.
 
 ## Build diary
 
@@ -58,7 +76,8 @@ I chose separate controls and white indicator LEDs for the custom front panel on
   - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
   - The TerraTec TT801-QD, Spider II USB 2.0 and Realtek 10/100 Mbps Ethernet card are all working. I bought the Spider II from AMIGAstore.eu. I use BlueSCSI Wi-Fi for my network connection.
   - My notes list the Realtek 8139D chipset. I still need to check the full EN-series card model and the Mediator revision.
-  - Added the controls and LEDs for the Gotek panel. I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
+  - I painted the rear panel and baseplate satin black and chose a grey I²C display for arymanx’s Gotek panel.
+  - I now keep the [PCMCIA Wi-Fi card](../parts.md#spares-and-backups) as a spare.
   - Both StarTech readers, their 45 cm IDE cables and the full-size Perixx USB keyboard are in use.
   - I moved the Tower’s main storage to the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I now use CompactFlash as needed.
   - The Tower and my [A4000D](a4000d.md) both run Kickstart 3.2.3 (47.115) and my customised installation of Amiga Game Station 3.0 for the Elbox Mediator.
