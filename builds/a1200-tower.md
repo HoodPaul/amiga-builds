@@ -26,7 +26,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Chip RAM | 2 MB. | Fitted | |
 | Real-time clock | One Individual Computers RTC module for the A1200 Tower. | Allocated | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 | Gayle adaptor | Alinea adaptor bought separately for the Tower. The [A1200 wedge](a1200.md) uses the adaptor supplied with its clockport expander for reset. | Bought | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
-| Expansion | Elbox Mediator 1200TX+ Black F with six PCI slots. I still need to check which card is in each slot. | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
+| Expansion | Elbox Mediator 1200TX+ Black F with six PCI slots. [Current PCI card layout](#mediator-pci-slot-layout) | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | PCMCIA adaptor | KA37 right-angle adaptor for the PCMCIA slot. | Fitted | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
@@ -65,6 +65,19 @@ The entries marked **Bought** still need checking against the installed hardware
 | Software | Amiga Game Station 3.0 (AGS), customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
 | RTG software | P96 for the Radeon 9250 on the Elbox Mediator. | In use | [P96 documentation](https://wiki.icomp.de/wiki/P96) · [Software purchases](../parts.md#software) |
 | System details | Workbench version, patches and PCI drivers. | To record | |
+
+## Mediator PCI slot layout
+
+With the Blizzard 1230-IV fitted, I use four of the six slots on the Mediator 1200TX+ Black F. The positions below run from the top of the Tower downwards.
+
+| Position | PCI card |
+| --- | --- |
+| Top | Sapphire Radeon 9250 graphics card (128 MB) |
+| Second | Empty |
+| Third | Realtek 10/100 Mbps Ethernet card |
+| Fourth | Elbox Spider II USB 2.0 controller |
+| Fifth | Empty |
+| Bottom | TerraTec Promedia TT801-QD sound card |
 
 ## Rear panel and baseplate
 
@@ -108,7 +121,7 @@ WhichAmiga detected the 68060’s FPU, an active MMU, Gayle revision 13 and a ha
 
 WhichAmiga shows **2 MB of Chip RAM**. The system-wide Fast RAM reading appears to be **226,304 K (221 MiB)**. The [TF1260](https://www.retropassion.co.uk/product/tf1260-amiga-a1200/) carried 128 MB. The [Mediator can share Radeon memory with AmigaOS](https://www.elbox.com/downloads_mediator.html), which could account for the extra 93 MiB. I can’t confirm the setting from the photo.
 
-PCIInfo lists **nine functions across five cards**. I’ve used the numbers shown on screen. The physical slot order is still to check.
+PCIInfo lists **nine functions across five cards**. The numbers below follow the PCIInfo display. The photo doesn’t show which slots the cards occupied at the time.
 
 - **1** · ATI Radeon RV280, identified as a Radeon 9200 Pro / 9250, with 128 MB of video memory.
 - **2 to 4** · NEC USB 2.0 controller, consistent with my Spider II.
