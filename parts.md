@@ -58,6 +58,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| Stainless steel I/O backplates | [A2000 EATX](builds/a2000-eatx.md#build-diary) | Two plates for the standard ATX rear I/O opening. I confirmed receipt on 23 November 2026. | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
 | RTC62423A real-time clocks | [A2000 EATX](builds/a2000-eatx.md) | 10 × SOP-24 clock chips. | [AliExpress](https://www.aliexpress.com/item/1005010646086840.html) |
 | 15-pin VGA sockets | [A2000 EATX](builds/a2000-eatx.md) | 10 packs of 5 right-angle female sockets, 50 in total. | [AliExpress](https://www.aliexpress.com/item/1005005950949521.html) |
 | Corsair SF450 | [A2000 EATX](builds/a2000-eatx.md) | 450 W SFX power supply, 80 PLUS Gold. | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |

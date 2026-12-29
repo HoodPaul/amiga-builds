@@ -12,6 +12,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
 | Case | Black Fractal Design Focus G (FD-CA-FOCUS-BK-W). Original 5¼-inch cage removed and one clearance cut made. | Modified | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| Rear I/O plates | 2 × stainless steel A2000 EATX backplates for the standard ATX I/O opening. | On hand | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
 | Motherboard | Amiga 2000 EATX, Rev 3.1 build plan. Nine mounting holes line up with the tray. | PCB ordered | [Board project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
 | Real-time clock | RTC62423A in an SOP-24 package. | Bought | [AliExpress](https://www.aliexpress.com/item/1005010646086840.html) |
 | PSU | Corsair SF450, 450 W SFX, 80 PLUS Gold, with an SFX-to-ATX bracket. | On hand | [eBay listing](https://www.ebay.co.uk/itm/267565148163) |
@@ -83,6 +84,7 @@ The [conversion](../projects.md#keyboard-cases) involved lifting one transistor 
 ## Build diary
 
 - **November 2026** · Ordered the EATX PCB and started collecting parts for the N2630 and Bluster boards.
+- **17 November 2026** · I asked Ordyne for two stainless steel I/O backplates on AmiBay. I confirmed receipt on 23 November. Ordyne pointed out that alternative connectors may not line up with the cut-outs, which match the parts specified in the A2000 EATX bill of materials.
 - **18 November 2026** · I bought a Ratte Monitor Switch with cables from shaman on AmiBay. The seller posted it on 19 November and it arrived on 26 November.
 - **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive [drive carriers](#case-and-drive-fit) to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
