@@ -5,7 +5,7 @@
 
 I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
-[AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [WhichAmiga](#whichamiga-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [BlueSCSI speed](#workbench-drive-test) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+[RAM photos](#low-profile-ram) · [AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [WhichAmiga](#whichamiga-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [BlueSCSI speed](#workbench-drive-test) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
 ## Parts list
 
@@ -22,7 +22,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Fan and floppy power | SimonGk power distribution boards from [arymanx on AmiBay](https://www.amibay.com/members/arymanx.15647/). | Fitted | [Board details](#fan-and-floppy-drive-power) |
 | Accelerator | Phase 5 Blizzard 1230-IV with a 50 MHz Motorola MC68030RC50B and a [SCSI module](#blizzard-1230-iv-configuration). | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
 | FPU | Motorola MC68882RC50A floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
-| Fast RAM | 256 MB from two 128 MB Keystron 72-pin SIMMs rated at 50 ns. I fitted [a different version to each board](#blizzard-1230-iv-configuration). | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
+| Fast RAM | 256 MB from two 128 MB Keystron 72-pin SIMMs rated at 50 ns. [Compare the SIMM heights and see both boards](#low-profile-ram). | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
 | Real-time clocks | The Blizzard has its own clock. The second RTC sits on the A1200 motherboard clockport, to the right of the two Kickstart ROMs. | [Both fitted, timekeeping under investigation](#clock-check) | [Blizzard specifications](https://amiga.resource.cx/exp/blizzard1230mk4) · [iComp installation guide](https://wiki.icomp.de/wiki/RTC_module) |
 | Gayle adaptor | Separate Alinea Gayle adaptor. Nothing is connected to it. The [A1200 wedge](a1200.md) uses its own adaptor for reset. | Fitted | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
@@ -260,9 +260,9 @@ On **30 December 2026** I confirmed that the separate RTC plugs into the **A1200
 
 My parts list identifies the separate module as an iComp RTC. [Individual Computers](https://wiki.icomp.de/wiki/RTC_module) advises against using it on the motherboard clockport with an accelerator that has its own clock. The [motherboard clockport and accelerator share the clock select signal](https://www.ianstedman.co.uk/a1200-clockport-information/), so the two clocks could interfere with each other.
 
-With the Blizzard out of the Tower, I measured **2.65 V** across the tabbed coin cell beside the 68030. About three minutes later I measured **2.63 V**, a drop of 20 mV. I’ve left the cell and its charging circuit unchanged since purchase. I haven’t confirmed the cell’s part number.
+With the Blizzard out of the Tower, I measured **2.65 V** across the tabbed coin cell beside the 68030. About three minutes later it read **2.63 V**. A later reading was **2.60 V**, down 50 mV from the first measurement. I’ve left the cell and its charging circuit unchanged since purchase. I haven’t confirmed the cell’s part number.
 
-The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes a rechargeable battery that can fully discharge after six weeks without power. These two readings don’t tell me how long the cell can keep the clock running. I still need to check whether the Blizzard keeps time with the Tower unplugged and the separate RTC disconnected.
+The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes a rechargeable battery that can fully discharge after six weeks without power. These readings don’t tell me how long the cell can keep the clock running. I still need to check whether the Blizzard keeps time with the Tower unplugged and the separate RTC disconnected.
 
 ### Previous TF1260 configuration
 
@@ -293,6 +293,28 @@ On **30 December 2026** I took the Blizzard and its SCSI module out of the Tower
 | --- | --- | --- |
 | Blizzard 1230-IV | Motorola MC68030RC50B and MC68882RC50A, both 50 MHz | `MK16DS3232LPA-50` labelled for an angled socket |
 | Blizzard SCSI module | Symbios Logic 53CF94-2 controller and a 40.000 MHz oscillator | `MK16DS3232LP-50` labelled 32 × 32, non-parity |
+
+#### Low-profile RAM
+
+I laid the two 128 MB SIMMs side by side to show the difference in height. Both are rated at 50 ns. The extra **A** in `LPA-50` identifies the one I use on the Blizzard.
+
+<figure class="diary-photo">
+  <a href="../photos/diary/a1200-tower-keystron-simms.jpg"><img src="../photos/diary/a1200-tower-keystron-simms.jpg" alt="Low-angle view of the two Keystron SIMMs showing their different heights, with the labelled Blizzard SIMM above the SCSI SIMM" width="1440" height="1080" loading="lazy"></a>
+  <figcaption>The Blizzard SIMM is at the top, marked “for Angled socket”. The SCSI SIMM is below it. Compare how far the black chips stand above the green boards along the top edge of each SIMM. <a href="../photos/diary/a1200-tower-keystron-simms.jpg">View full size</a></figcaption>
+</figure>
+
+<div class="photo-pair">
+<figure class="diary-photo">
+  <a href="../photos/diary/a1200-tower-blizzard-simm.jpg"><img src="../photos/diary/a1200-tower-blizzard-simm.jpg" alt="Blizzard 1230-IV with the Keystron 128 MB SIMM to the right of the 68030 and the tabbed clock battery" width="1080" height="1440" loading="lazy"></a>
+  <figcaption><strong>Blizzard 1230-IV.</strong> I fitted the <code>MK16DS3232LPA-50</code> alongside the 68030 and the clock battery. <a href="../photos/diary/a1200-tower-blizzard-simm.jpg">View full size</a></figcaption>
+</figure>
+<figure class="diary-photo">
+  <a href="../photos/diary/a1200-tower-scsi-simm.jpg"><img src="../photos/diary/a1200-tower-scsi-simm.jpg" alt="Blizzard SCSI module with a Keystron 128 MB SIMM on the right and the Symbios Logic controller at the top left" width="1080" height="1440" loading="lazy"></a>
+  <figcaption><strong>Blizzard SCSI module.</strong> The <code>MK16DS3232LP-50</code> adds the second 128 MB, bringing the Tower to 256 MB of Fast RAM. <a href="../photos/diary/a1200-tower-scsi-simm.jpg">View full size</a></figcaption>
+</figure>
+</div>
+
+#### Tower configuration
 
 - **29 December 2026** · The Tower has a PAL A1200 Rev 2B motherboard. I bought the Blizzard 1230-IV with its SCSI module and a SIMM labelled **64 MB**.
   - I fitted the EVGA SuperNOVA 550 GM after the [rear panel photo](#rear-panel-and-baseplate) was taken.
