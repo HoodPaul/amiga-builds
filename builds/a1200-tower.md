@@ -5,7 +5,7 @@
 
 I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
-[AmigaShell results](#amigashell-results) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+[AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
 ## Parts list
 
@@ -174,6 +174,16 @@ I fitted two 128 MB SIMMs. The Fast RAM maximum in `Avail` was **255.5 MiB**, 51
 | `Version version.library FULL` | 40.42 | 18 February 1994 |
 | `Version C:SetPatch FILE FULL` | 43.7 | 28 August 1999 |
 
+### SysInfo with the Blizzard
+
+On **30 December 2026** I ran [SysInfo 4.4](https://sysinfo.d0.se/) in PAL High Res at 50 Hz. It reported **51.80 MHz** for the Blizzard’s 50 MHz 68030, detected the 68882 FPU and showed the 68030 MMU **in use**. The instruction and data caches were both on.
+
+| Accelerator | Dhrystones | MIPS | MFLOPS | Chip RAM speed vs A600 |
+| --- | --- | --- | --- | --- |
+| Blizzard 1230-IV | 8,439 | 8.80 | 1.32 | 3.28× |
+
+The Tower scored just over twice as high as my [PiStorm A1200 wedge](a1200.md#sysinfo-and-whichamiga) in the Chip RAM test. The wedge scored **1.57×** against the same reference A600.
+
 ### Mediator and network drivers
 
 On **30 December 2026** I checked the Mediator drivers in AmigaShell. `Version pci.library` returned **13.18**. I used `FILE FULL` to read the dates from the files on disk.
@@ -215,9 +225,9 @@ The mounted volumes were Workbench, Work, WHDLoad, Media, Games, RAM Disk, blank
 
 ### Clock check
 
-During the same check, `Date` returned `Friday 10-Feb-78 04:34:11`. That puts the system clock in February 1978 and explains why `Info` labelled most volume creation dates as `Future`.
+[SysInfo 4.4](#sysinfo-with-the-blizzard) reported **`CLOCK FOUND`**. In AmigaShell, `Date` returned `Friday 10-Feb-78 04:34:11`, which explains why `Info` labelled most volume creation dates as `Future`.
 
-The [Blizzard 1230-IV](https://amiga.resource.cx/exp/blizzard1230mk4) has its own battery-backed clock. My earlier notes also list an iComp RTC module. I’ll check whether the iComp module is still fitted when I next open the case. The system date alone doesn’t identify the cause.
+The [Blizzard 1230-IV](https://amiga.resource.cx/exp/blizzard1230mk4) has its own battery-backed clock. My earlier notes also list an iComp RTC module. I’ll check whether the iComp module is still fitted when I next open the case. These readings don’t tell me which clock SysInfo detected or whether it keeps time with the power off.
 
 ### Previous TF1260 configuration
 
