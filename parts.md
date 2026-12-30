@@ -124,7 +124,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
 | Amiga 1200 | [A1200](builds/a1200.md) | The original wedge has a Rev 1B motherboard with a fixed joystick port. | [eBay listing](https://www.ebay.co.uk/itm/168035607359) |
-| A1200 case and UK keycaps | [A1200](builds/a1200.md) | Black replacement case and matching UK keycaps fitted to the wedge. | [eBay listing](https://www.ebay.co.uk/itm/277578486288) |
+| A1200 case and UK keycaps | [A1200](builds/a1200.md) | Black replacement case with matching UK keycaps. The Accuratus label underneath reads `AMIGA1200-BLACK`. | [eBay listing](https://www.ebay.co.uk/itm/277578486288) |
 | A1200 mouse mat | [A1200 wedge](builds/a1200.md) | I keep the Amiga 1200 logo mouse mat with the wedge kit. | [AmigaKit MSEMATA12](https://www.amigakit.com/a1200-logo-branded-mouse-p-726.html) |
 | Rear panel | [A1200](builds/a1200.md) | Fitted the aluminium rear connector panel with its black inner face. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Rear-panel-for-Amiga-1200::1416.html) |
 | CA-PSU | [A1200](builds/a1200.md) | External power supply in use on the A1200 wedge. | [eBay listing](https://www.ebay.co.uk/itm/277493351885) |
@@ -138,7 +138,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | AmigaOS 3.2.2 ehide.device ROMs | [A1200 wedge](builds/a1200.md) | Unused. I no longer use a TF1260 in this machine. | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-3-2-2-rom-burning-service-for-amiga-a1200/) |
 | A1200 motherboard service | [A1200 wedge](builds/a1200.md#earlier-build-notes) | Jon cleaned and recapped the Rev 1B board and removed the RF modulator. The service label is dated 24 February 2026. | [JMC Electronics](https://www.jmc-electronics.co.uk/) |
 | Chinon FZ-354 | [A1200 wedge](builds/a1200.md#inside-the-a1200) | Jon serviced the original Japanese-made internal floppy drive. | [JMC Electronics](https://www.jmc-electronics.co.uk/) |
-| Noctua fans | [A1200 wedge](builds/a1200.md#inside-the-a1200) | Two 40 × 40 × 10 mm fans. I fitted one over the Indivision AGA MK3 and the other beside the PiStorm32 Lite. |  |
+| Vented trapdoor | [A1200 wedge](builds/a1200.md#trapdoor-and-cooling) | I printed this in black for the PiStorm32 Lite and Pi 4B. | [Similar design on Cults](https://cults3d.com/en/3d-model/gadget/amiga-1200-trap-pistorm32-pi4) |
+| Noctua NF-A4x10 FLX fans | [A1200 wedge](builds/a1200.md#trapdoor-and-cooling) | Two 40 × 40 × 10 mm fans rated at 12 V. I fitted one to the trapdoor and one over the Indivision AGA MK3. | [Noctua specifications](https://www.noctua.at/en/products/nf-a4x10-flx/specifications) |
 | Fan adaptor coupler | [A1200](builds/a1200.md) | I fitted the four-pin Berg coupler to the fan power adaptor. | [AmigaKit ADAPWRFLP](https://www.amigakit.com/floppy-power-berg-coupler-joiner-adapter-p-91296.html) |
 | Indivision AGA MK3 (wedge) | [A1200](builds/a1200.md) | I use the A1200/A4000T version for native video. The Tower has a separate unit from eBay. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Indivision-AGA-MK3-flickerfixer-for-AGA-Amigas::1357.html) |
 | Amiga HDMI Switch v2 | [A1200 wedge](builds/a1200.md) | Fitted and working. The HDMI part of the Ratte kit included a PLCC CIA adaptor, an FPC-to-MK3 cable for the A1200 and an RF mounting plate. | [highpuff on AmiBay](https://www.amibay.com/members/highpuff.6749/) |
