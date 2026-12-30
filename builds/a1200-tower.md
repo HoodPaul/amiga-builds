@@ -66,7 +66,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Kickstart | Kickstart 3.2.3 (47.115) on the Blizzard boot. | Verified | [AmigaShell results](#amigashell-results) |
 | Software | Workbench 3.1 setup with `workbench.library` 47.37 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) (AGS) 3.0 / 3.1 beta, customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
 | RTG software | P96 for the Radeon 9250 on the Elbox Mediator. | In use | [P96 documentation](https://wiki.icomp.de/wiki/P96) · [Software purchases](../parts.md#software) |
-| Patches and drivers | SetPatch 43.7, Radeon.card 2.23, fm801.audio 4.16 and spider.device 3.22. | Files checked | [Mediator and network drivers](#mediator-and-network-drivers) |
+| Patches and drivers | SetPatch 43.7, `pci.library` 13.18, `Radeon.card` 2.23, `fm801.audio` 4.16 and `spider.device` 3.22. | Versions checked | [Mediator and network drivers](#mediator-and-network-drivers) |
 
 ## Mediator PCI slot layout
 
@@ -176,16 +176,16 @@ I fitted two 128 MB SIMMs. The Fast RAM maximum in `Avail` was **255.5 MiB**, 51
 
 ### Mediator and network drivers
 
-On **30 December 2026** I used `Version` with `FILE FULL` to check the files on disk.
+On **30 December 2026** I checked the Mediator drivers in AmigaShell. `Version pci.library` returned **13.18**. I used `FILE FULL` to read the dates from the files on disk.
 
-| Component | File | Version displayed | File version date |
+| Component | File | Version | Release date |
 | --- | --- | --- | --- |
-| Mediator | `LIBS:pci.library` | 13.1 | 25 July 2025 |
+| Mediator | `LIBS:pci.library` | 13.18 | 25 July 2025 |
 | Radeon 9250 | `LIBS:Picasso96/Radeon.card` | 2.23 | 31 December 2014 |
 | TerraTec sound | `DEVS:AHI/fm801.audio` | 4.16 | 8 January 2019 |
 | Spider II USB | `DEVS:USBHardware/spider.device` | 3.22 | 16 September 2011 |
 
-[Elbox’s download list](https://www.elbox.com/downloads_mediator.html) gives **13.18** for the 25 July 2025 release of `pci.library`. My Shell photo shows **13.1**. I’ve kept the displayed number here until I can confirm the revision. Elbox also identifies the 4.16 audio driver as a test release.
+[Elbox’s download list](https://www.elbox.com/downloads_mediator.html) dates `pci.library` 13.18 to 25 July 2025 and lists `fm801.audio` 4.16 as a test release.
 
 I normally connect over [BlueSCSI Wi-Fi](https://bluescsi.com/docs/WiFi-Amiga) using DaynaPORT emulation. `List DEVS:Networks` showed the four files below. I used the [Elbox driver guide](https://www.elbox.com/mdg.html) to match the Ethernet drivers to the current and previous PCI cards. The listing alone doesn’t show which interface was active.
 
