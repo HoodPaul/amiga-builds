@@ -97,7 +97,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | A512 | [A500](builds/a500.md) | Fitted in the trapdoor as the carrier for the iComp real-time clock module. The ACE2b supplies the 2 MB of Chip RAM. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Ram-storage-media/A512-KB-memory-expansion-for-A500::816.html) |
 | PiStorm | [A500](builds/a500.md) | I fitted the accelerator and the A500/A500+ relocator. The original kit listing included a printed guide, a Pi 3 Model A+ and a 64 GB SD card with AmigaOS 3.2.3, applications and games. | [AMIGAstore.eu](https://amigastore.eu/853-pistorm.html) |
 | Raspberry Pi | [A500](builds/a500.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM for the PiStorm. Its [HDMI lead runs to a 3D-printed rear bracket](builds/a500.md#revision-6a-hardware-check). | [thepihut.com](https://thepihut.com/products/raspberry-pi-3-model-a-plus) |
-| PiStorm SD card | [A500](builds/a500.md) | I boot from a 128 GB SD card with a 64 GB image. | Personal stock |
+| PiStorm microSD card | [A500](builds/a500.md) | I boot Amiga Game Selector 3.1 from a 64 GB microSD card. | Personal stock |
 | RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | I donated the kit to Jon. It came with a Pi Zero W, a configured SD card and a Mini HDMI to HDMI cable. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
 | Enhanced Denise | [A500](builds/a500.md) | Commodore 8373R4PD ECS video chip on the Revision 6A board, with [two 20 × 20 × 20 mm heatsinks](builds/a500.md#revision-6a-hardware-check) fitted. | [eBay listing](https://www.ebay.co.uk/itm/800031992987) |
 | Chinon FB-354 | [A500](builds/a500.md#revision-6a-hardware-check) | Original internal floppy drive supplied by Jon. The JMC refurbishment label is dated 12 October 2025. | [JMC Electronics](https://www.jmc-electronics.co.uk/) |
@@ -110,10 +110,11 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | A600 dust cover | [A600](builds/a600.md) | Received and paired with the matching mouse mat. | [AmigaKit KEYCVRAM6](https://www.amigakit.com/a600-dust-cover-amiga-p-692.html) |
 | A600 mouse mat | [A600](builds/a600.md) | A600 logo mouse mat to go with the dust cover. | [AmigaKit MSEMATA60](https://www.amigakit.com/a600-logo-branded-mouse-p-727.html) |
 | PiStorm 600 | [A600](builds/a600.md) | PiStorm 600 accelerator with a downloadable guide. I use it for booting and Wi-Fi. | [AMIGAstore.eu](https://amigastore.eu/951-pistorm-600.html) |
-| Raspberry Pi and SD card | [A600](builds/a600.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM. I boot from a 128 GB SD card with a 64 GB image on the PiStorm 600. | Personal stock |
+| Raspberry Pi and microSD card | [A600](builds/a600.md) | Raspberry Pi 3 Model A+ with 512 MB of onboard RAM. I boot the PiStorm 600 from a 64 GB SanDisk Ultra microSD card. | Personal stock |
 | A604n | [A600](builds/a600.md) | Fitted in the A600 trapdoor. It adds 1 MB of Chip RAM and carries the RTC module. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a604n.html) |
 | FrameThrower 600 | [A600](builds/a600.md) | The Retro Ready FT600 passes native Amiga video through to HDMI on my PiStorm 600. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Mitsumi keyboard | [A600](builds/a600.md) | My Mitsumi A600 keyboard works with the black UK keycaps. | [eBay listing](https://www.ebay.co.uk/itm/800323963653) |
+| A600 LED board | [A600](builds/a600.md#rev-2d-hardware-check) | I fitted Sordan’s replacement board with three LEDs and a power cable connector. | [Sordan #610](https://sordan.ie/product/588/amiga-600-3x-led-replacement-with-power-cable-connector/) |
 | Keyboard membrane | [A600](builds/a600.md) | I bought a rigid replacement for the green Mitsumi type. The keyboard works without it. | [eBay listing](https://www.ebay.co.uk/itm/298384558174) |
 
 <a id="a1200-parts-to-match"></a>
@@ -282,7 +283,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Software | Machine | Use | Public links |
 | --- | --- | --- | --- |
-| [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.1 | [A500](builds/a500.md) · [A600](builds/a600.md) | Both PiStorm machines run AGS 3.1 from a 64 GB image on a 128 GB SD card. | [A500 results](builds/a500.md#amigashell-results) · [A600 results](builds/a600.md#amigashell-results) |
+| [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.1 | [A500](builds/a500.md) · [A600](builds/a600.md) | I use the same 64 GB AGS 3.1 image on both PiStorm machines, each with its own 64 GB microSD card. | [A500 results](builds/a500.md#amigashell-results) · [A600 results](builds/a600.md#amigashell-results) |
 | Workbench 3.1 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) | [A1200 wedge](builds/a1200.md) | I use AGS 3.0 / 3.1 beta on a 128 GB SD card with a 64 GB image. | [Build notes](projects.md#processors-and-expansion) |
 | Workbench 3.1 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I run AGS 3.0 / 3.1 beta on the Tower. I adapted its Workbench setup, PCI drivers and boot settings for the A4000D. | [Blizzard configuration](builds/a1200-tower.md#blizzard-1230-iv-configuration) |
 | [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.1 beta | [Raspberry Pi 500+](builds/emulated-amiga.md) | I use this for my standalone Amiga emulation setup. | [Software notes](builds/emulated-amiga.md#amiga-software) |
@@ -340,7 +341,6 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Samsung SFD-321B | Spare | 1.44 MB high-density floppy drive. | [eBay listing](https://www.ebay.co.uk/itm/407186111545) |
 | 44-pin IDE ribbon cable | Likely unused | 5 cm female-to-female cable for a 2½-inch IDE device. | [Sordan](https://sordan.ie/product/130/44-pin-25-inch-ide-hard-drive-tape-cable-female-to-female/) |
 | FDD and Molex power cable | Spare | Three female floppy power connectors and one female Molex connector. | [Sordan](https://sordan.ie/product/595/power-cable-3x-female-fdd--1x-female-molex-amiga-600-1200/) |
-| A600 LED board | Spare | Replacement board with three LEDs and a power cable connector for the A600. | [Sordan](https://sordan.ie/product/588/amiga-600-3x-led-replacement-with-power-cable-connector/) |
 | Fan power adaptors | Spare, unused | 2 × Alinea fan power adaptors with a 5 V or 12 V jumper setting. I ordered them without the optional splitter leads. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/Fan-power-adapter::1315.html) |
 | A1200 gel badges | Spare | Two black and silver case badges. Unused. | [AmigaKit A12GELBLK](https://www.amigakit.com/a1200-logo-filled-case-badge-blacksilver-p-91272.html) |
 | Black Boing Ball badge | Spare | Self-adhesive case badge with a black background. Unused. | [AmigaKit STKBDGBBB](https://www.amigakit.com/boing-ball-sticker-badge-black-p-1084.html) |
