@@ -213,14 +213,16 @@ On **30 December 2026** I checked the Mediator drivers in AmigaShell. `Version p
 
 [Elbox’s download list](https://www.elbox.com/downloads_mediator.html) dates `pci.library` 13.18 to 25 July 2025 and lists `fm801.audio` 4.16 as a test release.
 
-I normally connect over [BlueSCSI Wi-Fi](https://bluescsi.com/docs/WiFi-Amiga) using DaynaPORT emulation. `List DEVS:Networks` showed the four files below. I used the [Elbox driver guide](https://www.elbox.com/mdg.html) to match the Ethernet drivers to the current and previous PCI cards. The listing alone doesn’t show which interface was active.
+I normally use [BlueSCSI Wi-Fi](https://bluescsi.com/docs/WiFi-Amiga) through DaynaPORT emulation. I also have a wired connection through the Edimax card. I listed `DEVS:Networks` and ran `Version` with `FILE FULL` on those two drivers. This confirms the versions installed on disk. The listing doesn’t show which network connection was active.
 
-| Network driver | File size (bytes) | Intended use |
-| --- | --- | --- |
-| `scsidayna.device` | 20,232 | BlueSCSI v2 Wi-Fi |
-| `FastEthernet.device` | 7,024 | Current Edimax card (Realtek 8139 family) |
-| `MediatorNET.device` | 6,176 | Previous RTL8029AS card |
-| `prism2.device` | 42,760 | PCMCIA Wi-Fi |
+| Network driver | Version | File size (bytes) | Intended use |
+| --- | --- | --- | --- |
+| `scsidayna.device` | 1.5 | 20,232 | BlueSCSI v2 Wi-Fi |
+| `FastEthernet.device` | 1.25 | 7,024 | Edimax card (Realtek 8139 family) |
+| `MediatorNET.device` | Unchecked | 6,176 | Previous RTL8029AS card |
+| `prism2.device` | Unchecked | 42,760 | PCMCIA Wi-Fi |
+
+The [DaynaPORT 1.5 source](https://github.com/RobSmithDev/daynaport-amiga/blob/1.5/version.h) dates the driver to **9 March 2026**. Rob Smith [published the release](https://github.com/RobSmithDev/daynaport-amiga/releases/tag/1.5) on 19 April 2026. [Elbox](https://www.elbox.com/downloads_mediator.html) dates `FastEthernet.device` 1.25 to **21 November 2010**. I used its [driver guide](https://www.elbox.com/mdg.html) to match the two Ethernet drivers to my current and previous cards.
 
 ### Mounted drives
 
