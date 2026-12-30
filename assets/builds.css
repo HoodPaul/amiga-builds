@@ -100,6 +100,9 @@ th:nth-child(3) { width: 19% }
 th:last-child { width: 22% }
 body.reference th:nth-child(2) { width: 20% }
 body.reference th:nth-child(3) { width: 39% }
+/* Five or more columns share the available width instead of using the four-column split. */
+article th:first-child:nth-last-child(n+5),
+article th:first-child:nth-last-child(n+5) ~ th { width: auto }
 td:first-child { font-weight: 660; color: var(--ink) }
 td:nth-child(odd):not(:first-child) { color: #c8d2db }
 tr:nth-child(odd) { background: #171c21 }
