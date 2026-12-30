@@ -5,7 +5,7 @@
 
 I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
-[AmigaShell results](#amigashell-results) · [PCI cards](#mediator-pci-slot-layout) · [Storage](#mounted-drives) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+[AmigaShell results](#amigashell-results) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
 ## Parts list
 
@@ -66,7 +66,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Kickstart | Kickstart 3.2.3 (47.115) on the Blizzard boot. | Verified | [AmigaShell results](#amigashell-results) |
 | Software | Workbench 3.1 setup with `workbench.library` 47.37 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) (AGS) 3.0 / 3.1 beta, customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
 | RTG software | P96 for the Radeon 9250 on the Elbox Mediator. | In use | [P96 documentation](https://wiki.icomp.de/wiki/P96) · [Software purchases](../parts.md#software) |
-| System details | SetPatch 43.7 on disk. PCI driver versions still to check. | Partly checked | [AmigaShell results](#amigashell-results) |
+| Patches and drivers | SetPatch 43.7, Radeon.card 2.23, fm801.audio 4.16 and spider.device 3.22. | Files checked | [Mediator and network drivers](#mediator-and-network-drivers) |
 
 ## Mediator PCI slot layout
 
@@ -173,6 +173,28 @@ I fitted two 128 MB SIMMs. The Fast RAM maximum in `Avail` was **255.5 MiB**, 51
 | `Version workbench.library FULL` | 47.37 | 17 December 2022 |
 | `Version version.library FULL` | 40.42 | 18 February 1994 |
 | `Version C:SetPatch FILE FULL` | 43.7 | 28 August 1999 |
+
+### Mediator and network drivers
+
+On **30 December 2026** I used `Version` with `FILE FULL` to check the files on disk.
+
+| Component | File | Version displayed | File version date |
+| --- | --- | --- | --- |
+| Mediator | `LIBS:pci.library` | 13.1 | 25 July 2025 |
+| Radeon 9250 | `LIBS:Picasso96/Radeon.card` | 2.23 | 31 December 2014 |
+| TerraTec sound | `DEVS:AHI/fm801.audio` | 4.16 | 8 January 2019 |
+| Spider II USB | `DEVS:USBHardware/spider.device` | 3.22 | 16 September 2011 |
+
+[Elbox’s download list](https://www.elbox.com/downloads_mediator.html) gives **13.18** for the 25 July 2025 release of `pci.library`. My Shell photo shows **13.1**. I’ve kept the displayed number here until I can confirm the revision. Elbox also identifies the 4.16 audio driver as a test release.
+
+I normally connect over [BlueSCSI Wi-Fi](https://bluescsi.com/docs/WiFi-Amiga) using DaynaPORT emulation. `List DEVS:Networks` showed the four files below. I used the [Elbox driver guide](https://www.elbox.com/mdg.html) to match the Ethernet drivers to the current and previous PCI cards. The listing alone doesn’t show which interface was active.
+
+| Network driver | File size (bytes) | Intended use |
+| --- | --- | --- |
+| `scsidayna.device` | 20,232 | BlueSCSI v2 Wi-Fi |
+| `FastEthernet.device` | 7,024 | Current Edimax card (Realtek 8139 family) |
+| `MediatorNET.device` | 6,176 | Previous RTL8029AS card |
+| `prism2.device` | 42,760 | PCMCIA Wi-Fi |
 
 ### Mounted drives
 
