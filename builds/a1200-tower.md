@@ -20,9 +20,9 @@ The entries marked **Bought** still need checking against the installed hardware
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
 | Power adaptor | Blue ATX/SFX adaptor board with cable loom and power loopback. | Fitted, unused | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | Fan and floppy power | SimonGk power distribution boards from [arymanx on AmiBay](https://www.amibay.com/members/arymanx.15647/). | Fitted | [Board details](#fan-and-floppy-drive-power) |
-| Accelerator | Phase 5 Blizzard 1230-IV with a 50 MHz 68030 processor and a SCSI module. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
-| FPU | 68882 floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
-| Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
+| Accelerator | Phase 5 Blizzard 1230-IV with a 50 MHz Motorola MC68030RC50B and a [SCSI module](#blizzard-1230-iv-configuration). | Fitted | [eBay listing](https://www.ebay.co.uk/itm/358687801926) |
+| FPU | Motorola MC68882RC50A floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
+| Fast RAM | 256 MB from two 128 MB Keystron 72-pin SIMMs rated at 50 ns. I fitted [a different version to each board](#blizzard-1230-iv-configuration). | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
 | Real-time clocks | The Blizzard has its own clock. The second RTC sits on the A1200 motherboard clockport, to the right of the two Kickstart ROMs. | [Both fitted, timekeeping under investigation](#clock-check) | [Blizzard specifications](https://amiga.resource.cx/exp/blizzard1230mk4) · [iComp installation guide](https://wiki.icomp.de/wiki/RTC_module) |
 | Gayle adaptor | Separate Alinea Gayle adaptor. Nothing is connected to it. The [A1200 wedge](a1200.md) uses its own adaptor for reset. | Fitted | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
@@ -260,9 +260,9 @@ On **30 December 2026** I confirmed that the separate RTC plugs into the **A1200
 
 My parts list identifies the separate module as an iComp RTC. [Individual Computers](https://wiki.icomp.de/wiki/RTC_module) advises against using it on the motherboard clockport with an accelerator that has its own clock. The [motherboard clockport and accelerator share the clock select signal](https://www.ianstedman.co.uk/a1200-clockport-information/), so the two clocks could interfere with each other.
 
-The Blizzard had a **tabbed coin cell** beside the 68030 when I bought it. I haven’t changed the battery or its charging circuit since then. I haven’t identified the exact cell fitted to this card.
+With the Blizzard out of the Tower, I measured **2.65 V** across the tabbed coin cell beside the 68030. I’ve left the cell and its charging circuit unchanged since purchase. I haven’t confirmed the cell’s part number.
 
-I suspect the battery may be nearing the end of its life. The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes the factory battery as rechargeable and warns that six weeks or more without power can fully discharge it. The next check is to see whether the Blizzard keeps time with the Tower unplugged and the separate RTC removed.
+The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes a rechargeable battery that can fully discharge after six weeks without power. The reading alone doesn’t tell me how long the cell can keep the clock running. I still need to check whether the Blizzard keeps time with the Tower unplugged and the separate RTC disconnected.
 
 ### Previous TF1260 configuration
 
@@ -287,10 +287,17 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
 
 ### Blizzard 1230-IV configuration
 
+On **30 December 2026** I took the Blizzard and its SCSI module out of the Tower to [check the clock battery](#clock-check). With both boards out, I could read the chip markings and the labels on the two Keystron SIMMs. Each SIMM has 72 pins, holds 128 MB and is rated at 50 ns.
+
+| Board | Chips and clock speed | Keystron SIMM |
+| --- | --- | --- |
+| Blizzard 1230-IV | Motorola MC68030RC50B and MC68882RC50A, both 50 MHz | `MK16DS3232LPA-50` labelled for an angled socket |
+| Blizzard SCSI module | Symbios Logic 53CF94-2 controller and a 40.000 MHz oscillator | `MK16DS3232LP-50` labelled 32 × 32, non-parity |
+
 - **29 December 2026** · The Tower has a PAL A1200 Rev 2B motherboard. I bought the Blizzard 1230-IV with its SCSI module and a SIMM labelled **64 MB**.
   - I fitted the EVGA SuperNOVA 550 GM after the [rear panel photo](#rear-panel-and-baseplate) was taken.
   - The 68030 and 68882 FPU both run at 50 MHz.
-  - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
+  - I upgraded the Fast RAM from 64 MB to 256 MB with two 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
   - I use the Indivision AGA MK3 for native Amiga video and the Radeon 9250 for RTG graphics.
   - I fitted the Ratte Auto Monitor Switch for VGA in the Tower. It came in the [same kit as the wedge’s HDMI switch](a1200.md#build-diary). Both switches are working.
   - The TerraTec Promedia TT801-QD (version 1.0) and Elbox Spider II USB 2.0 are both working. I bought the Spider II from AMIGAstore.eu.
