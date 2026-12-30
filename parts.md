@@ -17,7 +17,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| RetroZen case kit | [A4000D](builds/a4000d.md) | Black replica desktop case, front bezel and Chieftec 250 W power supply bought together. The 500 W marking is on the case. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
+| RetroZen case kit | [A4000D](builds/a4000d.md) | I bought the black replica desktop case, front bezel and [Chieftec SFX-250VS 250 W power supply](builds/a4000d.md#power-supply) together. The 500 W marking is on the case. | [eBay UK listing](https://www.ebay.co.uk/itm/406695485994) · [RetroZen FP818B](https://retrozen.pl/en_US/p/REPLICA-AMIGA-4000D-CASE/1035) |
 | Rear I/O sticker | [A4000D](builds/a4000d.md#rear-io-sticker-and-audio-labels) | Listed separately at £12. I confirmed that the sticker fits the RetroZen case. The audio channel labels still need checking. | [Ordyne on AmiBay](https://www.amibay.com/threads/amiga-a4000-reproduction-case.2445280/) |
 | Amiga 4000 Replica Project Board Rev 2B | [A4000D](builds/a4000d.md) | I bought two boards from AMIGAstore.eu and used one in my A4000D. | [AMIGAstore.eu](https://amigastore.eu/en/903-amiga-4000-replica-proyect-board-rev-2b.html) |
 | Acill A4000 Rev B motherboard | Jon’s A4000 | JLCPCB made this board for Jon from the updated Acill Rev B Gerbers. | [JLCPCB](https://jlcpcb.com/) · [Acill project](https://github.com/Acill/A4000RevB) · [Updated Gerbers](https://github.com/Acill/A4000RevB/tree/master/Gerbers-JLCPCB) |
