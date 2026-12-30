@@ -223,7 +223,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | --- | --- | --- | --- |
 | A2048 | A500+ | I bought this expansion for an A500+ and later donated it to Jon. | [iComp](https://shop.icomp.de/index.php/en/shop/product/a2048.html) |
 | Dual floppy power leads | [A2000 EATX](builds/a2000-eatx.md) · [A4000D](builds/a4000d.md) | One two-way power lead for each build. I bought one from Amiga-Shop.net and one from AmigaKit (CABPWRFSP). I haven’t checked which machine has the AmigaKit lead. | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-cables-adapters/2-fold-disk-drive-power-cable::1206.html) · [AmigaKit CABPWRFSP](https://www.amigakit.com/floppy-splitter-power-cable-p-1030.html) |
-| Real-time clock modules | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Four iComp RTC modules. The A500 uses its A512, the A600 uses its A604n and the A1200 wedge carries its module on the Gayle adaptor. I fitted the fourth in the Tower. | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
+| Real-time clock modules | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200](builds/a1200.md) · [A1200 Tower](builds/a1200-tower.md) | Four iComp RTC modules. The A500 uses its A512, the A600 uses its A604n and the A1200 wedge carries its module on the Gayle adaptor. I originally recorded the fourth for the Tower and [still need to check whether it’s fitted](builds/a1200-tower.md#clock-check). | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 
 ## Board parts
 

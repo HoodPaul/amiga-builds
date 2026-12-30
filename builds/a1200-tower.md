@@ -5,7 +5,7 @@
 
 I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
-[Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+[AmigaShell results](#amigashell-results) · [PCI cards](#mediator-pci-slot-layout) · [Storage](#mounted-drives) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
 ## Parts list
 
@@ -24,7 +24,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | FPU | 68882 floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
-| Real-time clock | Individual Computers (iComp) RTC module. | Fitted | [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
+| Real-time clock | Built-in Blizzard clock and a separate iComp RTC listed in my earlier notes. | [iComp module to check](#clock-check) | [Blizzard specifications](https://amiga.resource.cx/exp/blizzard1230mk4) · [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
 | Gayle adaptor | Separate Alinea Gayle adaptor. Nothing is connected to it. The [A1200 wedge](a1200.md) uses its own adaptor for reset. | Fitted | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
 | Expansion | Elbox Mediator 1200TX+ Black F with six PCI slots. [Current PCI card layout](#mediator-pci-slot-layout) | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
@@ -63,10 +63,10 @@ The entries marked **Bought** still need checking against the installed hardware
 | Additional USB hubs | One blue GL850G and two GL850G boards with USB sockets. These are separate purchases from the sky-blue hub. | Bought | [Blue hub](https://www.aliexpress.com/item/1005003614172238.html) · [Hubs with sockets](https://www.aliexpress.com/item/1005005391073913.html) |
 | Mouse | Paicreate dual-mode wireless mouse with 2.4 GHz USB, Bluetooth 5.1 and a USB-C adaptor. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B0FZJS7T6D) · [USB adaptor](#keyboard-and-mouse) |
 | Joystick | Immortal Joystick V2 self-build kit (JL-BK-R-1-1). The stick is on the left and the buttons are on the right. The case is black with translucent red buttons and a matching ball top. | In use | [Joystick details](../parts.md#product-and-fit-references) |
-| Kickstart ROM | Kickstart 3.2.3 (47.115). | In use | |
-| Software | Workbench 3.1 with [Amiga Game Selector](https://www.amigagameselector.co.uk/) (AGS) 3.0 / 3.1 beta, customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
+| Kickstart | Kickstart 3.2.3 (47.115) on the Blizzard boot. | Verified | [AmigaShell results](#amigashell-results) |
+| Software | Workbench 3.1 setup with `workbench.library` 47.37 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) (AGS) 3.0 / 3.1 beta, customised for the Elbox Mediator. | In use | [Mediator hardware](../projects.md#processors-and-expansion) |
 | RTG software | P96 for the Radeon 9250 on the Elbox Mediator. | In use | [P96 documentation](https://wiki.icomp.de/wiki/P96) · [Software purchases](../parts.md#software) |
-| System details | Installed patches and PCI driver versions. | To record | |
+| System details | SetPatch 43.7 on disk. PCI driver versions still to check. | Partly checked | [AmigaShell results](#amigashell-results) |
 
 ## Mediator PCI slot layout
 
@@ -80,6 +80,21 @@ With the Blizzard 1230-IV fitted, I use four of the six slots on the Mediator 12
 | Fourth | Elbox Spider II USB 2.0 controller |
 | Fifth | Empty |
 | Bottom | TerraTec Promedia TT801-QD sound card (version 1.0) |
+
+### PCIInfo with the Blizzard
+
+On **30 December 2026** I ran `PCIInfo` with the Blizzard 1230-IV fitted. It listed **seven functions across four PCI cards**. The Spider II accounts for three entries and the TerraTec accounts for two. I matched the numbered entries on screen to the slots in the table above.
+
+| PCIInfo | Physical slot | Vendor and device ID | Function |
+| --- | --- | --- | --- |
+| 1 | Top | `1002:5960` | ATI RV280, identified as Radeon 9200 Pro / 9250 |
+| 2 | Third | `10EC:8139` | Realtek RTL-8100/8101L/8139 Fast Ethernet on the Edimax |
+| 3 and 4 | Fourth | `1033:0035` | Two NEC OHCI USB controllers on the Spider II |
+| 5 | Fourth | `1033:00E0` | NEC µPD72010x USB 2.0 controller on the Spider II |
+| 6 | Bottom | `1319:0801` | ForteMedia FM801 audio |
+| 7 | Bottom | `1319:0802` | ForteMedia FM801 game port |
+
+The [older TF1260 photo](#previous-tf1260-configuration) shows nine functions across five cards. It includes the earlier RTL8029AS Ethernet card and the Bt878 TV tuner. The current setup has the Edimax card and no tuner.
 
 ## Rear panel and baseplate
 
@@ -139,6 +154,49 @@ I originally considered using separate adaptors for the keyboard and mouse. I’
 
 ## Build diary
 
+### AmigaShell results
+
+On **30 December 2026** I checked the Tower with the **Blizzard 1230-IV** fitted. `ShowConfig` reported a 68030, a 68882 FPU and a 68030 MMU, along with AA PAL Alice and AA Lisa. The expansion IDs were `8512/17`, `2206/60` and `2206/188`.
+
+I fitted two 128 MB SIMMs. The Fast RAM maximum in `Avail` was **255.5 MiB**, 512 KiB below the nominal 256 MiB.
+
+| Memory | Available (bytes) | In use (bytes) | Maximum (bytes) |
+| --- | --- | --- | --- |
+| Chip | 2,013,384 | 79,672 | 2,093,056 |
+| Fast | 257,856,720 | 10,054,448 | 267,911,168 |
+| Total | 259,870,104 | 10,134,120 | 270,004,224 |
+
+`Version` reported **Kickstart 47.115 and Workbench 40.42**. The Workbench number matches `version.library`. When I queried `workbench.library` directly, it returned **47.37**.
+
+| Check | Version | Date reported |
+| --- | --- | --- |
+| `Version workbench.library FULL` | 47.37 | 17 December 2022 |
+| `Version version.library FULL` | 40.42 | 18 February 1994 |
+| `Version C:SetPatch FILE FULL` | 43.7 | 28 August 1999 |
+
+### Mounted drives
+
+All eight mounted devices in `Info` showed read/write access and **zero reported errors**. `CD0:` and `CF0:` were empty. I’ve kept the units and rounding from AmigaShell.
+
+| Device | Size | Used | Free | Full |
+| --- | --- | --- | --- | --- |
+| `DF0:` | 837K | 0K | 837K | 0% |
+| `DH0:` | 462.3M | 421.3M | 41.0M | 91% |
+| `DH1:` | 1.9G | 1.8G | 90.5M | 95% |
+| `DH2:` | 10.3G | 9.6G | 736.7M | 93% |
+| `DH3:` | 9.4G | 8.2G | 1.1G | 88% |
+| `DH4:` | 4.2G | 3.6G | 576.9M | 87% |
+| `RAM:` | 248.0M | 211K | 247.8M | 0% |
+| `UMSD:` | 57.7G | 169.7M | 57.6G | 0% |
+
+The mounted volumes were Workbench, Work, WHDLoad, Media, Games, RAM Disk, blank and 64GBUSB. I’ve listed the volumes separately because the photo cuts off the `Type` and `Name` columns.
+
+### Clock check
+
+During the same check, `Date` returned `Friday 10-Feb-78 04:34:11`. That puts the system clock in February 1978 and explains why `Info` labelled most volume creation dates as `Future`.
+
+The [Blizzard 1230-IV](https://amiga.resource.cx/exp/blizzard1230mk4) has its own battery-backed clock. My earlier notes also list an iComp RTC module. I’ll check whether the iComp module is still fitted when I next open the case. The system date alone doesn’t identify the cause.
+
 ### Previous TF1260 configuration
 
 Before I fitted the Blizzard 1230-IV, I ran a **TerribleFire TF1260** with a **Revision 6 Motorola MC68060 at 50 MHz**. The Workbench screen below shows the five PCI cards I used with that setup.
@@ -177,11 +235,11 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - The two StarTech 35BAYCF2IDE readers share one 45 cm Aquarius ribbon cable. The DVD-RW drive has its own 45 cm cable. I think I damaged and discarded the [other three Ultra ATA cables](../parts.md#a1200-tower-purchases) while trying to get the FastATA working.
   - I boot from the external BlueSCSI v2 using a 128 GB SanDisk microSD card I already had. I use CompactFlash as needed.
   - I run Kickstart 3.2.3 (47.115) and Workbench 3.1 with [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.0 / 3.1 beta. I adapted this setup for my [A4000D](a4000d.md), which also uses a Mediator.
-  - The AMIGAstore.eu modified ROMs are in the [wedge](a1200.md). The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare.
+  - The [32 GB CompactFlash card](../parts.md#spares-and-backups) is a spare.
   - I gave Jon the [AmigaKit buffered 4xIDE interface and FastIDE adaptor](../parts.md#previous-purchases-and-fallback-parts).
   - I mounted the Ratte switch on the StarTech serial card’s rear bracket and used one 30 cm VGA extension as a loop cable.
   - I use P96 for the Radeon 9250.
-  - I fitted an iComp RTC module and a separate Alinea Gayle adaptor. Nothing is connected to the Gayle adaptor.
+  - I fitted an Alinea Gayle adaptor and left it unconnected. I recorded an iComp RTC module at the time of the build. [Clock check](#clock-check)
   - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I used 10 × 10 × 10 mm aluminium heatsinks with thermal pads on the Mediator chips.
   - I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive. I connected the drive’s audio output to the TerraTec sound card with a separate internal lead.
   - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
