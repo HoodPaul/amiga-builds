@@ -156,7 +156,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Raspberry Pi Zero 2 W | [A1200](builds/a1200.md) | I use this board with pre-soldered colour-coded headers for clockport Wi-Fi on the wedge. | [eBay listing](https://www.ebay.co.uk/itm/198053590828) |
 | EasyADF transfer kit | [A1200](builds/a1200.md) | PCMCIA CompactFlash transfer kit. I bought the card separately. | [AmigaKit ADAPCMCFL](https://www.amigakit.com/easyadf-pcmcia-compact-flash-transfer-p-440.html) |
 | CompactFlash transfer card | [A1200](builds/a1200.md) | 4 GB card with Professional File System (PFS) for transferring files between the A1200 and my PC. | [AmigaKit HDDCF4A12](https://www.amigakit.com/a1200-compact-flash-card-p-91283.html) |
-| Small external Gotek | [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) | The A600 and A1200 wedge share this black FlashFloppy drive and its Sordan cable. The A500 uses the larger PLUS model. | [eBay listing](https://www.ebay.co.uk/itm/133034967949) |
+| Small external Gotek | [A600](builds/a600.md#small-external-gotek) · [A1200 wedge](builds/a1200.md#small-external-gotek) | The A600 and A1200 wedge share one black Gotek running FlashFloppy. It has an OLED display, two buttons and a Sordan cable. The A500 uses the larger PLUS model. | [eBay listing](https://www.ebay.co.uk/itm/133034967949) |
 
 ## A1200 Tower purchases
 
