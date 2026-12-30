@@ -47,11 +47,11 @@
     "id": "a4000d-ide-01",
     "title": "A4000D IDE expansion",
     "rev": "Rev 0.1",
-    "stage": "Submitted for manufacture",
-    "status": "Submitted for fabrication on 26 Oct 2026. Headers bought from AliExpress. Connector MPNs, alignment, physical fit and operation remain unverified. UK options are estimates, not the original purchases.",
+    "stage": "Fit and IDE tested",
+    "status": "Rev 0.1 fitted and worked on an A4000D. We needed IDEfix to detect both IDE channels. The UK connector options are estimates. The purchased headers came from AliExpress.",
     "advice": "Check the 40-way and 34-way sockets together for seating height and clearance. The UK connector choices are candidates only. Only the axial diodes have a supplier list.",
-    "source": "https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/93ed04cec5e87616178a9241a25757dfbfc4f92a/docs/ASSEMBLY.md",
-    "extra": "https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/93ed04cec5e87616178a9241a25757dfbfc4f92a/BOM.csv",
+    "source": "https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/f7fe90cc9ac64713ace52540bdf1da9aa4dec4fa/docs/ASSEMBLY.md",
+    "extra": "https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/f7fe90cc9ac64713ace52540bdf1da9aa4dec4fa/docs/HARDWARE-TEST-LOG.md",
     "group": "Our PCBs"
   },
   {
