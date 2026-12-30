@@ -315,9 +315,11 @@ I’ve combined repeat purchases of the same part for each project. For example,
 | Component | Status | Notes | Public link |
 | --- | --- | --- | --- |
 | Fractal Design Focus G | Spare | I bought this black case on eBay as a spare. The case I modified for the [A2000 EATX](builds/a2000-eatx.md) came from Amazon UK. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) |
-| A500 Rev 5 motherboard | Spare | 1989 board supplied without the custom chips. | [eBay listing](https://www.ebay.co.uk/itm/800405716772) |
-| Gary and Paula | A500 Rev 5 spares | I bought this pair for the spare Revision 5 motherboard when I was considering [trying the ACE2b on it](builds/a500.md#build-diary). | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
-| 8520 CIA chips | Spare | Pair of Rev 1 chips sold for the A500, A500+, A1500 and A2000. | [eBay listing](https://www.ebay.co.uk/itm/800388459685) |
+| A500 Rev 5 motherboard | Spare | I bought the 1989 board without custom chips. It now holds my [spare chip set](builds/a500.md#spare-a500-rev-5) and has 512 KB of onboard RAM. | [eBay listing](https://www.ebay.co.uk/itm/800405716772) |
+| Gary and Paula | A500 Rev 5 spares | I bought Gary 5719 and Paula 8364R7 for the spare Revision 5 motherboard when I was considering [trying the ACE2b on it](builds/a500.md#build-diary). | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
+| 8520 CIA chips | Spare | I have two MOS 8520A-1 chips in the spare A500. The listing covers the A500, A500+, A1500 and A2000. | [eBay listing](https://www.ebay.co.uk/itm/800388459685) |
+| A500 processor, ROM and custom chips | A500 Rev 5 spares | Motorola MC68000P8, Sharp Kickstart ROM, standard Denise 8362R8 and Fat Agnus. The Agnus marking looks like 8372A. | [Spare A500 inventory](builds/a500.md#spare-a500-rev-5) |
+| A502 trapdoor expansion | A500 spare | Separate 16-chip board with a coin cell. Likely the 512 KB model with a real-time clock. | [3-State A502/16 reference](https://amiga.resource.cx/exp/a502_16) |
 | AmigaOS 3.2.3 CompactFlash | Spare | 32 GB A1200 CompactFlash card with AmigaOS 3.2.3. | [AMIGAstore.eu](https://amigastore.eu/908-amigaos-321-cf-card.html) |
 | TF1260 | Spare | I kept this eBay A1200 accelerator as a spare. The [RetroPassion card](#previous-purchases-and-fallback-parts) went to Jon. | [eBay listing](https://www.ebay.co.uk/itm/298141031428) |
 | TF1260 active cooler | Spare | Originally bought for the TF1260. | [eBay listing](https://www.ebay.co.uk/itm/297775719159) |
