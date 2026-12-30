@@ -281,7 +281,8 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Software | Machine | Use | Public links |
 | --- | --- | --- | --- |
-| Workbench 3.1 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) | [A500](builds/a500.md) · [A600](builds/a600.md) · [A1200 wedge](builds/a1200.md) | I use AGS 3.0 / 3.1 beta on the three PiStorm builds. Each has a 128 GB SD card with a 64 GB image. | [Build notes](projects.md#processors-and-expansion) |
+| [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.1 | [A500](builds/a500.md) · [A600](builds/a600.md) | Both PiStorm machines run AGS 3.1 from a 64 GB image on a 128 GB SD card. | [A500 AmigaShell results](builds/a500.md#amigashell-results) |
+| Workbench 3.1 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) | [A1200 wedge](builds/a1200.md) | I use AGS 3.0 / 3.1 beta on a 128 GB SD card with a 64 GB image. | [Build notes](projects.md#processors-and-expansion) |
 | Workbench 3.1 and [Amiga Game Selector](https://www.amigagameselector.co.uk/) | [A1200 Tower](builds/a1200-tower.md) · [A4000D](builds/a4000d.md) | I run AGS 3.0 / 3.1 beta on the Tower. I adapted its Workbench setup, PCI drivers and boot settings for the A4000D. | [Blizzard configuration](builds/a1200-tower.md#blizzard-1230-iv-configuration) |
 | [Amiga Game Selector](https://www.amigagameselector.co.uk/) 3.1 beta | [Raspberry Pi 500+](builds/emulated-amiga.md) | I use this for my standalone Amiga emulation setup. | [Software notes](builds/emulated-amiga.md#amiga-software) |
 | AmigaOS 3.2 CD-ROM | [A1200 wedge](builds/a1200.md) | I bought the CD package with the A1200 LO/HI ROMs and two [32 GB SD cards](#a1200-purchases). | [RetroPassion](https://www.retropassion.co.uk/product/amigaos-32-cd-rom-only/) |
