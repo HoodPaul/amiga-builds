@@ -14,7 +14,7 @@
     "key": "A4000D",
     "style": "desktop",
     "kind": "Mediator desktop",
-    "summary": "A black RetroZen desktop with a Rev 2B replica motherboard from AMIGAstore.eu, an Elbox Mediator and a BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM.",
+    "summary": "In progress. The Rev 2B motherboard is with Jon for a change to the stacked serial and parallel ports so they fit the black RetroZen case. I tested the BFG9060 at 50 and 100 MHz.",
     "detail": true
   },
   {

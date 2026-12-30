@@ -9,7 +9,7 @@ I’m Paul. I keep build notes for six Amigas and a separate Raspberry Pi 500+ e
 | Machine | Build notes | Website |
 | --- | --- | --- |
 | [Amiga 2000 EATX](builds/a2000-eatx.md) | A Fractal Design Focus G with a custom three-drive caddy, an N2630 accelerator and parts from an A500+. | [View A2000](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html) |
-| [Amiga 4000D](builds/a4000d.md) | A black RetroZen desktop with a Rev 2B replica motherboard from AMIGAstore.eu, an Elbox Mediator and a BFG9060. I run the 68060 at 50 or 100 MHz with 144 MB of Fast RAM. | [View A4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) |
+| [Amiga 4000D](builds/a4000d.md) | In progress. The Rev 2B motherboard is with Jon for a change to the stacked serial and parallel ports so they fit the black RetroZen case. I tested the BFG9060 at 50 and 100 MHz. | [View A4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) |
 | [Amiga 500](builds/a500.md) | My Revision 6A A500 has a black A1200.NET case, 2 MB of Chip RAM from the ACE2b and 348 MiB of Fast RAM through the PiStorm. FrameThrower provides HDMI video. | [View A500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) |
 | [Amiga 600](builds/a600.md) | My A600 boots from a PiStorm 600 and uses a FrameThrower 600 for HDMI. The A604n brings Chip RAM to 2 MB and carries the clock. | [View A600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) |
 | [Amiga 1200](builds/a1200.md) | My black A1200 wedge has a Rev 1B motherboard, a PiStorm32 Lite with an 8 GB Pi 4B and an Indivision AGA MK3 for native video. A Pi Zero 2 W provides Wi-Fi through an A314-CP clockport adaptor. | [View A1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) |
