@@ -24,7 +24,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | FPU | 68882 floating-point unit running at 50 MHz. | Fitted | [Card specifications](https://bigbookofamigahardware.com/bboah/Product.aspx?id=151) |
 | Fast RAM | 256 MB from two matching 128 MB low-profile 72-pin SIMMs rated at 50 ns. I fitted one to the Blizzard 1230-IV and one to its SCSI module. | Fitted | [Keystron](https://keystron.com/products/128mb-72pin-50ns-low-profile-simm-ram-memory-fit-blizzard-scsi-kit-iv-for-1230-iv-1240-and-1260-accelerators-amiga?variant=32350435835986) |
 | Chip RAM | 2 MB. | Fitted | |
-| Real-time clock | Built-in Blizzard clock and a separate iComp RTC listed in my earlier notes. | [iComp module to check](#clock-check) | [Blizzard specifications](https://amiga.resource.cx/exp/blizzard1230mk4) · [iComp RTC](https://shop.icomp.de/index.php/en/shop/product/rtc-module.html) |
+| Real-time clocks | The Blizzard has its own clock. A separate RTC module is fitted on the clockport. | [Both fitted, timekeeping under investigation](#clock-check) | [Blizzard specifications](https://amiga.resource.cx/exp/blizzard1230mk4) · [iComp installation guide](https://wiki.icomp.de/wiki/RTC_module) |
 | Gayle adaptor | Separate Alinea Gayle adaptor. Nothing is connected to it. The [A1200 wedge](a1200.md) uses its own adaptor for reset. | Fitted | [Amiga-Shop.net](https://www.amiga-shop.net/en/Amiga-Hardware/Amiga-classic-hardware/Amiga-1200-Gayle-adapter::1065.html) |
 | Expansion | Elbox Mediator 1200TX+ Black F with six PCI slots. [Current PCI card layout](#mediator-pci-slot-layout) | Fitted | [Sordan](https://sordan.ie/product/795/mediator-pci-1200-tx-black-busboard-6x-pci-for-amiga-tower-elbox/) · [TX family](https://www.elbox.com/products/mediator_pci_1200_tx.html) |
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
@@ -256,7 +256,11 @@ All three figures match [`DH0:` in AmigaShell](#mounted-drives). SysInfo reporte
 
 [SysInfo 4.4](#sysinfo-with-the-blizzard) and [WhichAmiga 1.3.3](#whichamiga-with-the-blizzard) both detected a hardware clock. In AmigaShell, `Date` returned `Friday 10-Feb-78 04:34:11`, which explains why `Info` labelled most volume creation dates as `Future`.
 
-The [Blizzard 1230-IV](https://amiga.resource.cx/exp/blizzard1230mk4) has its own battery-backed clock. My earlier notes also list an iComp RTC module. I’ll check whether the iComp module is still fitted when I next open the case. Neither utility identified the clock it detected. I still need to check whether it keeps time with the power off.
+I confirmed on **30 December 2026** that the Tower has a separate clockport RTC as well as the [Blizzard 1230-IV’s built-in clock](https://amiga.resource.cx/exp/blizzard1230mk4). Neither utility identified which clock it detected.
+
+My parts list identifies the separate module as an iComp RTC. [Individual Computers](https://wiki.icomp.de/wiki/RTC_module) says its module only works on the A1200 motherboard clockport when the expansion slot is empty or the expansion has no clock of its own. The [motherboard clockport and accelerator share the clock select signal](https://www.ianstedman.co.uk/a1200-clockport-information/), so the two clocks could interfere with each other.
+
+I suspect the Blizzard battery may be at the end of its life. The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes the original battery as rechargeable and warns that six weeks or more without power can fully discharge it. I still need to check the battery fitted to this card and test whether the Blizzard keeps time on its own.
 
 ### Previous TF1260 configuration
 
@@ -300,7 +304,7 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
   - I gave Jon the [AmigaKit buffered 4xIDE interface and FastIDE adaptor](../parts.md#previous-purchases-and-fallback-parts).
   - I mounted the Ratte switch on the StarTech serial card’s rear bracket and used one 30 cm VGA extension as a loop cable.
   - I use P96 for the Radeon 9250.
-  - I fitted an Alinea Gayle adaptor and left it unconnected. I recorded an iComp RTC module at the time of the build. [Clock check](#clock-check)
+  - I fitted an Alinea Gayle adaptor and left it unconnected. The Tower also has a [separate clockport RTC](#clock-check).
   - I fitted the six-slot Mediator and the KA37 right-angle PCMCIA adaptor. I used 10 × 10 × 10 mm aluminium heatsinks with thermal pads on the Mediator chips.
   - I replaced the FastATA MK-V with an Elbox 4xEIDE’99 after stability problems. The 4xEIDE’99 runs the DVD-RW drive. I connected the drive’s audio output to the TerraTec sound card with a separate internal lead.
   - The [AmiKey1200](../parts.md#spares-and-backups) is a spare. I use the RISKYKVM board for the keyboard and mouse.
