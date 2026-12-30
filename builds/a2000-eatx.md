@@ -82,7 +82,7 @@ I built one [external keyboard](a4000d.md#shared-keyboard) for the A2000 EATX an
   </figure>
 </div>
 
-The [conversion](../projects.md#keyboard-cases) involved lifting one transistor leg on the keyboard PCB and using the correct cable pinout. The keyboard and cable work on my A4000D. I bought a [5-pin DIN to 6-pin mini-DIN adaptor](https://www.ebay.co.uk/itm/178306276619) for the A2000 EATX.
+For the [conversion](../projects.md#keyboard-cases) I used the correct cable pinout and lifted one leg of a transistor on the keyboard PCB. Jan Beta shows the [cable adaptor at 15:20](https://www.youtube.com/watch?v=57I-TQW23pg&t=920s) and the [transistor at 26:37](https://www.youtube.com/watch?v=57I-TQW23pg&t=1597s). The keyboard and cable work on my A4000D. I bought a [5-pin DIN to 6-pin mini-DIN adaptor](https://www.ebay.co.uk/itm/178306276619) for the A2000 EATX.
 
 ## Build diary
 

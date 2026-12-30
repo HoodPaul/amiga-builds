@@ -5,7 +5,7 @@
 
 I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
-[RAM photos](#low-profile-ram) · [AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [WhichAmiga](#whichamiga-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [BlueSCSI speed](#workbench-drive-test) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+[SPAG 11 video](#spag-11-video) · [RAM photos](#low-profile-ram) · [AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [WhichAmiga](#whichamiga-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [BlueSCSI speed](#workbench-drive-test) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
 ## Parts list
 
@@ -153,6 +153,12 @@ I bought two types of panel-mount USB extension for this setup. The [parts regis
 I originally considered using separate adaptors for the keyboard and mouse. I’ve kept the second board as a spare for possible use in the [A4000D](a4000d.md).
 
 ## Build diary
+
+### SPAG 11 video
+
+On **28 November 2026** I took the Tower to the Stamford Peterborough Amiga Group meet. Retro32’s *Merry Chipsmas* tour [shows the Tower at 14:00](https://www.youtube.com/watch?v=Gkw1VWg6-LM&t=840s), then moves across to [my A4000D components](a4000d.md#spag-11-video).
+
+[The conversation starts at 15:47](https://www.youtube.com/watch?v=Gkw1VWg6-LM&t=947s). We talk about the Blizzard 1230-IV and the Mediator. [At 17:21](https://www.youtube.com/watch?v=Gkw1VWg6-LM&t=1041s) we discuss the custom rear panel, power boards and USB keyboard and mouse adaptor. The visit to my table finishes at about 18:00.
 
 ### AmigaShell results
 
