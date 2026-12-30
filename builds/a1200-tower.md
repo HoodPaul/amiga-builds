@@ -5,7 +5,7 @@
 
 I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
-[AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+[AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [WhichAmiga](#whichamiga-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [BlueSCSI speed](#workbench-drive-test) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
 ## Parts list
 
@@ -51,7 +51,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Ultra ATA ribbon cables | Two 45 cm Aquarius 80-conductor IDE cables. One connects to the DVD-RW drive and the other serves both StarTech CompactFlash readers. | Two fitted | [Amazon UK](https://www.amazon.co.uk/dp/B00BJMB35E) · [AliExpress](https://www.aliexpress.com/item/1005006387956996.html) |
 | Previous IDE controller | Elbox FastATA 1200 MK-V CF/SATA. I removed it after stability problems in this Tower. The [four 40-pin Kickstart ROM sockets and angled riser](../parts.md#a1200-tower-purchases) I used as spacers are still attached. | Removed and unused | [Sordan](https://sordan.ie/product/793/fastata-elbox-1200-mk-v-cfsata-fast-ide-for-amiga-1200/) |
 | IDE controller | Elbox 4xEIDE’99 buffered interface for the DVD-RW drive. | In use | [Elbox 4xEIDE’99](https://shop.elbox.com/index.php?controller=product&id_product=21&rewrite=4xeide-99-interface) |
-| Boot settings | Numerical boot priority and individual device settings. | To record |  |
+| Boot settings | Workbench on `DH0:` uses `1230scsi.device`, unit 0, with 310 buffers. | Boot priority still to check | [Workbench drive test](#workbench-drive-test) |
 | Optical drive | DVD-RW drive connected to the Elbox 4xEIDE’99. | In use | [Controller details](../projects.md#networking-storage-and-drives) |
 | Optical drive audio cable | Internal audio lead from the DVD-RW drive to the TerraTec Promedia TT801-QD sound card. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/226580415428) |
 | Floppy emulator | The Gotek is the only floppy device. It has a custom 5¼-inch front panel and a grey LCD1602 display. | Fitted and working | [Panel parts](#gotek-front-panel) |
@@ -184,6 +184,22 @@ On **30 December 2026** I ran [SysInfo 4.4](https://sysinfo.d0.se/) in PAL High 
 
 The Tower scored just over twice as high as my [PiStorm A1200 wedge](a1200.md#sysinfo-and-whichamiga) in the Chip RAM test. The wedge scored **1.57×** against the same reference A600.
 
+### WhichAmiga with the Blizzard
+
+WhichAmiga 1.3.3 reported **50.0 MHz** for the MC68030, matching the Blizzard’s rated speed. It also detected the MC68882, confirmed the 68030 MMU was running and identified Picasso96 as the graphics system.
+
+| Check | WhichAmiga result |
+| --- | --- |
+| AGA chipset | PAL Alice 8374 (rev 3–4) and Lisa 4203 (rev 0) |
+| Other chips | Paula 8364 (rev 0) and Gayle (rev 13) |
+| Chip RAM | 2,048 KiB, compared with 2,044 KiB in `Avail` |
+| Fast RAM | 261,632 KiB (255.5 MiB), matching `Avail` |
+| System software | ROM 47.115, Workbench 40.42 and SetPatch 43.7 |
+
+WhichAmiga displayed `Kickstart unknown` alongside 47.115. The version number matches [AmigaShell](#amigashell-results) and SysInfo.
+
+WhichAmiga called the graphics card an RV280 Radeon 9200 Pro. [PCIInfo](#pciinfo-with-the-blizzard) listed both the 9200 Pro and the 9250 under the same ID, `1002:5960`. I’ve kept the Sapphire Radeon 9250 in my parts list.
+
 ### Mediator and network drivers
 
 On **30 December 2026** I checked the Mediator drivers in AmigaShell. `Version pci.library` returned **13.18**. I used `FILE FULL` to read the dates from the files on disk.
@@ -213,7 +229,7 @@ All eight mounted devices in `Info` showed read/write access and **zero reported
 | Device | Size | Used | Free | Full |
 | --- | --- | --- | --- | --- |
 | `DF0:` | 837K | 0K | 837K | 0% |
-| `DH0:` | 462.3M | 421.3M | 41.0M | 91% |
+| `DH0:` [Workbench](#workbench-drive-test) | 462.3M | 421.3M | 41.0M | 91% |
 | `DH1:` | 1.9G | 1.8G | 90.5M | 95% |
 | `DH2:` | 10.3G | 9.6G | 736.7M | 93% |
 | `DH3:` | 9.4G | 8.2G | 1.1G | 88% |
@@ -221,13 +237,24 @@ All eight mounted devices in `Info` showed read/write access and **zero reported
 | `RAM:` | 248.0M | 211K | 247.8M | 0% |
 | `UMSD:` | 57.7G | 169.7M | 57.6G | 0% |
 
-The mounted volumes were Workbench, Work, WHDLoad, Media, Games, RAM Disk, blank and 64GBUSB. I’ve listed the volumes separately because the photo cuts off the `Type` and `Name` columns.
+The other mounted volumes were Work, WHDLoad, Media, Games, RAM Disk, blank and 64GBUSB. The photo cuts off the `Type` and `Name` columns, so I’ve left the other device names and volumes separate.
+
+### Workbench drive test
+
+On **30 December 2026** SysInfo 4.4 measured **6,144,000 bytes/s** (6.144 MB/s) on the external BlueSCSI v2 connected to the Blizzard SCSI module. The Workbench volume uses `1230scsi.device`, unit **0**, with **310 buffers**.
+
+| Workbench volume | Total | Used | Free |
+| --- | --- | --- | --- |
+| 512-byte blocks | 946,776 | 862,734 | 84,042 |
+| Capacity | 462.3 MiB | 421.3 MiB | 41.0 MiB |
+
+All three figures match [`DH0:` in AmigaShell](#mounted-drives). SysInfo reported `Disk OK, Read/Write` and **zero disk errors**. Its separate drive type field said `Not a DOS Disk`, so I’ve left the filesystem type unconfirmed.
 
 ### Clock check
 
-[SysInfo 4.4](#sysinfo-with-the-blizzard) reported **`CLOCK FOUND`**. In AmigaShell, `Date` returned `Friday 10-Feb-78 04:34:11`, which explains why `Info` labelled most volume creation dates as `Future`.
+[SysInfo 4.4](#sysinfo-with-the-blizzard) and [WhichAmiga 1.3.3](#whichamiga-with-the-blizzard) both detected a hardware clock. In AmigaShell, `Date` returned `Friday 10-Feb-78 04:34:11`, which explains why `Info` labelled most volume creation dates as `Future`.
 
-The [Blizzard 1230-IV](https://amiga.resource.cx/exp/blizzard1230mk4) has its own battery-backed clock. My earlier notes also list an iComp RTC module. I’ll check whether the iComp module is still fitted when I next open the case. These readings don’t tell me which clock SysInfo detected or whether it keeps time with the power off.
+The [Blizzard 1230-IV](https://amiga.resource.cx/exp/blizzard1230mk4) has its own battery-backed clock. My earlier notes also list an iComp RTC module. I’ll check whether the iComp module is still fitted when I next open the case. Neither utility identified the clock it detected. I still need to check whether it keeps time with the power off.
 
 ### Previous TF1260 configuration
 
