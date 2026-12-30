@@ -260,7 +260,9 @@ On **30 December 2026** I confirmed that the separate RTC plugs into the **A1200
 
 My parts list identifies the separate module as an iComp RTC. [Individual Computers](https://wiki.icomp.de/wiki/RTC_module) advises against using it on the motherboard clockport with an accelerator that has its own clock. The [motherboard clockport and accelerator share the clock select signal](https://www.ianstedman.co.uk/a1200-clockport-information/), so the two clocks could interfere with each other.
 
-I suspect the Blizzard battery may be at the end of its life. The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes the original battery as rechargeable and warns that six weeks or more without power can fully discharge it. I still need to check the battery fitted to this card and test whether the Blizzard keeps time on its own.
+The Blizzard had a **tabbed coin cell** beside the 68030 when I bought it. I haven’t changed the battery or its charging circuit since then. I haven’t identified the exact cell fitted to this card.
+
+I suspect the battery may be nearing the end of its life. The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes the factory battery as rechargeable and warns that six weeks or more without power can fully discharge it. The next check is to see whether the Blizzard keeps time with the Tower unplugged and the separate RTC removed.
 
 ### Previous TF1260 configuration
 
@@ -285,7 +287,7 @@ PCIInfo lists **nine functions across five cards**. The numbers below follow the
 
 ### Blizzard 1230-IV configuration
 
-- **29 December 2026** · The Tower has a PAL A1200 Rev 2B motherboard. The Blizzard 1230-IV originally came with 64 MB of RAM and the SCSI module.
+- **29 December 2026** · The Tower has a PAL A1200 Rev 2B motherboard. I bought the Blizzard 1230-IV with its SCSI module and a SIMM labelled **64 MB**.
   - I fitted the EVGA SuperNOVA 550 GM after the [rear panel photo](#rear-panel-and-baseplate) was taken.
   - The 68030 and 68882 FPU both run at 50 MHz.
   - I upgraded the Fast RAM from 64 MB to 256 MB with two matching 128 MB SIMMs from Keystron. The Tower also has 2 MB of Chip RAM.
