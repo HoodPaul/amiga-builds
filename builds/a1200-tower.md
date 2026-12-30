@@ -260,9 +260,9 @@ On **30 December 2026** I confirmed that the separate RTC plugs into the **A1200
 
 My parts list identifies the separate module as an iComp RTC. [Individual Computers](https://wiki.icomp.de/wiki/RTC_module) advises against using it on the motherboard clockport with an accelerator that has its own clock. The [motherboard clockport and accelerator share the clock select signal](https://www.ianstedman.co.uk/a1200-clockport-information/), so the two clocks could interfere with each other.
 
-With the Blizzard out of the Tower, I measured **2.65 V** across the tabbed coin cell beside the 68030. I’ve left the cell and its charging circuit unchanged since purchase. I haven’t confirmed the cell’s part number.
+With the Blizzard out of the Tower, I measured **2.65 V** across the tabbed coin cell beside the 68030. About three minutes later I measured **2.63 V**, a drop of 20 mV. I’ve left the cell and its charging circuit unchanged since purchase. I haven’t confirmed the cell’s part number.
 
-The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes a rechargeable battery that can fully discharge after six weeks without power. The reading alone doesn’t tell me how long the cell can keep the clock running. I still need to check whether the Blizzard keeps time with the Tower unplugged and the separate RTC disconnected.
+The [Phase 5 manual, page VIII](https://amiga.resource.cx/manual/Blizzard1230IV.pdf#page=11) describes a rechargeable battery that can fully discharge after six weeks without power. These two readings don’t tell me how long the cell can keep the clock running. I still need to check whether the Blizzard keeps time with the Tower unplugged and the separate RTC disconnected.
 
 ### Previous TF1260 configuration
 
