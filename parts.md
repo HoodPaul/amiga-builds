@@ -62,7 +62,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Machine or project | Purchase record | Public link |
 | --- | --- | --- | --- |
-| Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| Fractal Design Focus G | [A2000 EATX](builds/a2000-eatx.md) | Black mid-tower case, FD-CA-FOCUS-BK-W. I removed the original drive cage to fit the EATX build. | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Stainless steel I/O backplates | [A2000 EATX](builds/a2000-eatx.md#build-diary) | Two plates for the standard ATX rear I/O opening. I confirmed receipt on 23 November 2026. I fitted one in the Focus G and the connector cut-outs line up. | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
 | RTC62423A real-time clocks | [A2000 EATX](builds/a2000-eatx.md) | 10 × SOP-24 clock chips. | [AliExpress](https://www.aliexpress.com/item/1005010646086840.html) |
 | 15-pin VGA sockets | [A2000 EATX](builds/a2000-eatx.md) | 10 packs of 5 right-angle female sockets, 50 in total. | [AliExpress](https://www.aliexpress.com/item/1005005950949521.html) |
@@ -314,6 +314,7 @@ I’ve combined repeat purchases of the same part for each project. For example,
 
 | Component | Status | Notes | Public link |
 | --- | --- | --- | --- |
+| Fractal Design Focus G | Spare | I bought this black case on eBay as a spare. The case I modified for the [A2000 EATX](builds/a2000-eatx.md) came from Amazon UK. | [eBay listing](https://www.ebay.co.uk/itm/327179875937) |
 | A500 Rev 5 motherboard | Spare | 1989 board supplied without the custom chips. | [eBay listing](https://www.ebay.co.uk/itm/800405716772) |
 | Gary and Paula | A500 Rev 5 spares | I bought this pair for the spare Revision 5 motherboard when I was considering [trying the ACE2b on it](builds/a500.md#build-diary). | [eBay listing](https://www.ebay.co.uk/itm/800030727683) |
 | 8520 CIA chips | Spare | Pair of Rev 1 chips sold for the A500, A500+, A1500 and A2000. | [eBay listing](https://www.ebay.co.uk/itm/800388459685) |

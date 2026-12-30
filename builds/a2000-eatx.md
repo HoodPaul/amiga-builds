@@ -13,7 +13,7 @@ The board and expansion cards are at different stages. **Parts ready** means the
 
 | Part | Specification | Status | Source |
 | --- | --- | --- | --- |
-| Case | Black Fractal Design Focus G (FD-CA-FOCUS-BK-W). Original 5¼-inch cage removed and one clearance cut made. | Modified | [eBay listing](https://www.ebay.co.uk/itm/327179875937) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
+| Case | Black Fractal Design Focus G (FD-CA-FOCUS-BK-W). Original 5¼-inch cage removed and one clearance cut made. | Modified | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) · [Fractal Design](https://www.fractal-design.com/products/cases/focus/focus-g/black/) |
 | Rear I/O plates | I bought two stainless steel backplates. I fitted one to the Focus G and the connector cut-outs line up. | One fitted | [Ordyne on AmiBay](https://www.amibay.com/threads/a2000-eatx-io-back-plates-metal.2462107/) |
 | Motherboard | Amiga 2000 EATX, Rev 3.1 build plan. Nine mounting holes line up with the tray. | PCB ordered | [Board project](https://github.com/jasonsbeer/Amiga-2000-EATX) |
 | Real-time clock | RTC62423A in an SOP-24 package. | Bought | [AliExpress](https://www.aliexpress.com/item/1005010646086840.html) |
@@ -91,13 +91,14 @@ The [conversion](../projects.md#keyboard-cases) involved lifting one transistor 
 - **18 November 2026** · I bought a Ratte Monitor Switch with cables from shaman on AmiBay. The seller posted it on 19 November and it arrived on 26 November. I’m keeping it as a [spare](../parts.md#spares-and-backups).
 - **December 2026** · Trial-fitted the motherboard in the Focus G and printed successive [drive carriers](#case-and-drive-fit) to check the hole positions.
 - **23 December 2026** · Published the drive caddy and power distribution mount.
-- **29 December 2026** · Matched the Focus G case and SF450 power supply to their original listings. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
+- **29 December 2026** · Matched the SF450 power supply to its original listing. I also recorded the Mitsumi keyboard and DIN adaptor for the [shared A4000D keyboard](a4000d.md#shared-keyboard).
   - I bought a CY-SA-101 converter for the slimline SATA optical drive in the top bay.
   - I ordered the 50 cm slimline SATA lead for the top bay and bought a 50 cm ATX extension. I’ve listed the N2630 components and the separate GBAPII++ chips under [board parts](../parts.md#board-parts).
   - I confirmed the fit of the stainless steel backplate and checked that my four-pin peripheral lead is compatible with the SF450.
   - The Buddha is my first choice for IDE. I also ordered a RIPPLE IDE from RetroZen.
   - iComp shipped the Indivision ECS V4. I’ll use it in place of the standard Denise for native video, alongside the GBAPII++ for RTG graphics. Our Rev 8 RGBtoHDMI board with a separate Paula audio feed is optional. I have the RGB2HDMI DX as a fallback.
   - I set aside a 60 cm dual-drive ribbon cable and a separate two-way floppy power lead for the Samsung floppy drive and Gotek.
+- **30 December 2026** · I bought the Focus G I modified for this build from Amazon UK. I kept the one I bought on eBay as a [spare](../parts.md#spares-and-backups).
 
 ## Still to check
 
