@@ -56,7 +56,7 @@ Some boards belong to one machine. Others have more than one build on the bench.
 | Project | Machine | What it does | Source |
 | --- | --- | --- | --- |
 | RGB2HDMI Amiga 500 Angled | [A500](builds/a500.md) | I donated the angled RGB2HDMI kit to Jon. It had its own Pi Zero W and configured SD card. | [AMIGAstore.eu](https://amigastore.eu/963-rgb2hdmi-amiga-500-angled.html) |
-| FrameThrower | [A500](builds/a500.md) | I use FrameThrower with the PiStorm for HDMI output from the A500. | [PiStorm project](https://github.com/PiStorm/Framethrower_Denise) |
+| FrameThrower | [A500](builds/a500.md) | FrameThrower lets me display the A500’s native video through the Raspberry Pi. An HDMI lead connects the Pi to the socket in the [3D-printed rear bracket](builds/a500.md#revision-6a-hardware-check). | [PiStorm project](https://github.com/PiStorm/Framethrower_Denise) |
 | FrameThrower 600 | [A600](builds/a600.md) | The Retro Ready FT600 passes native video through to HDMI on the PiStorm 600. | [eBay listing](https://www.ebay.co.uk/itm/168308383569) |
 | Indivision ECS V4 | [A2000 EATX](builds/a2000-eatx.md) | I’ll use the OCS/ECS version in place of the standard Denise for native Amiga video. | [iComp shop](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=OCS_ECS) · [Manual](https://wiki.icomp.de/wiki/Indivision_ECS_V4) |
 | Indivision AGA MK3 (A4000D) | [A4000D](builds/a4000d.md) | Converts the Amiga’s native AGA video for a monitor with a VGA or digital input. | [iComp guide](https://wiki.icomp.de/wiki/Indivision_AGA_MK3) · [iComp store](https://shop.icomp.de/en/shop/product/Flickerfixer_Scandoubler.html?flifi_type=A4000D%2FCD32) |
