@@ -1,0 +1,54 @@
+name: Refresh hardware designs
+
+on:
+  schedule:
+    - cron: '37 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - _data/designs.json
+      - designs.html
+      - .github/designs/**
+      - .github/workflows/hardware-designs.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: hardware-designs
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'HoodPaul/amiga-builds' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Test project discovery and visibility
+        run: node --test .github/designs/refresh.test.cjs
+      - name: Read public Amiga repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/designs/refresh.cjs
+      - name: Commit only the generated index and request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- _data/github_designs.json
+          if git diff --cached --quiet; then
+            echo 'Project index already up to date.'
+            # A manual run can retry a previous Pages build without a dummy commit.
+            if [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then exit 0; fi
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh the public hardware project index'
+            git push origin HEAD:main
+          fi
+          # GITHUB_TOKEN pushes alone do not rebuild a branch-published Pages site.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'

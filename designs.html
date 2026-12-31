@@ -4,6 +4,9 @@ title: Our hardware designs
 description: Boards, memory modules and 3D-printed parts for classic Amigas by Paul Hood and Jon at JMC Electronics, with design files and hardware test results.
 designs: true
 ---
+{% assign catalogue = site.data.github_designs %}
+{% assign groups = site.data.designs %}
+{% if catalogue.more %}{% assign groups = groups | push: catalogue.more %}{% endif %}
 <section class="intro designs-intro" aria-labelledby="designs-title">
   <div>
     <span class="eyebrow">Amiga &nbsp; / &nbsp; UKC + JMC</span>
@@ -12,34 +15,52 @@ designs: true
     <p>Most of these projects started with a problem on my <a href="{{ '/builds/a2000-eatx.html' | relative_url }}">A2000 EATX</a> or <a href="{{ '/builds/a4000d.html' | relative_url }}">A4000D</a>, from fitting a DVD drive above a floppy drive and a Gotek to reusing memory chips from damaged SIMMs.</p>
   </div>
   <div class="quick" role="navigation" aria-label="On this page">
-    {% for group in site.data.designs %}
+    {% for group in groups %}
+    {% unless catalogue == nil or catalogue.visible contains group.id %}{% continue %}{% endunless %}
     <a href="#{{ group.id }}">{{ group.title }} <span aria-hidden="true">↓</span></a>
     {% endfor %}
   </div>
 </section>
-{% for group in site.data.designs %}
+{% for group in groups %}
+{% unless catalogue == nil or catalogue.visible contains group.id %}{% continue %}{% endunless %}
 <section id="{{ group.id }}" aria-labelledby="{{ group.id }}-title">
   <h2 id="{{ group.id }}-title" class="rule">{{ group.title }}</h2>
+  {% if group.id == 'more-projects' %}
+  <p class="design-note">These public projects come from <a href="https://github.com/HoodPaul">my GitHub account</a>. Check each repository for the original authors, current revision and test results.</p>
+  {% endif %}
   {% if group.note %}<div class="design-note">{{ group.note | markdownify }}</div>{% endif %}
   <div class="cards designs-grid">
     {% for project in group.projects %}
+    {% assign current = catalogue.featured[project.id] %}
+    {% if catalogue and current == nil and group.id != 'more-projects' %}{% continue %}{% endif %}
     <article class="card" id="{{ project.id }}" aria-labelledby="{{ project.id }}-name">
       <div class="design-view diagram">
+        {% if group.id == 'more-projects' %}
+        <a href="{{ project.picture | escape }}" aria-label="View full size: {{ project.alt | escape }}">
+          <img src="{{ project.picture | escape }}" alt="{{ project.alt | escape }}" loading="lazy">
+        </a>
+        {% else %}
         {% for image in project.images %}
         <a href="{{ image.path | relative_url }}" aria-label="View full size: {{ image.alt | escape }}">
           <img src="{{ image.path | relative_url }}" alt="{{ image.alt | escape }}" width="{{ image.width }}" height="{{ image.height }}"{% unless project.id == 'ppc-carrier' or project.id == 'ide-expansion' %} loading="lazy"{% endunless %}>
         </a>
         {% endfor %}
+        {% endif %}
       </div>
       <div class="caption">
         <span class="eyebrow">{{ project.status | escape }}</span>
         <h3 id="{{ project.id }}-name">{{ project.name | escape }}</h3>
+        {% if group.id == 'more-projects' %}
+        <p>{{ project.description | escape }}</p>
+        {% else %}
         {{ project.description | markdownify }}
+        {% endif %}
         <div class="design-links">
-          <a href="{{ project.repo }}" aria-label="{{ project.name | escape }} on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="{{ current.url | default: project.repo | escape }}" aria-label="{{ project.name | escape }} on GitHub">GitHub <span aria-hidden="true">↗</span></a>
           {% for link in project.links %}
-          {% assign first_char = link.href | slice: 0 %}
-          <a href="{% if first_char == '/' %}{{ site.baseurl }}{% endif %}{{ link.href | escape }}">{{ link.label | escape }}</a>
+          {% assign destination = current.links[link.href] | default: link.href %}
+          {% assign first_char = destination | slice: 0 %}
+          <a href="{% if first_char == '/' %}{{ site.baseurl }}{% endif %}{{ destination | escape }}">{{ link.label | escape }}</a>
           {% endfor %}
         </div>
       </div>

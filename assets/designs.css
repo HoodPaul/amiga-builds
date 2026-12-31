@@ -40,3 +40,8 @@
 #printed-parts .design-view { aspect-ratio: 1.55 }
 #printed-parts .design-view a { height: 100% }
 #printed-parts .design-view img { height: 100%; object-fit: cover }
+
+/* Repository previews may be wide, tall or have long unbroken titles. */
+#more-projects .design-view a { height: 100%; min-height: 0 }
+#more-projects .design-view img { height: 100%; object-fit: contain }
+#more-projects .caption { overflow-wrap: anywhere }

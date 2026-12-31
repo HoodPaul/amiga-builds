@@ -8,6 +8,18 @@ Keep an exact public item link when known. Record whether a part is planned, ord
 
 [Projects](projects.md) connects boards to builds. [Parts and suppliers](parts.md) holds original listings separately from alternative or reference links. The home page summaries live in [_data/machines.json](_data/machines.json).
 
+## Our hardware designs
+
+[Refresh hardware designs](https://github.com/HoodPaul/amiga-builds/actions/workflows/hardware-designs.yml) checks the public HoodPaul repositories at 00:37, 06:37, 12:37 and 18:37 UTC. It also runs on relevant pushes to `main`. GitHub can delay scheduled jobs. To refresh immediately, select **Run workflow** on `main`. A manual run also requests a fresh Pages build if the index already matches.
+
+Use an `amiga-` name or add the `amiga` topic to a public repository. As on the profile, names such as `my-amiga-board`, topics such as `amiga-4000` and `commodore-amiga`, and public forks also qualify. The profile and build website exclude themselves. Only mark a project public when it is ready to share.
+
+New repositories appear under **More Amiga projects** on [Our hardware designs](https://hoodpaul.github.io/amiga-builds/designs.html). A short README heading sets the title. The About description supplies the summary. Use `profile.png`, `profile.jpg` or `profile.webp` in the root or `docs/` (up to 8 MB) for a specific image. Otherwise the script looks for a local README picture, a preview file or GitHub’s repository preview. It does not infer test results or authorship.
+
+Keep the featured cards in [designs.json](_data/designs.json). To feature a discovered project, follow an existing card and set `githubId` to the numeric repository ID (also the number in its generated `github-…` entry). The next run matches by ID, preserves your text, credits, status and images, and removes the automatic duplicate. A rename keeps the same ID. A repository that leaves public view disappears from the gallery on the next successful refresh. This does not delete existing public files or Git history.
+
+The workflow generates `_data/github_designs.json`. Do not edit it by hand. It uses the repository’s built-in token to commit changes and [request a Pages build](https://docs.github.com/en/rest/pages/pages#request-a-github-pages-build). Failed lookups leave the previous index in place. To test locally with Node.js 22 or newer, run `node --test .github/designs/refresh.test.cjs`. If [scheduled workflows pause after 60 days of inactivity](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), use **Enable workflow** in Actions.
+
 ## Add photographs
 
 Upload JPG, JPEG, PNG or WebP files into [photos](photos). Use a filename from the table for the first picture, then use `-02`, `-03` and so on. The website displays the first as the cover and lists all of them on that machine’s page. A click opens the full image. The diagrams remain in use until a photograph is available.
