@@ -1,0 +1,42 @@
+/* Reuse the home page typography, grid and colour palette. */
+.designs-intro h1 { font-size: clamp(2.4rem, 5.9vw, 4.65rem) }
+.designs-grid .caption h3 { font-size: clamp(1.45rem, 2.65vw, 1.95rem) }
+.designs-grid .caption strong { font: inherit; font-weight: 650; color: var(--ink) }
+.designs-grid .eyebrow { font-size: .74rem; letter-spacing: .075em }
+.design-note { color: var(--dim); margin: 0 0 24px }
+.design-note p { max-width: 85ch }
+.design-links {
+  display: flex; align-items: center; gap: 9px 20px; flex-wrap: wrap;
+  margin-top: auto; padding-top: 15px; border-top: 1px solid var(--line);
+  font-size: .92rem; font-weight: 590;
+}
+.design-links a { text-decoration: none }
+.design-links a:hover { text-decoration: underline }
+.design-links a:not(:first-child) { color: var(--dim) }
+.design-links a:hover { color: white }
+.design-view {
+  display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 2.08;
+  border-bottom: 1px solid var(--line); overflow: hidden;
+  background-color: #20272e;
+}
+.design-view a { display: block; width: 100%; min-width: 0; cursor: zoom-in }
+.design-view a:focus-visible { outline-offset: -4px }
+.design-view img { width: 100%; height: auto; display: block }
+
+/* Keep the original renders intact at full size. Frame the board outlines on the grid. */
+#ppc-carrier .design-view a { width: 87% }
+#ppc-carrier .design-view img {
+  clip-path: polygon(0 0,100% 0,100% 76.7%,75.7% 76.7%,75.7% 91.7%,54.2% 91.7%,54.2% 100%,17.2% 100%,17.2% 91.3%,6.6% 91.3%,6.6% 100%,0 100%);
+}
+#ide-expansion .design-view a { width: 48% }
+#ide-expansion .design-view img { clip-path: inset(6.2% 6.35%) }
+#paula-audio .design-view img {
+  clip-path: polygon(5.8% 11.7%,94.2% 11.7%,94.2% 75%,75.8% 75%,75.8% 88.4%,47.8% 88.4%,47.8% 76.8%,44.8% 76.8%,44.8% 88.4%,16.8% 88.4%,16.8% 75%,5.8% 75%);
+}
+#power-distribution .design-view { flex-direction: column }
+#power-distribution .design-view img { clip-path: inset(13.3% 5.85%) }
+#memory .design-view { aspect-ratio: 3 }
+#memory .design-view img { clip-path: inset(10.6% 5.8% 10.5%) }
+#printed-parts .design-view { aspect-ratio: 1.55 }
+#printed-parts .design-view a { height: 100% }
+#printed-parts .design-view img { height: 100%; object-fit: cover }

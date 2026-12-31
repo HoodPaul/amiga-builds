@@ -1,6 +1,6 @@
 # My Amiga builds
 
-[**Browse the website**](https://hoodpaul.github.io/amiga-builds/) · [Shared hardware projects](projects.md) · [UK bills of materials](https://hoodpaul.github.io/amiga-builds/boms.html) · [Parts and suppliers](parts.md) · [My GitHub profile](https://github.com/HoodPaul)
+[**Browse the website**](https://hoodpaul.github.io/amiga-builds/) · [Our hardware designs](https://hoodpaul.github.io/amiga-builds/designs.html) · [Shared hardware projects](projects.md) · [UK bills of materials](https://hoodpaul.github.io/amiga-builds/boms.html) · [Parts and suppliers](parts.md) · [My GitHub profile](https://github.com/HoodPaul)
 
 I’m Paul. I keep build notes for six Amigas and a separate Raspberry Pi 500+ emulation setup. I record where the parts came from and what I made to get everything to fit. The A2000 EATX and A4000D have the most detailed build diaries.
 

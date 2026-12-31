@@ -7,10 +7,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{{ page_title | escape }} · Paul Hood</title>
-  <meta name="description" content="{{ unit.summary | default: site.description | escape }}">
+  <meta name="description" content="{{ unit.summary | default: page.description | default: site.description | escape }}">
   <meta name="theme-color" content="#101317">
   <link rel="stylesheet" href="{{ '/assets/builds.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.boms %}<link rel="stylesheet" href="{{ '/assets/boms.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
+  {% if page.designs %}<link rel="stylesheet" href="{{ '/assets/designs.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
   <link rel="icon" href="{{ '/assets/mark.svg' | relative_url }}" type="image/svg+xml">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 </head>
@@ -20,6 +21,7 @@
     <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/mark.svg' | relative_url }}" width="36" height="36" alt="">Amiga builds</a>
     <nav aria-label="Main">
       <a {% if page.home or unit %}aria-current="page"{% endif %} href="{{ '/' | relative_url }}">Machines</a>
+      <a {% if page.designs %}aria-current="page"{% endif %} href="{{ '/designs.html' | relative_url }}">Designs</a>
       <a {% if slug == 'projects' %}aria-current="page"{% endif %} href="{{ '/projects.html' | relative_url }}">Projects</a>
       <a {% if page.boms %}aria-current="page"{% endif %} href="{{ '/boms.html' | relative_url }}">BOMs</a>
       <a {% if slug == 'parts' %}aria-current="page"{% endif %} href="{{ '/parts.html' | relative_url }}">Parts</a>
@@ -27,7 +29,7 @@
     </nav>
   </div></header>
   <main class="wrap" id="main">
-  {% if page.home or page.boms %}
+  {% if page.home or page.boms or page.designs %}
     {{ content }}
   {% else %}
     <div class="crumb"><a href="{{ '/' | relative_url }}">← All machines</a><a href="https://github.com/HoodPaul/amiga-builds/blob/main/{{ page.path }}">Read on GitHub ↗</a></div>

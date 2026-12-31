@@ -1,0 +1,55 @@
+---
+layout: default
+title: Our hardware designs
+description: Boards, memory modules and 3D-printed parts for classic Amigas by Paul Hood and Jon at JMC Electronics, with design files and hardware test results.
+designs: true
+---
+<section class="intro designs-intro" aria-labelledby="designs-title">
+  <div>
+    <span class="eyebrow">Amiga &nbsp; / &nbsp; UKC + JMC</span>
+    <h1 id="designs-title">Our hardware designs<span>.</span></h1>
+    <p>I’m Paul from <a href="https://ukcomputing.co.uk/">UK Computing Limited</a>. I work with Jon at <a href="https://www.jmc-electronics.co.uk/">JMC Electronics</a> on upgrades and replacement parts for classic Amigas.</p>
+    <p>Most of these projects started with a problem on my <a href="{{ '/builds/a2000-eatx.html' | relative_url }}">A2000 EATX</a> or <a href="{{ '/builds/a4000d.html' | relative_url }}">A4000D</a>, from fitting a DVD drive above a floppy drive and a Gotek to reusing memory chips from damaged SIMMs.</p>
+  </div>
+  <div class="quick" role="navigation" aria-label="On this page">
+    {% for group in site.data.designs %}
+    <a href="#{{ group.id }}">{{ group.title }} <span aria-hidden="true">↓</span></a>
+    {% endfor %}
+  </div>
+</section>
+{% for group in site.data.designs %}
+<section id="{{ group.id }}" aria-labelledby="{{ group.id }}-title">
+  <h2 id="{{ group.id }}-title" class="rule">{{ group.title }}</h2>
+  {% if group.note %}<div class="design-note">{{ group.note | markdownify }}</div>{% endif %}
+  <div class="cards designs-grid">
+    {% for project in group.projects %}
+    <article class="card" id="{{ project.id }}" aria-labelledby="{{ project.id }}-name">
+      <div class="design-view diagram">
+        {% for image in project.images %}
+        <a href="{{ image.path | relative_url }}" aria-label="View full size: {{ image.alt | escape }}">
+          <img src="{{ image.path | relative_url }}" alt="{{ image.alt | escape }}" width="{{ image.width }}" height="{{ image.height }}"{% unless project.id == 'ppc-carrier' or project.id == 'ide-expansion' %} loading="lazy"{% endunless %}>
+        </a>
+        {% endfor %}
+      </div>
+      <div class="caption">
+        <span class="eyebrow">{{ project.status | escape }}</span>
+        <h3 id="{{ project.id }}-name">{{ project.name | escape }}</h3>
+        {{ project.description | markdownify }}
+        <div class="design-links">
+          <a href="{{ project.repo }}" aria-label="{{ project.name | escape }} on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+          {% for link in project.links %}
+          {% assign first_char = link.href | slice: 0 %}
+          <a href="{% if first_char == '/' %}{{ site.baseurl }}{% endif %}{{ link.href | escape }}">{{ link.label | escape }}</a>
+          {% endfor %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<section class="design-note" aria-labelledby="build-notes">
+  <h2 id="build-notes" class="rule">Before you build</h2>
+  <p>These are hobby projects. We used Codex to help with the designs and documentation. Check the revision, test results, licence and safety notes in each GitHub repository before ordering or fitting parts. Please <a href="https://ukcomputing.co.uk/contact-us/">contact us</a> about commercial builds.</p>
+  <p><a href="{{ '/projects.html' | relative_url }}">Shared hardware projects</a> also lists the community designs and third-party hardware I use in each machine.</p>
+</section>

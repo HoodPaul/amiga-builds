@@ -1,0 +1,229 @@
+[
+  {
+    "id": "boards",
+    "title": "Expansion and power boards",
+    "projects": [
+      {
+        "id": "ppc-carrier",
+        "name": "Amiga PPC Carrier",
+        "status": "Rev 1.0 · Active development",
+        "repo": "https://github.com/HoodPaul/amiga-ppc-carrier",
+        "images": [
+          {
+            "path": "/assets/designs/ppc-carrier-1-0.png",
+            "width": 2782,
+            "height": 1300,
+            "alt": "Front layout of the PPC Carrier, with two module connectors and a detachable fan plate on the right"
+          }
+        ],
+        "description": "We designed this carrier to connect a 450 MHz PowerPC G4 module to a 32-bit PCI slot on the A4000D’s Mediator. The plate on the right breaks away to hold a 40 mm fan. **Rev 1.0 is unbuilt and untested.** Please wait for fit checks and hardware tests before ordering boards.",
+        "links": [
+          {
+            "label": "Development notice",
+            "href": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/DISCLAIMER.md"
+          },
+          {
+            "label": "A4000D diary",
+            "href": "/builds/a4000d.html#amiga-ppc-carrier"
+          }
+        ]
+      },
+      {
+        "id": "ide-expansion",
+        "name": "A4000D IDE expansion",
+        "status": "Rev 0.1 · Both channels detected",
+        "repo": "https://github.com/HoodPaul/amiga-4000d-ide-expansion",
+        "images": [
+          {
+            "path": "/assets/designs/ide-0-1-front.png",
+            "width": 1624,
+            "height": 1544,
+            "alt": "Front of the A4000D board with two IDE headers and a floppy pass-through"
+          },
+          {
+            "path": "/assets/designs/ide-0-1-rear.png",
+            "width": 1624,
+            "height": 1544,
+            "alt": "Underside of the IDE board showing the motherboard connectors, diodes and UKC and JMC artwork"
+          }
+        ],
+        "description": "This board adds two 40-pin IDE channels and a 34-pin floppy pass-through. It fitted my A4000D and worked. I needed **IDEfix** for the Amiga to see both channels. We still need to check the floppy connection and try four IDE drives together.",
+        "links": [
+          {
+            "label": "Hardware test log",
+            "href": "https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/main/docs/HARDWARE-TEST-LOG.md"
+          },
+          {
+            "label": "Parts list",
+            "href": "/boms.html#a4000d-ide-01"
+          }
+        ]
+      },
+      {
+        "id": "paula-audio",
+        "name": "RGBtoHDMI with Paula audio",
+        "status": "Rev 8 · Untested prototype",
+        "repo": "https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi",
+        "images": [
+          {
+            "path": "/assets/designs/rgbtohdmi-rev8.png",
+            "width": 2128,
+            "height": 928,
+            "alt": "A2000 and A3000 video-slot adaptor with a Raspberry Pi Zero connector and a four-pin stereo audio header"
+          }
+        ],
+        "description": "I adapted Roger Lueder’s V1.1 video-slot board from [hoglet67’s RGBtoHDMI project](https://github.com/hoglet67/RGBtoHDMI) for the A2000 and A3000. The Pi Zero handles HDMI video. My modification sends Paula’s filtered stereo audio to AmiGUS through a separate four-pin header.",
+        "links": [
+          {
+            "label": "Wiring guide",
+            "href": "https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi/blob/master/kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/README.md"
+          }
+        ]
+      },
+      {
+        "id": "power-distribution",
+        "name": "Drive and fan power distribution",
+        "status": "12 V fitted · Load tests pending",
+        "repo": "https://github.com/HoodPaul/amiga-power-distribution",
+        "images": [
+          {
+            "path": "/assets/designs/power-5v.png",
+            "width": 2128,
+            "height": 448,
+            "alt": "5 V fan version of the drive power board, Rev 1.0b"
+          },
+          {
+            "path": "/assets/designs/power-12v.png",
+            "width": 2128,
+            "height": 448,
+            "alt": "12 V fan version of the drive power board, Rev 1.0"
+          }
+        ],
+        "description": "We based this on SimonGk’s board from [arymanx on AmiBay](https://www.amibay.com/members/arymanx.15647/). One floppy power lead feeds four drives or accessories and a fan. I fitted the **12 V** version in my A4000D. The **5 V** version has only passed design checks.",
+        "links": [
+          {
+            "label": "5 V parts",
+            "href": "/boms.html#power-5v"
+          },
+          {
+            "label": "12 V parts",
+            "href": "/boms.html#power-12v"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "memory",
+    "title": "72-pin FPM memory",
+    "note": "Both boards use the connector geometry from [wiretap-retro’s KiCad SIMM template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template).",
+    "projects": [
+      {
+        "id": "simm-a7",
+        "name": "72-pin FPM SIMM · 1M×16",
+        "status": "Rev A7 · 18 MB detected",
+        "repo": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16",
+        "images": [
+          {
+            "path": "/assets/designs/simm-a7.png",
+            "width": 2128,
+            "height": 560,
+            "alt": "Rev A7 SIMM with two front chip positions and 72 gold edge contacts"
+          }
+        ],
+        "description": "We recovered Hyundai chips from donor SIMMs. My A4000D recognised four 4 MB modules as **16 MB of Fast RAM** and used **2 MB** of an 8 MB module as Chip RAM. Extended memory tests are still outstanding.",
+        "links": [
+          {
+            "label": "Test photos",
+            "href": "/builds/a4000d.html#first-memory-test"
+          },
+          {
+            "label": "Assembly guide",
+            "href": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/main/docs/ASSEMBLY.md"
+          }
+        ]
+      },
+      {
+        "id": "simm-x1",
+        "name": "72-pin FPM SIMM · 1M×4",
+        "status": "Rev X1 · Untested prototype",
+        "repo": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4",
+        "images": [
+          {
+            "path": "/assets/designs/simm-x1.png",
+            "width": 2128,
+            "height": 560,
+            "alt": "Rev X1 SIMM with eight chip positions on the front and 72 gold edge contacts"
+          }
+        ],
+        "description": "We redesigned the tracks to reuse working 1M×4 chips from damaged SIMMs. Eight chips make a **4 MB** module and sixteen make an **8 MB** module. Neither version has been tested in an Amiga yet.",
+        "links": [
+          {
+            "label": "Assembly guide",
+            "href": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/blob/main/ASSEMBLY.md"
+          },
+          {
+            "label": "Design review",
+            "href": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/blob/main/validation/RELEASE-REVIEW.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "printed-parts",
+    "title": "3D-printed parts",
+    "projects": [
+      {
+        "id": "db23",
+        "name": "Right-angle DB23 connector",
+        "status": "D1.8 · Fit check pending",
+        "repo": "https://github.com/HoodPaul/amiga-db23-alternative",
+        "images": [
+          {
+            "path": "/photos/diary/db23-connectors.webp",
+            "width": 1280,
+            "height": 960,
+            "alt": "Male and female DB23 connectors in black printed brackets alongside the socket gauge"
+          }
+        ],
+        "description": "One printed bracket fits both the Amiga video plug and the external floppy socket. We bend 23 wires from the solder cups down to the motherboard. The revised bracket still needs a physical fit check and electrical tests.",
+        "links": [
+          {
+            "label": "Assembly guide",
+            "href": "https://github.com/HoodPaul/amiga-db23-alternative/blob/main/docs/assembly.md"
+          },
+          {
+            "label": "Connector notes",
+            "href": "/projects.html#db23-connectors-for-future-builds"
+          }
+        ]
+      },
+      {
+        "id": "mounts",
+        "name": "Drive caddies and brackets",
+        "status": "Caddy trial print · Brackets fitted",
+        "repo": "https://github.com/HoodPaul/amiga-3d-prints",
+        "images": [
+          {
+            "path": "/photos/diary/a2000-eatx-drive-carrier-draft.png",
+            "width": 714,
+            "height": 476,
+            "alt": "Trial print in the Focus G with a slim optical drive above a floppy drive and a Gotek"
+          }
+        ],
+        "description": "I made the two-piece caddy to fit a slim DVD drive, a floppy drive and a Gotek into the A2000 EATX’s Focus G case. The photo shows a trial print. On the A4000D, I’ve fitted the BlueSCSI tray and the 68060 fan bracket.",
+        "links": [
+          {
+            "label": "Drive caddy",
+            "href": "https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx"
+          },
+          {
+            "label": "BlueSCSI tray",
+            "href": "https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray"
+          }
+        ]
+      }
+    ]
+  }
+]
