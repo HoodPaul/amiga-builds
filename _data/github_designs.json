@@ -15,9 +15,7 @@
     },
     "paula-audio": {
       "url": "https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi",
-      "links": {
-        "https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi/blob/master/kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/README.md": "https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi/blob/main/kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/README.md"
-      }
+      "links": {}
     },
     "power-distribution": {
       "url": "https://github.com/HoodPaul/amiga-power-distribution",
