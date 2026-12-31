@@ -15,6 +15,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | --- | --- | --- | --- |
 | Case | 1 × black Fractal Design Focus G mid-tower (FD-CA-FOCUS-BK-W) with a windowed side panel. | In use | [Amazon UK](https://www.amazon.co.uk/dp/B06XQ5JSRR) |
 | Case conversion | Satin black stainless steel rear panel and motherboard baseplate for the Fractal Design Focus G. | Fitted | [Rear panel and baseplate](#rear-panel-and-baseplate) |
+| USB hub mount | 3D-printed bracket below the PSU on arymanx’s rear panel. | Fitted | [Print file and fitting notes](https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount) |
 | Motherboard | PAL A1200 Rev 2B. The seller reported replacing the capacitors with polymer types, fixing the timing and cleaning the board ultrasonically. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/326934796055) |
 | Motherboard insulation | Insulating sheet under the A1200 motherboard. | Fitted | [AmigaKit](https://www.amigakit.com/a1200-motherboard-insulation-layer-p-611.html) |
 | PSU | EVGA SuperNOVA 550 GM, 550 W SFX, 80 PLUS Gold. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/267721801056) |
@@ -106,6 +107,8 @@ The [older TF1260 photo](#previous-tf1260-configuration) shows nine functions ac
 </figure>
 
 I fitted the PCI/Zorro bracket on the right. The kit also came with a stiffener, a holder for a microSD extension and a printed bracket for an SD-to-IDE or CF-to-IDE adaptor. The blue ATX/SFX adaptor is mounted in the case but I don’t use it.
+
+I fitted a [3D-printed USB hub mount](https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount) below the power supply. The rear panel already had two holes for a dummy load. The locating peg fits into one to stop the bracket turning, and a single M3 screw and nut secure it through the other. I didn’t need to drill any new holes.
 
 ## Fan and floppy drive power
 
