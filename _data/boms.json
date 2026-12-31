@@ -55,6 +55,17 @@
     "group": "Our PCBs"
   },
   {
+    "id": "ppc-carrier-10",
+    "title": "Amiga PPC Carrier",
+    "rev": "Rev 1.0",
+    "stage": "Active development",
+    "status": "Untested prototype for the A4000D Mediator. One carrier uses 46 electronic components across 14 part numbers. The PCB, processor module, fan and mounting hardware are separate.",
+    "advice": "For review and quotations only. Check the module and LSI 9300-16i bracket against the template before fabrication. PCI timing, power and cooling still need hardware tests. The supplier quantities below are for one carrier by default.",
+    "source": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/9b9804771e92d74042eca8a6a73c97bfe7717a22/Amiga-PPC-v1.0/Assembly/BOM.csv",
+    "extra": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/REVIEW.md",
+    "group": "Our PCBs"
+  },
+  {
     "id": "a4000d-2b",
     "title": "Amiga 4000D replica",
     "rev": "AMIGAstore Rev 2B · PAL",
