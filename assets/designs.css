@@ -26,7 +26,7 @@
 /* Keep the original renders intact at full size. Frame the board outlines on the grid. */
 #ppc-carrier .design-view a { width: 87% }
 #ppc-carrier .design-view img {
-  clip-path: polygon(0 0,100% 0,100% 76.7%,75.7% 76.7%,75.7% 91.7%,54.2% 91.7%,54.2% 100%,17.2% 100%,17.2% 91.3%,6.6% 91.3%,6.6% 100%,0 100%);
+  clip-path: polygon(0 0,100% 0,100% 76.7%,75.55% 76.7%,75.55% 91.62%,54.2% 91.62%,54.2% 100%,17.2% 100%,17.2% 91.3%,6.6% 91.3%,6.6% 100%,0 100%);
 }
 #ide-expansion .design-view a { width: 48% }
 #ide-expansion .design-view img { clip-path: inset(6.2% 6.35%) }

@@ -156,3 +156,13 @@ footer .wrap { flex-wrap: wrap }
   td:empty { display: none }
   td:not(:first-child):not(:empty)::before { content: attr(data-label); color: var(--dim); margin-right: 8px; font: .74rem var(--mono); text-transform: uppercase }
 }
+/* Keep the five site sections together on small phones. */
+@media (max-width:440px) {
+  .mast { position: relative }
+  .mast .brand { align-self: flex-start }
+  .mast nav { gap: 8px; font-size: clamp(.8rem, 3.95vw, .91rem) }
+  .mast nav a:last-child {
+    position: absolute; top: 16px; right: 0;
+    display: flex; align-items: center; min-height: 36px;
+  }
+}
