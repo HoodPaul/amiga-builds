@@ -1,0 +1,41 @@
+{
+  "visible": [
+    "boards",
+    "memory",
+    "printed-parts"
+  ],
+  "featured": {
+    "ppc-carrier": {
+      "url": "https://github.com/HoodPaul/amiga-ppc-carrier",
+      "links": {}
+    },
+    "ide-expansion": {
+      "url": "https://github.com/HoodPaul/amiga-4000d-ide-expansion",
+      "links": {}
+    },
+    "paula-audio": {
+      "url": "https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi",
+      "links": {}
+    },
+    "power-distribution": {
+      "url": "https://github.com/HoodPaul/amiga-power-distribution",
+      "links": {}
+    },
+    "simm-a7": {
+      "url": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16",
+      "links": {}
+    },
+    "simm-x1": {
+      "url": "https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4",
+      "links": {}
+    },
+    "db23": {
+      "url": "https://github.com/HoodPaul/amiga-db23-alternative",
+      "links": {}
+    },
+    "mounts": {
+      "url": "https://github.com/HoodPaul/amiga-3d-prints",
+      "links": {}
+    }
+  }
+}
