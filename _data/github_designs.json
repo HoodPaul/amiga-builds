@@ -41,8 +41,8 @@
         "id": "print-a1200-tower-usb-hub-mount",
         "folder": "a1200-tower-usb-hub-mount",
         "name": "A1200 Tower USB hub mount",
-        "status": "3MF",
-        "description": "This bracket holds a USB hub below the power supply in a Fractal Design Focus G. It reuses the two holes for a dummy load on arymanx’s rear panel.",
+        "status": "STL · 3MF",
+        "description": "This bracket holds the sky-blue four-port GL850G USB 2.0 hub fitted to the back of the RISKYKVM keyboard and mouse adaptor.",
         "repo": "https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount",
         "picture": "https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/a1200-tower-usb-hub-mount/Preview.png",
         "alt": "A1200 Tower USB hub mount preview"
