@@ -92,3 +92,83 @@ test('errors or incomplete listings must not replace the published data', async 
   await assert.rejects(build(async () => [...anchors,...anchors]), /pagination/);
   await assert.rejects(build(async () => {throw new Error('Network error')}), /Network error/);
 });
+
+const collection = groups.find(g => g.id === 'printed-parts').collection;
+const prints = repo(collection.githubId, 'amiga-3d-prints');
+function fixture(tree, markdown = {}, source = prints) {
+  return async path => {
+    if (path.startsWith('/users/')) return [...anchors, source];
+    const base = '/repos/HoodPaul/' + source.name + '/git/';
+    assert.ok(path.startsWith(base));
+    if (path === base + 'trees/' + encodeURIComponent(source.default_branch) + '?recursive=1') {
+      return {tree, truncated:false};
+    }
+    const content = markdown[path.slice((base + 'blobs/').length)];
+    assert.ok(content, 'Unexpected call ' + path);
+    return {encoding:'base64',content:Buffer.from(content).toString('base64')};
+  };
+}
+
+test('one card per project, including nested folders, sources and multiple variants', async () => {
+  const tree = ['ports/README.md','ports/Base.stl','ports/Preview.jpg',
+    'ports/spacers/stl/12mm.STL','ports/spacers/stl/14mm.stl','ports/spacers/source/pair.scad',
+    'ports/spacers/preview.webp','clip/clip.stp','clip/clip.step','clip/clip.3MF',
+    'docs/sample.stl','.github/sample.stl','misc/README.md','loose.stl'].map(photo);
+  tree[0].sha = 'ports';
+  tree.push({...photo('ports/spacers/README.md'),sha:'sub'}, {...photo('link/part.stl'),mode:'120000'});
+  const result = await build(fixture(tree,{ports:'# Ports',sub:'# Spacer pairs\n\nTwo **matching** parts.'}));
+  assert.deepEqual(result.visible,['printed-parts']);
+  assert.deepEqual(result.featured,{});
+  assert.equal(result.more, undefined);
+  const cards = result.prints.projects;
+  assert.deepEqual(cards.map(c => c.folder),['ports','ports/spacers','clip']);
+  assert.equal(cards[0].status,'STL');
+  assert.equal(cards[1].status,'STL · OpenSCAD');
+  assert.equal(cards[1].name,'Spacer pairs');
+  assert.equal(cards[1].description,'Two matching parts.');
+  assert.ok(cards[1].picture.endsWith('/ports/spacers/preview.webp'));
+  assert.equal(cards[2].status,'3MF · STEP');
+  assert.equal(cards[2].picture, undefined);
+});
+
+test('a new print needs no table entry, follows repository renames and uses its own README image', async () => {
+  const renamed = {...prints,name:'cases',default_branch:'release/v2'};
+  const tree = [{...photo('New #1/Readme.md'),sha:'a'},photo('New #1/case.stl'),
+    photo('New #1/front view.jpg'), photo('New #1/Assembly.png'),photo('different/project.png')];
+  const md = {a:'# A [case](about.md) & cover\n\nA **case** with a [lid](cover.md).\n\n![front](front%20view.jpg)'};
+  const result = await build(fixture(tree, md, renamed));
+  const [card] = result.prints.projects;
+  assert.equal(card.name, 'A case & cover');
+  assert.equal(card.description, 'A case with a lid.');
+  assert.equal(card.repo, 'https://github.com/HoodPaul/cases/tree/release/v2/New%20%231');
+  assert.equal(card.picture, 'https://raw.githubusercontent.com/HoodPaul/cases/release/v2/New%20%231/front%20view.jpg');
+  assert.match(card.id,/^[a-zA-Z0-9_-]+$/);
+  const baseline = await build(publicList());
+  assert.deepEqual(await build(fixture(tree.filter(f => !f.path.endsWith('.stl')),md)),baseline);
+  assert.deepEqual(await build(publicList({...prints,private:true,visibility:'private'})),baseline);
+});
+
+test('table order and short captions only apply to existing projects, never external URLs', async () => {
+  const tree = [{...photo('README.md'),sha:'index'},photo('alpha/a.stl'),photo('beta/b.3mf'),photo('beta/Preview.jpg')];
+  const index = '| [Beta](beta/) | This is the second part | 3MF |\n| [Stale](gone/) | Old | STL |\n| [Other](https://example.org/) | Other | STL |';
+  const result = await build(fixture(tree,{index}));
+  assert.deepEqual(result.prints.projects.map(p => p.name),['Beta','alpha']);
+  assert.equal(result.prints.projects[0].description,'This is the second part.');
+  assert.equal(result.prints.projects[1].picture,undefined);
+});
+
+test('local CAD render tracks the original model and yields to an uploaded preview', async () => {
+  const folder = 'zorro-lan-ide-cp/ethernet-bezel-spacers';
+  const model = {...photo(folder + '/stl/14.stl'), sha:collection.details[folder].preview.modelSha};
+  const card = async files => (await build(fixture([{...photo(folder+'/README.md'),sha:'r'},...files],
+    {r:'# Spacers'}))).prints.projects[0];
+  assert.ok((await card([model])).localPicture);
+  assert.equal((await card([{...model,sha:'new'}])).localPicture,undefined);
+  assert.ok((await card([model, photo(folder+'/Preview.jpg')])).picture.endsWith('/Preview.jpg'));
+});
+
+test('incomplete print data cannot remove published cards', async () => {
+  for (const bad of [null, {tree:[],truncated:true}, {truncated:false}]) {
+    await assert.rejects(build(async path => path.startsWith('/users/') ? [...anchors,prints] : bad),/Incomplete print/);
+  }
+});

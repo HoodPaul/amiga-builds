@@ -2,6 +2,8 @@
 // Only this repository's code runs. Public project metadata is display text, never HTML.
 const fs = require('node:fs');
 const groups = require('../../_data/designs.json');
+const {printCollection} = require('./prints.cjs');
+const printGroup = groups.find(g => g.id === 'printed-parts');
 const owner = 'HoodPaul';
 const siteId = 1516446996;
 const profileId = 1516392639;
@@ -41,7 +43,7 @@ async function discover(get = api) {
   if (!repos.has(siteId) || !repos.has(profileId)) throw new Error('Incomplete public repository listing');
   return [...repos.values()].filter(r => r.id !== siteId && r.id !== profileId && (
     /(^|[._-])amiga/i.test(r.name) || r.topics.some(t => /^(?:commodore-)?amiga(?:-|$)/i.test(t)) ||
-    curated.some(c => c.githubId === r.id)
+    r.id === printGroup.collection.githubId || curated.some(c => c.githubId === r.id)
   ));
 }
 
@@ -119,11 +121,20 @@ async function build(get = api) {
     }
     if (group.projects.some(p => featured[p.id])) visible.push(group.id);
   }
+  const index = {visible, featured};
+  const prints = byId.get(printGroup.collection.githubId);
+  if (prints) {
+    byId.delete(prints.id);
+    const collection = await printCollection(prints, printGroup.collection, get, preview);
+    if (collection.projects.length) {
+      index.prints = collection;
+      if (!visible.includes(printGroup.id)) visible.push(printGroup.id);
+    }
+  }
   const projects = [];
   for (const repo of [...byId.values()].sort((a, b) => a.name.localeCompare(b.name, 'en'))) {
     projects.push(await automatic(repo, get));
   }
-  const index = {visible, featured};
   if (projects.length) {
     visible.push('more-projects');
     index.more = {id: 'more-projects', title: 'More Amiga projects', projects};
@@ -136,6 +147,7 @@ if (require.main === module) {
   build().then(index => {
     fs.writeFileSync('_data/github_designs.json', JSON.stringify(index, null, 2) + '\n');
     console.log('Featured designs: ' + Object.keys(index.featured).length);
+    console.log('Individual print projects: ' + (index.prints?.projects.length || 0));
     console.log('Additional projects: ' + (index.more?.projects.length || 0));
   }).catch(error => {
     console.error(error.message);

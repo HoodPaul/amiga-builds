@@ -39,7 +39,17 @@
 #memory .design-view img { clip-path: inset(10.6% 5.8% 10.5%) }
 #printed-parts .design-view { aspect-ratio: 1.55 }
 #printed-parts .design-view a { height: 100% }
-#printed-parts .design-view img { height: 100%; object-fit: cover }
+#printed-parts .design-view img { height: 100%; object-fit: contain }
+#printed-parts #db23 img { object-fit: cover }
+.print-links { display: flex; gap: 8px 22px; flex-wrap: wrap; font-size: .94rem }
+.print-links a:not(:first-child) { color: var(--dim) }
+#printed-parts .caption { padding: 20px; overflow-wrap: anywhere }
+#printed-parts .caption h3 { font-size: 1.45rem; line-height: 1.15 }
+#printed-parts .caption p { font-size: .96rem }
+#printed-parts .design-links { gap: 8px 16px }
+@media (min-width: 1024px) {
+  #printed-parts .designs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+}
 
 /* Repository previews may be wide, tall or have long unbroken titles. */
 #more-projects .design-view a { height: 100%; min-height: 0 }

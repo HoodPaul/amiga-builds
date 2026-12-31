@@ -29,15 +29,27 @@ designs: true
   <p class="design-note">These public projects come from <a href="https://github.com/HoodPaul">my GitHub account</a>. Check each repository for the original authors, current revision and test results.</p>
   {% endif %}
   {% if group.note %}<div class="design-note">{{ group.note | markdownify }}</div>{% endif %}
+  {% assign cards = group.projects %}
+  {% if group.collection and catalogue.prints %}
+  {% assign cards = cards | concat: catalogue.prints.projects %}
+  <div id="mounts" class="design-note print-links">
+    <a href="{{ catalogue.prints.url | escape }}">Amiga 3D Prints on GitHub <span aria-hidden="true">↗</span></a>
+    {% if catalogue.prints.terms %}<a href="{{ catalogue.prints.terms | escape }}">Reproduction terms</a>{% endif %}
+    {% if catalogue.prints.safety %}<a href="{{ catalogue.prints.safety | escape }}">Safety notes</a>{% endif %}
+  </div>
+  {% endif %}
   <div class="cards designs-grid">
-    {% for project in group.projects %}
+    {% for project in cards %}
     {% assign current = catalogue.featured[project.id] %}
-    {% if catalogue and current == nil and group.id != 'more-projects' %}{% continue %}{% endif %}
+    {% if catalogue and current == nil and group.id != 'more-projects' and project.folder == nil %}{% continue %}{% endif %}
     <article class="card" id="{{ project.id }}" aria-labelledby="{{ project.id }}-name">
+      {% assign picture = project.picture %}
+      {% if project.localPicture %}{% assign picture = project.localPicture | relative_url %}{% endif %}
+      {% if picture or project.images %}
       <div class="design-view diagram">
-        {% if group.id == 'more-projects' %}
-        <a href="{{ project.picture | escape }}" aria-label="View full size: {{ project.alt | escape }}">
-          <img src="{{ project.picture | escape }}" alt="{{ project.alt | escape }}" loading="lazy">
+        {% if picture %}
+        <a href="{{ picture | escape }}" aria-label="View full size: {{ project.alt | escape }}">
+          <img src="{{ picture | escape }}" alt="{{ project.alt | escape }}" loading="lazy">
         </a>
         {% else %}
         {% for image in project.images %}
@@ -47,16 +59,17 @@ designs: true
         {% endfor %}
         {% endif %}
       </div>
+      {% endif %}
       <div class="caption">
         <span class="eyebrow">{{ project.status | escape }}</span>
         <h3 id="{{ project.id }}-name">{{ project.name | escape }}</h3>
-        {% if group.id == 'more-projects' %}
+        {% if group.id == 'more-projects' or project.folder %}
         <p>{{ project.description | escape }}</p>
         {% else %}
         {{ project.description | markdownify }}
         {% endif %}
         <div class="design-links">
-          <a href="{{ current.url | default: project.repo | escape }}" aria-label="{{ project.name | escape }} on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="{{ current.url | default: project.repo | escape }}" aria-label="{% if project.folder %}Print files and notes for {% endif %}{{ project.name | escape }} on GitHub">{% if project.folder %}Print files and notes{% else %}GitHub{% endif %} <span aria-hidden="true">↗</span></a>
           {% for link in project.links %}
           {% assign destination = current.links[link.href] | default: link.href %}
           {% assign first_char = destination | slice: 0 %}

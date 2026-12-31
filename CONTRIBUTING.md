@@ -20,6 +20,12 @@ Keep the featured cards in [designs.json](_data/designs.json). To feature a disc
 
 The workflow generates `_data/github_designs.json`. Do not edit it by hand. It uses the repository’s built-in token to commit changes and [request a Pages build](https://docs.github.com/en/rest/pages/pages#request-a-github-pages-build). Failed lookups leave the previous index in place. To test locally with Node.js 22 or newer, run `node --test .github/designs/refresh.test.cjs`. If [scheduled workflows pause after 60 days of inactivity](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), use **Enable workflow** in Actions.
 
+### Individual 3D prints
+
+The same refresh checks [amiga-3d-prints](https://github.com/HoodPaul/amiga-3d-prints). Give each project its own folder and add its model files. STL, 3MF, STEP/STP, OpenSCAD, OBJ, Fusion F3D and FreeCAD FCStd files count. A top-level project can start with just a model. Give nested projects their own `README.md`, as in `zorro-lan-ide-cp/ethernet-bezel-spacers/`. Keep variants and supporting files in that folder or subfolders such as `stl/` and `source/`. Each project gets one card. Removing its last model removes the card on the next successful refresh.
+
+Add a short heading, one introductory paragraph and a local `Preview.png`, `Preview.jpg` or `Preview.webp` (up to 8 MB). A local illustration in the project README also works. Without a picture the card still links to the project. The main README table supplies short names, descriptions and ordering when available. Other folders follow automatically. Optional labels, fitting notes and photo links in `collection.details` in [designs.json](_data/designs.json) take priority. The site uses its local 14 mm spacer render only for the matching STL revision and only when there is no project image.
+
 ## Add photographs
 
 Upload JPG, JPEG, PNG or WebP files into [photos](photos). Use a filename from the table for the first picture, then use `-02`, `-03` and so on. The website displays the first as the cover and lists all of them on that machine’s page. A click opens the full image. The diagrams remain in use until a photograph is available.

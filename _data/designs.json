@@ -205,33 +205,45 @@
             "href": "/projects.html#db23-connectors-for-future-builds"
           }
         ]
-      },
-      {
-        "id": "mounts",
-        "githubId": 1453874556,
-        "name": "Drive caddies and brackets",
-        "status": "Caddy trial print · Brackets fitted",
-        "repo": "https://github.com/HoodPaul/amiga-3d-prints",
-        "images": [
-          {
-            "path": "/photos/diary/a2000-eatx-drive-carrier-draft.png",
-            "width": 714,
-            "height": 476,
-            "alt": "Trial print in the Focus G with a slim optical drive above a floppy drive and a Gotek"
-          }
-        ],
-        "description": "I made the two-piece caddy to fit a slim DVD drive, a floppy drive and a Gotek into the A2000 EATX’s Focus G case. The photo shows a trial print. On the A4000D, I’ve fitted the BlueSCSI tray and the 68060 fan bracket.",
-        "links": [
-          {
-            "label": "Drive caddy",
-            "href": "https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx"
-          },
-          {
-            "label": "BlueSCSI tray",
-            "href": "https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray"
-          }
-        ]
       }
-    ]
+    ],
+    "collection": {
+      "githubId": 1453874556,
+      "details": {
+        "drive-caddy-2000-eatx": {
+          "name": "A2000 EATX drive caddy",
+          "description": "I made this two-piece caddy to fit a slim DVD drive, a floppy drive and a Gotek into the Fractal Design Focus G case.",
+          "links": [
+            {
+              "label": "Trial print",
+              "href": "/photos/diary/a2000-eatx-drive-carrier-draft.png"
+            }
+          ]
+        },
+        "amiga-a2000-eatx-power-distribution-mount": {
+          "name": "A2000 EATX power board mount"
+        },
+        "amiga-a4000-cpu-fan-bracket": {
+          "description": "I fitted this bracket to the BFG9060 in my A4000D. It holds a 60 × 60 × 15 mm fan over the 68060’s 50 × 50 × 15 mm heatsink."
+        },
+        "bluescsi-a4000-tray": {
+          "description": "I fitted this low-profile tray in the RetroZen A4000D case to hold the 50-pin BlueSCSI board."
+        },
+        "amiga-a4000-power-distribution-mount": {
+          "name": "A4000 power board mount"
+        },
+        "zorro-lan-ide-cp-lan-mount": {
+          "name": "Zorro LAN IDE CP socket mount"
+        },
+        "zorro-lan-ide-cp/ethernet-bezel-spacers": {
+          "name": "Zorro LAN IDE CP bezel spacers",
+          "preview": {
+            "modelSha": "382d536526dbc3005af4b908adf96420800a1c4a",
+            "path": "/assets/designs/ethernet-bezel-spacers.png",
+            "alt": "The pair of 14 mm Ethernet bezel spacers, rendered from the v0.2 STL"
+          }
+        }
+      }
+    }
   }
 ]
