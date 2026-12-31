@@ -5,7 +5,7 @@
 
 I built this Tower around a PAL A1200 Rev 2B motherboard in a black Fractal Design Focus G. The Phase 5 Blizzard 1230-IV runs at 50 MHz. I boot from an external BlueSCSI v2 connected to the Blizzard’s SCSI module. An Elbox Mediator 1200TX+ Black F carries four PCI cards. My [keyboard-style A1200](a1200.md) has a separate build diary.
 
-[SPAG 11 video](#spag-11-video) · [RAM photos](#low-profile-ram) · [AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [WhichAmiga](#whichamiga-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Storage](#mounted-drives) · [BlueSCSI speed](#workbench-drive-test) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
+[SPAG 11 video](#spag-11-video) · [RAM photos](#low-profile-ram) · [AmigaShell results](#amigashell-results) · [SysInfo](#sysinfo-with-the-blizzard) · [WhichAmiga](#whichamiga-with-the-blizzard) · [PCI cards](#mediator-pci-slot-layout) · [Drivers](#mediator-and-network-drivers) · [Radeon screen modes](#radeon-9250-screen-modes) · [Storage](#mounted-drives) · [BlueSCSI speed](#workbench-drive-test) · [Clock check](#clock-check) · [Previous TF1260 configuration and Workbench photo](#previous-tf1260-configuration)
 
 ## Parts list
 
@@ -30,7 +30,7 @@ The entries marked **Bought** still need checking against the installed hardware
 | Expansion bracket | PCI/Zorro bracket for the rear panel. | Fitted | [AmiBay listing](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) |
 | PCMCIA adaptor | KA37 right-angle adaptor for the PCMCIA slot. | Fitted | [Sordan](https://sordan.ie/product/535/ka37-angle-90-degree-pcmcia-adapter-amiga-600-1200-tower-system/) |
 | Native video | Indivision AGA MK3 scandoubler for the A1200 and A4000T. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/277335897275) |
-| RTG graphics | Sapphire Radeon 9250 PCI with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
+| RTG graphics | [Sapphire Radeon 9250 PCI](#radeon-9250-screen-modes) with 128 MB of video memory and VGA, DVI and S-Video outputs. | Fitted and working | [eBay listing](https://www.ebay.co.uk/itm/257047096112) |
 | VGA monitor switch | Ratte Auto Monitor Switch with a PLCC CIA adaptor, a VGA cable and an Indivision MK3 cable for the A1200. | Fitted and working | [highpuff on AmiBay](https://www.amibay.com/threads/ratte-auto-monitor-switches.2443255/) |
 | Monitor switch bracket | I mounted the Ratte switch on the rear bracket from a StarTech two-port RS-232 PCI card. | Fitted | [eBay listing](https://www.ebay.co.uk/itm/287175120866) |
 | VGA extensions | I use one of the three 30 cm male-to-female extensions as a loop cable for the Ratte switch. | One in use | [Pair](https://www.aliexpress.com/item/1005007931265977.html) · [Single lead](https://www.aliexpress.com/item/1005008250149594.html) |
@@ -229,6 +229,38 @@ I normally use [BlueSCSI Wi-Fi](https://bluescsi.com/docs/WiFi-Amiga) through Da
 | `prism2.device` | Unchecked | 42,760 | PCMCIA Wi-Fi |
 
 The [DaynaPORT 1.5 source](https://github.com/RobSmithDev/daynaport-amiga/blob/1.5/version.h) dates the driver to **9 March 2026**. Rob Smith [published the release](https://github.com/RobSmithDev/daynaport-amiga/releases/tag/1.5) on 19 April 2026. [Elbox](https://www.elbox.com/downloads_mediator.html) dates `FastEthernet.device` 1.25 to **21 November 2010**. I used its [driver guide](https://www.elbox.com/mdg.html) to match the two Ethernet drivers to my current and previous cards.
+
+### Radeon 9250 screen modes
+
+On **24 July 2026** I confirmed that **1024 × 768 at 60 Hz** worked over VGA on the Tower. I couldn’t select 65 MHz, so I used **64.69 MHz** with a frame size of **1328 × 812**. I also recorded the 1280 × 1024 settings, but I have no test result for that mode.
+
+For both modes, select the Radeon 9250 in `Prefs/Picasso96Mode` and start with **8 Bit Chunky** (256 colours). Leave **Interlace** and **Double Scan** unticked. Save the mode, then select it in `Prefs/ScreenMode`.
+
+#### 1024 × 768 at 60 Hz
+
+**Pixel clock · 64.69 MHz**
+
+| Setting | Horizontal | Vertical |
+| --- | --- | --- |
+| Frame size | 1328 | 812 |
+| Border size | 0 | 0 |
+| Position | 24 | 29 |
+| Sync size | 136 | 6 |
+| Sync polarity | Negative | Negative |
+| Approximate frequency | 48.71 kHz | 60 Hz |
+
+#### 1280 × 1024 at 60 Hz
+
+**Pixel clock · 108.00 MHz**
+
+| Setting | Horizontal | Vertical |
+| --- | --- | --- |
+| Frame size | 1688 | 1066 |
+| Border size | 0 | 0 |
+| Position | 48 | 1 |
+| Sync size | 112 | 3 |
+| Sync polarity | Positive | Positive |
+| Approximate frequency | 64 kHz | 60 Hz |
 
 ### Mounted drives
 
