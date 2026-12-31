@@ -38,6 +38,16 @@
     "url": "https://github.com/HoodPaul/amiga-3d-prints",
     "projects": [
       {
+        "id": "print-a1200-tower-usb-hub-mount",
+        "folder": "a1200-tower-usb-hub-mount",
+        "name": "A1200 Tower USB hub mount",
+        "status": "3MF",
+        "description": "This bracket holds a USB hub below the power supply in a Fractal Design Focus G. It reuses the two holes for a dummy load on arymanx’s rear panel.",
+        "repo": "https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount",
+        "picture": "https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/a1200-tower-usb-hub-mount/Preview.png",
+        "alt": "A1200 Tower USB hub mount preview"
+      },
+      {
         "id": "print-drive-caddy-2000-eatx",
         "folder": "drive-caddy-2000-eatx",
         "name": "A2000 EATX drive caddy",
@@ -150,8 +160,8 @@
         "status": "STL · OpenSCAD",
         "description": "Paired 12–16 mm blocks with captive M3 nuts and adjustable bezel fixings.",
         "repo": "https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers",
-        "localPicture": "/assets/designs/ethernet-bezel-spacers.png",
-        "alt": "The pair of 14 mm Ethernet bezel spacers, rendered from the v0.2 STL"
+        "picture": "https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/zorro-lan-ide-cp/ethernet-bezel-spacers/Preview.png",
+        "alt": "Zorro LAN IDE CP bezel spacers preview"
       }
     ],
     "terms": "https://github.com/HoodPaul/amiga-3d-prints/blob/main/NOTICE.md",
