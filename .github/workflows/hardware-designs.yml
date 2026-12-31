@@ -13,6 +13,7 @@ on:
       - .github/workflows/hardware-designs.yml
 
 permissions:
+  actions: read
   contents: write
   pages: write
 
@@ -35,20 +36,33 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node .github/designs/refresh.cjs
-      - name: Commit only the generated index and request a Pages build
+      - name: Publish the generated index and check for a Pages build
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add -- _data/github_designs.json
           if git diff --cached --quiet; then
             echo 'Project index already up to date.'
-            # A manual run can retry a previous Pages build without a dummy commit.
-            if [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then exit 0; fi
+            # Leave unrelated commits alone. Retry a failed bot deployment on the next check.
+            if [[ "$GITHUB_EVENT_NAME" == schedule && "$(git log -1 --format=%s)" != 'Refresh the public hardware project index' ]]; then exit 0; fi
           else
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Refresh the public hardware project index'
             git push origin HEAD:main
+            # Allow time for the branch publisher to register this commit.
+            sleep 8
           fi
-          # GITHUB_TOKEN pushes alone do not rebuild a branch-published Pages site.
+
+          # A push made with GITHUB_TOKEN does not always start a Pages build.
+          # Check the exact commit first so two jobs cannot replace each other.
+          sha=$(git rev-parse HEAD)
+          builds=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$sha" --jq '
+            .workflow_runs[] | select(.path == "dynamic/pages/pages-build-deployment")
+            | if .status != "completed" then "active" else .conclusion end')
+          if grep -qx active <<< "$builds" || { [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]] && grep -qx success <<< "$builds"; }; then
+            echo "Pages is already publishing this commit or has deployed it."
+            exit 0
+          fi
+          # A manual run can retry a completed build without a dummy commit.
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'
