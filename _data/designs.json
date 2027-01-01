@@ -11,7 +11,7 @@
         "repo": "https://github.com/HoodPaul/amiga-ppc-carrier",
         "images": [
           {
-            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png",
+            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png?v=4451cd4590",
             "width": 3488,
             "height": 1664,
             "alt": "Amiga PPC Carrier Rev 1.0 front with LK1 above the PCI fingers and the snap-off fan plate on the right"
