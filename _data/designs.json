@@ -11,14 +11,18 @@
         "repo": "https://github.com/HoodPaul/amiga-ppc-carrier",
         "images": [
           {
-            "path": "/assets/designs/ppc-carrier-1-0.png",
-            "width": 2782,
-            "height": 1300,
-            "alt": "Front layout of the PPC Carrier, with two module connectors and a detachable fan plate on the right"
+            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png",
+            "width": 3488,
+            "height": 1664,
+            "alt": "Amiga PPC Carrier Rev 1.0 front with LK1 above the PCI fingers and the snap-off fan plate on the right"
           }
         ],
         "description": "We designed this carrier to connect a 450 MHz PowerPC G4 module to a 32-bit PCI slot on the A4000D’s Mediator. The plate on the right breaks away to hold a 40 mm fan. **Rev 1.0 is unbuilt and untested.** Please wait for fit checks and hardware tests before ordering boards.",
         "links": [
+          {
+            "label": "Rear view",
+            "href": "/assets/designs/ppc-carrier-1-0-lk1-rear.png"
+          },
           {
             "label": "Development notice",
             "href": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/DISCLAIMER.md"
