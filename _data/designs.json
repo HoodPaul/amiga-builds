@@ -11,17 +11,17 @@
         "repo": "https://github.com/HoodPaul/amiga-ppc-carrier",
         "images": [
           {
-            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png?v=dc781918d4",
+            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png?v=ab24ba6724",
             "width": 3448,
             "height": 1680,
-            "alt": "Amiga PPC Carrier Rev 1.0 front with C1 and C2 parallel to the top edge, the clock buffer beside the fan opening and the detachable fan plate on the right"
+            "alt": "Amiga PPC Carrier Rev 1.0 front with the power warning above the fan opening, the vertical PrPMC label on the left and the detachable fan plate on the right"
           }
         ],
         "description": "This 32-bit PCI carrier brings a 450 MHz PowerPC G4 to the A4000D’s Mediator. We recommend the buffered clock for the 3.3 V clock input on the PrPMC. The unbuffered option needs a verified 3.3 V slot clock. **Both builds are untested.** Please wait for fit and hardware checks before ordering boards.",
         "links": [
           {
             "label": "Rear view",
-            "href": "/assets/designs/ppc-carrier-1-0-lk1-rear.png?v=ac510fb756"
+            "href": "/assets/designs/ppc-carrier-1-0-lk1-rear.png?v=0ca86239f9"
           },
           {
             "label": "Clock options",
