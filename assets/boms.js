@@ -77,7 +77,7 @@
     return rows.map(row => row.map(value => '"' + String(value).replace(/"/g, '""') + '"').join(',')).join('\r\n') + '\r\n';
   }
 
-  function showDownloads(key, rows) {
+  function showDownloads(key, rows, boards = '1') {
     const files = baskets(rows);
     const priced = rows.filter(r => r.gbp).length;
     const included = rows.filter(r => r.include).length;
@@ -98,7 +98,8 @@
     const label = element('label', 'Boards');
     const count = document.createElement('input');
     count.type = 'number';
-    count.value = count.min = '1';
+    count.min = '1';
+    count.value = boards;
     count.step = '1';
     count.max = '999';
     count.required = true;
@@ -148,6 +149,16 @@
       const digits = Math.max(2, (r.gbp.split('.')[1] || '').length);
       source.append(element('br',''), element('strong', '£' + Number(r.gbp).toFixed(digits)), element('small', r.basis));
     }
+    if (r.other) {
+      const other = r.other;
+      const alt = element('small', 'Also available from ');
+      const link = element('a', other.supplier + ' · ' + other.sku);
+      link.href = other.url;
+      alt.append(link);
+      if (other.mpn !== r.mpn) alt.append(' (' + other.mpn + ')');
+      if (other.gbp) alt.append(' · £' + other.gbp + ' each, ' + other.basis);
+      source.append(alt);
+    }
     const status = cell('Order', '');
     status.append(element('strong', r.include ? 'In supplier file' : r.state, r.include ? 'ready' : 'hold'));
     if (r.note) status.append(element('small', r.note));
@@ -156,7 +167,7 @@
 
   function filter() {
     const term = search.value.trim().toLowerCase();
-    const tests = {all:()=>true, check:r=>r.state === 'Check', yes:r=>r.include, no:r=>!r.include, priced:r=>r.gbp};
+    const tests = {all:()=>true, optional:r=>r.state === 'Optional', check:r=>r.state === 'Check', yes:r=>r.include, no:r=>!r.include, priced:r=>r.gbp};
     let visible = 0;
     for (const r of lines) {
       const show = r.search.includes(term) && tests[select.value](r);
@@ -165,6 +176,61 @@
     }
     id('bom-count').textContent = visible + ' of ' + lines.length;
     id('bom-empty').hidden = visible > 0;
+  }
+
+  // A sourcing alternative replaces the supplier of one fitted row. It adds no parts.
+  function sourceChoices(parts) {
+    const base = parts.filter(r => r.state !== 'Alternative supplier');
+    const options = parts.filter(r => r.state === 'Alternative supplier');
+    const refs = options.map(r => r.ref);
+    if (!refs.length || new Set(refs).size !== refs.length) throw new Error('Missing or duplicate option');
+    const matches = new Map();
+    for (const alt of options) {
+      const originals = base.filter(r => r.ref === alt.ref && r.include);
+      if (originals.length !== 1 || alt.include || alt.qty || !alt.mpn || !alt.sku ||
+          !alt.supplier || /^[=+@-]/.test(alt.sku) || !/^https:\/\//.test(alt.url)) {
+        throw new Error('Invalid alternative supplier');
+      }
+      matches.set(originals[0], alt);
+    }
+    const vendors = Array.from(matches.keys(), r => r.supplier);
+    if (new Set(vendors).size !== 1 || options.some(r => r.supplier !== options[0].supplier)) {
+      throw new Error('Inconsistent supplier pair');
+    }
+    const choose = alternate => base.map(r => {
+      const alt = matches.get(r);
+      if (!alt) return r;
+      const choice = alternate ? alt : r;
+      return {...choice, other:alternate ? r : alt, qty:r.qty, include:true, state:r.state,
+        note:r.note, search:r.search + ' ' + alt.search};
+    });
+    return {refs, vendors:[vendors[0], options[0].supplier], choose};
+  }
+
+  function displayParts(key, parts) {
+    const boards = exports.querySelector('input')?.value || '1';
+    exports.replaceChildren();
+    tbody.replaceChildren();
+    showDownloads(key, parts, boards);
+    lines = parts;
+    for (const r of lines) {
+      r.node = render(r);
+      tbody.append(r.node);
+    }
+    filter();
+  }
+
+  const sourcing = id('bom-sourcing');
+  function showChoices(key, parts) {
+    const choices = sourceChoices(parts);
+    const label = element('label', 'Supplier for ' + choices.refs.join(', ') + ' ');
+    const picker = document.createElement('select');
+    for (const vendor of choices.vendors) picker.append(element('option', vendor));
+    label.append(picker);
+    picker.addEventListener('change', () => displayParts(key, choices.choose(picker.selectedIndex === 1)));
+    sourcing.append(label, element('p', 'Your choice updates the supplier downloads. The full CSV lists both sources. Optional parts have zero quantity and stay out of all supplier downloads.', 'bom-note'));
+    sourcing.hidden = false;
+    displayParts(key, choices.choose(false));
   }
 
   async function openBoard() {
@@ -192,6 +258,8 @@
     exports.replaceChildren();
     tbody.replaceChildren();
     lines = [];
+    sourcing.replaceChildren();
+    sourcing.hidden = true;
     search.value = '';
     select.value = 'all';
     id('bom-ready').hidden = true;
@@ -205,13 +273,9 @@
       if (!response.ok) throw new Error('CSV unavailable');
       const parts = parseCSV(await response.text());
       if (current !== generation) return;
-      showDownloads(key, parts);
-      lines = parts;
-      for (const r of lines) {
-        r.node = render(r);
-        tbody.append(r.node);
-      }
-      filter();
+      select.querySelector('option[value="optional"]').hidden = !parts.some(r => r.state === 'Optional');
+      if (entry.dataset.supplierChoice === 'true') showChoices(key, parts);
+      else displayParts(key, parts);
       id('bom-ready').hidden = false;
       loading.hidden = true;
     } catch (e) {

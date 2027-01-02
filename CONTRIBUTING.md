@@ -56,4 +56,6 @@ Keep one UTF-8 CSV in `boms/` per board revision and configuration. Use the exis
 
 Only use `Listed` and `Yes` together for parts with a checked manufacturer number, supplier and exact order code. A supplier file groups these rows by stock code, then multiplies by the selected board count. Keep unconfirmed substitutions, alternative footprints, donor parts, optional extras and unresolved discrepancies out of these files. Add the reason to the notes. A manufactured board or placed order does not establish successful testing.
 
+For BOMs with a choice of suppliers, set `supplierChoice` to `true` in the catalogue. Keep the default fitted row as `Listed` and `Yes`. Give its alternative the same reference, zero quantity, `Alternative supplier` and `No`. Use one alternative per reference and the same supplier pair across the board. The selector moves the fitted quantity between suppliers without changing the full CSV. Test both exports. Mark optional spares `Optional`, zero and `No`. These stay out of every supplier download.
+
 Record the unit price in GBP excluding VAT with the date or review date and quantity break where known. Leave unpriced fields blank. Remove personal details, order references and tracking links. Check both direct CSV downloads and supplier quantities after publishing.

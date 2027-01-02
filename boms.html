@@ -12,14 +12,14 @@ boms: true
   <h1 id="catalogue">UK bills of materials</h1>
   <p class="bom-lead">Choose the exact PCB revision to see what goes on one board, which parts need checking and what we paid or were quoted in pounds.</p>
   <p>Each board CSV includes the references, quantities, part numbers and fitting notes. Supplier downloads cover a smaller set of parts. A working machine can still have unconfirmed items in its list.</p>
-  <p class="bom-note">Reviewed 29 December 2026 · Historical UK unit prices exclude VAT and delivery. Blank prices mean we have no matching UK figure. In Excel, import part numbers as text to preserve leading zeroes.</p>
+  <p class="bom-note">Catalogue reviewed 29 December 2026 · PPC carrier updated 2 January 2027 · Historical UK unit prices exclude VAT and delivery. Blank prices mean we have no matching UK figure. In Excel, import part numbers as text to preserve leading zeroes.</p>
   {% assign groups = site.data.boms | group_by: 'group' %}
   {% for group in groups %}
   <h2 class="rule">{{ group.name | escape }}</h2>
   <div class="bom-list">
     {% for b in group.items %}
     {% assign file = '/boms/' | append: b.id | append: '.csv' %}
-    <div class="bom-entry" data-board="{{ b.id }}">
+    <div class="bom-entry" data-board="{{ b.id }}"{% if b.supplierChoice %} data-supplier-choice="true"{% endif %}>
       <div><a class="bom-name" href="#{{ b.id }}">{{ b.title | escape }}</a><span class="bom-rev">{{ b.rev | escape }}</span></div>
       <span class="bom-stage">{{ b.stage | escape }}</span>
       <a class="bom-file" href="{{ file | relative_url }}" download>{% if b.stage == "Partial assembly list" %}Assembly CSV{% else %}Full CSV{% endif %} <span aria-hidden="true">↓</span><span class="bom-sr"> for {{ b.title | escape }} {{ b.rev | escape }}</span></a>
@@ -44,6 +44,7 @@ boms: true
   <div id="bom-summary"></div>
   <div class="bom-downloads">
     <div><a class="bom-main-file" id="bom-csv" download>Full CSV · one board ↓</a></div>
+    <div id="bom-sourcing" hidden></div>
     <div id="bom-export"></div>
   </div>
   <p class="bom-note">UK prices are historical, per piece and exclude VAT and delivery. The price break is the quantity priced at the time. Stock, minimum order quantities and current prices can differ. A blank price is unknown.</p>
@@ -54,6 +55,7 @@ boms: true
       <input id="bom-filter" type="search" placeholder="Reference, part number, supplier or note" autocomplete="off">
       <select id="bom-view" aria-label="Show rows">
         <option value="all">All rows</option>
+        <option value="optional" hidden>Optional parts</option>
         <option value="check">Check before buying</option>
         <option value="yes">In supplier files</option>
         <option value="no">Outside supplier files</option>
