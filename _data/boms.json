@@ -56,12 +56,23 @@
   },
   {
     "id": "ppc-carrier-10",
-    "title": "Amiga PPC Carrier",
+    "title": "Amiga PPC Carrier · Buffered",
     "rev": "Rev 1.0",
     "stage": "Active development",
-    "status": "Untested prototype for the A4000D Mediator. One carrier uses 46 electronic components across 14 part numbers. The PCB, processor module, fan and mounting hardware are separate.",
-    "advice": "For review and quotations only. Check the module and LSI 9300-16i bracket against the template before fabrication. PCI timing, power and cooling still need hardware tests. The supplier quantities below are for one carrier by default.",
-    "source": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/9b9804771e92d74042eca8a6a73c97bfe7717a22/Amiga-PPC-v1.0/Assembly/BOM.csv",
+    "status": "Recommended Rev 1.0 prototype. One carrier has 50 components, including the Renesas 2305-1DCG at U2, R8, C31 and C35. Leave LK1 and C32 to C34 empty.",
+    "advice": "For review only. The 15 pF C0G capacitor at C35 is a trial value. Check the clock, buffer lock, power and cooling under load. Confirm the bracket and PrPMC clearance before ordering a PCB.",
+    "source": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/dc091b71f57de189d82ae3db8d36823ef3900227/Amiga-PPC-v1.0/Assembly/BOM.csv",
+    "extra": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/REVIEW.md",
+    "group": "Our PCBs"
+  },
+  {
+    "id": "ppc-carrier-10-passive",
+    "title": "Amiga PPC Carrier · Unbuffered",
+    "rev": "Rev 1.0",
+    "stage": "Active development",
+    "status": "Alternative Rev 1.0 prototype. One carrier has 47 components. Fit LK1 only in the clock group. Leave U2, R8 and C31 to C35 empty.",
+    "advice": "For review only. LK1 connects the PCI clock directly to the PrPMC. Verify a 3.3 V clock under load before fitting the module. Never fit LK1 and R8 together. Fit and electrical checks are outstanding.",
+    "source": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/dc091b71f57de189d82ae3db8d36823ef3900227/Amiga-PPC-v1.0/Assembly/Passive/BOM-Passive.csv",
     "extra": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/REVIEW.md",
     "group": "Our PCBs"
   },

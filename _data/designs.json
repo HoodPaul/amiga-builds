@@ -11,17 +11,21 @@
         "repo": "https://github.com/HoodPaul/amiga-ppc-carrier",
         "images": [
           {
-            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png?v=4451cd4590",
-            "width": 3488,
-            "height": 1664,
-            "alt": "Amiga PPC Carrier Rev 1.0 front with LK1 above the PCI fingers and the snap-off fan plate on the right"
+            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png?v=202e657d56",
+            "width": 3448,
+            "height": 1680,
+            "alt": "Amiga PPC Carrier Rev 1.0 with the clock buffer fitted beside the fan opening and the detachable fan plate on the right"
           }
         ],
-        "description": "We designed this carrier to connect a 450 MHz PowerPC G4 module to a 32-bit PCI slot on the A4000D’s Mediator. The plate on the right breaks away to hold a 40 mm fan. **Rev 1.0 is unbuilt and untested.** Please wait for fit checks and hardware tests before ordering boards.",
+        "description": "This 32-bit PCI carrier brings a 450 MHz PowerPC G4 to the A4000D’s Mediator. We recommend the buffered clock for the 3.3 V clock input on the PrPMC. The unbuffered option needs a verified 3.3 V slot clock. **Both builds are untested.** Please wait for fit and hardware checks before ordering boards.",
         "links": [
           {
             "label": "Rear view",
-            "href": "/assets/designs/ppc-carrier-1-0-lk1-rear.png"
+            "href": "/assets/designs/ppc-carrier-1-0-lk1-rear.png?v=0cb3dfa22a"
+          },
+          {
+            "label": "Clock options",
+            "href": "https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-Clock-Options.pdf"
           },
           {
             "label": "Development notice",
