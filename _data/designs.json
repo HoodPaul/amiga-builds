@@ -11,7 +11,7 @@
         "repo": "https://github.com/HoodPaul/amiga-ppc-carrier",
         "images": [
           {
-            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png?v=e1e9b93127",
+            "path": "/assets/designs/ppc-carrier-1-0-lk1-front.png?v=dc781918d4",
             "width": 3448,
             "height": 1680,
             "alt": "Amiga PPC Carrier Rev 1.0 front with C1 and C2 parallel to the top edge, the clock buffer beside the fan opening and the detachable fan plate on the right"
@@ -21,7 +21,7 @@
         "links": [
           {
             "label": "Rear view",
-            "href": "/assets/designs/ppc-carrier-1-0-lk1-rear.png?v=7ca0976cbf"
+            "href": "/assets/designs/ppc-carrier-1-0-lk1-rear.png?v=ac510fb756"
           },
           {
             "label": "Clock options",
